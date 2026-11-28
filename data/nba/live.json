@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:05:19+00:00",
+ "updated": "2026-11-28T23:15:19+00:00",
  "board_date": "2026-11-28",
  "games": [
   {
@@ -149,77 +149,126 @@
   {
    "game_id": "0022600298",
    "tip_utc": "2026-11-28T23:00:00Z",
-   "status": 1,
-   "status_text": "pregame",
-   "period": 0,
-   "clock": "0:00",
+   "status": 2,
+   "status_text": "Q1 8:36",
+   "period": 1,
+   "clock": "8:36",
    "home": {
     "team": "CHA",
-    "score": 0,
+    "score": 7,
     "periods": [
-     0,
+     7,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 0,
-     "fga": 0,
-     "fg3m": 0,
-     "fg3a": 0,
-     "ftm": 0,
-     "fta": 0,
-     "oreb": 0,
+     "fgm": 2,
+     "fga": 6,
+     "fg3m": 1,
+     "fg3a": 3,
+     "ftm": 2,
+     "fta": 2,
+     "oreb": 1,
      "dreb": 0,
      "tov": 0,
      "pf": 0,
-     "ast": 0,
-     "stl": 0,
+     "ast": 1,
+     "stl": 1,
      "blk": 0,
-     "pts_paint": 0,
+     "pts_paint": 2,
      "pts_second_chance": 0,
      "pts_fast_break": 0,
-     "pts_off_tov": 0,
+     "pts_off_tov": 2,
      "pts_bench": 0,
-     "biggest_lead": 0,
-     "lead_changes": 0
+     "biggest_lead": 2,
+     "lead_changes": 1
     },
-    "leaders": []
+    "leaders": [
+     {
+      "name": "Coby White",
+      "pts": 5,
+      "reb": 0,
+      "ast": 0,
+      "min": "3:24"
+     },
+     {
+      "name": "Naz Reid",
+      "pts": 2,
+      "reb": 0,
+      "ast": 0,
+      "min": "3:24"
+     },
+     {
+      "name": "Sion James",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "3:24"
+     }
+    ]
    },
    "away": {
     "team": "BKN",
-    "score": 0,
+    "score": 11,
     "periods": [
-     0,
+     11,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 0,
-     "fga": 0,
-     "fg3m": 0,
-     "fg3a": 0,
+     "fgm": 4,
+     "fga": 4,
+     "fg3m": 3,
+     "fg3a": 3,
      "ftm": 0,
      "fta": 0,
      "oreb": 0,
-     "dreb": 0,
-     "tov": 0,
-     "pf": 0,
-     "ast": 0,
+     "dreb": 3,
+     "tov": 2,
+     "pf": 1,
+     "ast": 4,
      "stl": 0,
      "blk": 0,
-     "pts_paint": 0,
+     "pts_paint": 2,
      "pts_second_chance": 0,
-     "pts_fast_break": 0,
+     "pts_fast_break": 3,
      "pts_off_tov": 0,
      "pts_bench": 0,
-     "biggest_lead": 0,
-     "lead_changes": 0
+     "biggest_lead": 6,
+     "lead_changes": 1
     },
-    "leaders": []
+    "leaders": [
+     {
+      "name": "Michael Porter Jr.",
+      "pts": 6,
+      "reb": 0,
+      "ast": 0,
+      "min": "3:24"
+     },
+     {
+      "name": "Julius Randle",
+      "pts": 3,
+      "reb": 1,
+      "ast": 0,
+      "min": "3:24"
+     },
+     {
+      "name": "Day'Ron Sharpe",
+      "pts": 2,
+      "reb": 1,
+      "ast": 2,
+      "min": "3:24"
+     }
+    ]
    },
-   "history": []
+   "history": [
+    {
+     "t": 3.4,
+     "m": -4
+    }
+   ]
   },
   {
    "game_id": "0022600299",
