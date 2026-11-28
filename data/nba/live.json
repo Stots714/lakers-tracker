@@ -1,14 +1,14 @@
 {
- "updated": "2026-11-28T23:15:19+00:00",
+ "updated": "2026-11-28T23:25:17+00:00",
  "board_date": "2026-11-28",
  "games": [
   {
    "game_id": "0022600297",
    "tip_utc": "2026-11-28T22:00:00Z",
    "status": 2,
-   "status_text": "Half",
-   "period": 2,
-   "clock": "0:00",
+   "status_text": "Q3 10:25",
+   "period": 3,
+   "clock": "10:25",
    "home": {
     "team": "WAS",
     "score": 38,
@@ -20,12 +20,12 @@
     ],
     "stats": {
      "fgm": 13,
-     "fga": 41,
+     "fga": 44,
      "fg3m": 5,
-     "fg3a": 19,
+     "fg3a": 20,
      "ftm": 7,
      "fta": 8,
-     "oreb": 3,
+     "oreb": 4,
      "dreb": 13,
      "tov": 5,
      "pf": 7,
@@ -46,7 +46,7 @@
       "pts": 12,
       "reb": 4,
       "ast": 2,
-      "min": "19:36"
+      "min": "21:11"
      },
      {
       "name": "Bilal Coulibaly",
@@ -58,41 +58,41 @@
      {
       "name": "Trae Young",
       "pts": 5,
-      "reb": 2,
+      "reb": 3,
       "ast": 4,
-      "min": "17:32"
+      "min": "19:07"
      }
     ]
    },
    "away": {
     "team": "ORL",
-    "score": 68,
+    "score": 72,
     "periods": [
      30,
      38,
-     0,
+     4,
      0
     ],
     "stats": {
-     "fgm": 26,
-     "fga": 44,
+     "fgm": 28,
+     "fga": 46,
      "fg3m": 11,
      "fg3a": 20,
      "ftm": 5,
      "fta": 7,
      "oreb": 5,
-     "dreb": 23,
-     "tov": 4,
+     "dreb": 25,
+     "tov": 5,
      "pf": 8,
-     "ast": 23,
+     "ast": 24,
      "stl": 2,
      "blk": 3,
-     "pts_paint": 22,
+     "pts_paint": 26,
      "pts_second_chance": 12,
      "pts_fast_break": 0,
      "pts_off_tov": 6,
      "pts_bench": 39,
-     "biggest_lead": 30,
+     "biggest_lead": 34,
      "lead_changes": 10
     },
     "leaders": [
@@ -113,9 +113,9 @@
      {
       "name": "Franz Wagner",
       "pts": 10,
-      "reb": 2,
-      "ast": 4,
-      "min": "16:24"
+      "reb": 3,
+      "ast": 5,
+      "min": "17:59"
      }
     ]
    },
@@ -143,6 +143,10 @@
     {
      "t": 24.0,
      "m": -30
+    },
+    {
+     "t": 25.6,
+     "m": -34
     }
    ]
   },
@@ -150,36 +154,36 @@
    "game_id": "0022600298",
    "tip_utc": "2026-11-28T23:00:00Z",
    "status": 2,
-   "status_text": "Q1 8:36",
+   "status_text": "Q1 4:26",
    "period": 1,
-   "clock": "8:36",
+   "clock": "4:26",
    "home": {
     "team": "CHA",
-    "score": 7,
+    "score": 16,
     "periods": [
-     7,
+     16,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 2,
-     "fga": 6,
-     "fg3m": 1,
-     "fg3a": 3,
+     "fgm": 6,
+     "fga": 15,
+     "fg3m": 2,
+     "fg3a": 7,
      "ftm": 2,
      "fta": 2,
-     "oreb": 1,
-     "dreb": 0,
-     "tov": 0,
-     "pf": 0,
-     "ast": 1,
-     "stl": 1,
-     "blk": 0,
-     "pts_paint": 2,
-     "pts_second_chance": 0,
-     "pts_fast_break": 0,
-     "pts_off_tov": 2,
+     "oreb": 3,
+     "dreb": 2,
+     "tov": 2,
+     "pf": 2,
+     "ast": 5,
+     "stl": 2,
+     "blk": 1,
+     "pts_paint": 8,
+     "pts_second_chance": 2,
+     "pts_fast_break": 2,
+     "pts_off_tov": 6,
      "pts_bench": 0,
      "biggest_lead": 2,
      "lead_changes": 1
@@ -187,79 +191,79 @@
     "leaders": [
      {
       "name": "Coby White",
-      "pts": 5,
+      "pts": 8,
       "reb": 0,
       "ast": 0,
-      "min": "3:24"
+      "min": "6:43"
      },
      {
       "name": "Naz Reid",
-      "pts": 2,
+      "pts": 6,
       "reb": 0,
-      "ast": 0,
-      "min": "3:24"
+      "ast": 1,
+      "min": "7:34"
      },
      {
       "name": "Sion James",
-      "pts": 0,
+      "pts": 2,
       "reb": 0,
-      "ast": 0,
-      "min": "3:24"
+      "ast": 1,
+      "min": "5:03"
      }
     ]
    },
    "away": {
     "team": "BKN",
-    "score": 11,
+    "score": 22,
     "periods": [
-     11,
+     22,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 4,
-     "fga": 4,
-     "fg3m": 3,
-     "fg3a": 3,
-     "ftm": 0,
-     "fta": 0,
+     "fgm": 8,
+     "fga": 10,
+     "fg3m": 5,
+     "fg3a": 6,
+     "ftm": 1,
+     "fta": 2,
      "oreb": 0,
-     "dreb": 3,
-     "tov": 2,
-     "pf": 1,
-     "ast": 4,
-     "stl": 0,
+     "dreb": 6,
+     "tov": 5,
+     "pf": 2,
+     "ast": 6,
+     "stl": 2,
      "blk": 0,
-     "pts_paint": 2,
+     "pts_paint": 6,
      "pts_second_chance": 0,
      "pts_fast_break": 3,
-     "pts_off_tov": 0,
+     "pts_off_tov": 2,
      "pts_bench": 0,
-     "biggest_lead": 6,
+     "biggest_lead": 8,
      "lead_changes": 1
     },
     "leaders": [
      {
       "name": "Michael Porter Jr.",
-      "pts": 6,
-      "reb": 0,
+      "pts": 9,
+      "reb": 2,
       "ast": 0,
-      "min": "3:24"
+      "min": "7:34"
      },
      {
       "name": "Julius Randle",
-      "pts": 3,
+      "pts": 6,
       "reb": 1,
-      "ast": 0,
-      "min": "3:24"
+      "ast": 1,
+      "min": "7:34"
      },
      {
-      "name": "Day'Ron Sharpe",
-      "pts": 2,
+      "name": "Danny Wolf",
+      "pts": 3,
       "reb": 1,
-      "ast": 2,
-      "min": "3:24"
+      "ast": 1,
+      "min": "6:43"
      }
     ]
    },
@@ -267,6 +271,10 @@
     {
      "t": 3.4,
      "m": -4
+    },
+    {
+     "t": 7.6,
+     "m": -6
     }
    ]
   },
