@@ -1,127 +1,131 @@
 {
- "updated": "2026-11-28T22:15:21+00:00",
+ "updated": "2026-11-28T22:25:17+00:00",
  "board_date": "2026-11-28",
  "games": [
   {
    "game_id": "0022600297",
    "tip_utc": "2026-11-28T22:00:00Z",
    "status": 2,
-   "status_text": "Q1 9:03",
+   "status_text": "Q1 4:42",
    "period": 1,
-   "clock": "9:03",
+   "clock": "4:42",
    "home": {
     "team": "WAS",
-    "score": 5,
+    "score": 15,
     "periods": [
-     5,
+     15,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 2,
-     "fga": 6,
-     "fg3m": 1,
-     "fg3a": 3,
-     "ftm": 0,
-     "fta": 0,
-     "oreb": 0,
-     "dreb": 2,
-     "tov": 0,
-     "pf": 1,
-     "ast": 1,
+     "fgm": 5,
+     "fga": 15,
+     "fg3m": 3,
+     "fg3a": 8,
+     "ftm": 2,
+     "fta": 2,
+     "oreb": 2,
+     "dreb": 8,
+     "tov": 2,
+     "pf": 3,
+     "ast": 3,
      "stl": 0,
-     "blk": 0,
-     "pts_paint": 0,
+     "blk": 1,
+     "pts_paint": 2,
      "pts_second_chance": 0,
      "pts_fast_break": 0,
      "pts_off_tov": 2,
      "pts_bench": 0,
      "biggest_lead": 3,
-     "lead_changes": 1
+     "lead_changes": 9
     },
     "leaders": [
      {
       "name": "Bilal Coulibaly",
-      "pts": 3,
+      "pts": 6,
       "reb": 1,
       "ast": 0,
-      "min": "2:55"
+      "min": "7:15"
      },
      {
       "name": "Trae Young",
-      "pts": 2,
-      "reb": 0,
-      "ast": 1,
-      "min": "2:55"
+      "pts": 5,
+      "reb": 1,
+      "ast": 2,
+      "min": "7:15"
      },
      {
-      "name": "Kyshawn George",
-      "pts": 0,
-      "reb": 1,
+      "name": "Alex Sarr",
+      "pts": 2,
+      "reb": 2,
       "ast": 0,
-      "min": "2:55"
+      "min": "7:17"
      }
     ]
    },
    "away": {
     "team": "ORL",
-    "score": 4,
+    "score": 14,
     "periods": [
-     4,
+     14,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 1,
-     "fga": 3,
-     "fg3m": 0,
-     "fg3a": 1,
+     "fgm": 6,
+     "fga": 14,
+     "fg3m": 2,
+     "fg3a": 6,
      "ftm": 0,
      "fta": 0,
      "oreb": 0,
-     "dreb": 4,
+     "dreb": 8,
      "tov": 2,
-     "pf": 1,
-     "ast": 1,
-     "stl": 0,
-     "blk": 0,
-     "pts_paint": 2,
+     "pf": 2,
+     "ast": 5,
+     "stl": 1,
+     "blk": 1,
+     "pts_paint": 8,
      "pts_second_chance": 0,
      "pts_fast_break": 0,
      "pts_off_tov": 0,
-     "pts_bench": 0,
+     "pts_bench": 5,
      "biggest_lead": 2,
-     "lead_changes": 1
+     "lead_changes": 9
     },
     "leaders": [
      {
-      "name": "Goga Bitadze",
-      "pts": 2,
-      "reb": 2,
+      "name": "Jalen Suggs",
+      "pts": 5,
+      "reb": 1,
+      "ast": 1,
+      "min": "7:17"
+     },
+     {
+      "name": "Nikola Vučević",
+      "pts": 3,
+      "reb": 1,
       "ast": 0,
-      "min": "2:55"
+      "min": "2:33"
      },
      {
       "name": "Franz Wagner",
-      "pts": 0,
+      "pts": 2,
       "reb": 0,
       "ast": 0,
-      "min": "2:55"
-     },
-     {
-      "name": "Wendell Carter Jr.",
-      "pts": 0,
-      "reb": 0,
-      "ast": 0,
-      "min": "2:55"
+      "min": "4:01"
      }
     ]
    },
    "history": [
     {
      "t": 2.9,
+     "m": 1
+    },
+    {
+     "t": 7.3,
      "m": 1
     }
    ]
