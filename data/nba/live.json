@@ -1,35 +1,130 @@
 {
- "updated": "2026-11-28T17:00:29+00:00",
+ "updated": "2026-11-28T22:15:21+00:00",
  "board_date": "2026-11-28",
  "games": [
   {
    "game_id": "0022600297",
    "tip_utc": "2026-11-28T22:00:00Z",
-   "status": 1,
-   "status_text": "5:00 pm ET",
-   "period": 0,
-   "clock": "",
+   "status": 2,
+   "status_text": "Q1 9:03",
+   "period": 1,
+   "clock": "9:03",
    "home": {
     "team": "WAS",
-    "score": 0,
+    "score": 5,
     "periods": [
-     0,
+     5,
      0,
      0,
      0
+    ],
+    "stats": {
+     "fgm": 2,
+     "fga": 6,
+     "fg3m": 1,
+     "fg3a": 3,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 2,
+     "tov": 0,
+     "pf": 1,
+     "ast": 1,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 0,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 2,
+     "pts_bench": 0,
+     "biggest_lead": 3,
+     "lead_changes": 1
+    },
+    "leaders": [
+     {
+      "name": "Bilal Coulibaly",
+      "pts": 3,
+      "reb": 1,
+      "ast": 0,
+      "min": "2:55"
+     },
+     {
+      "name": "Trae Young",
+      "pts": 2,
+      "reb": 0,
+      "ast": 1,
+      "min": "2:55"
+     },
+     {
+      "name": "Kyshawn George",
+      "pts": 0,
+      "reb": 1,
+      "ast": 0,
+      "min": "2:55"
+     }
     ]
    },
    "away": {
     "team": "ORL",
-    "score": 0,
+    "score": 4,
     "periods": [
-     0,
+     4,
      0,
      0,
      0
+    ],
+    "stats": {
+     "fgm": 1,
+     "fga": 3,
+     "fg3m": 0,
+     "fg3a": 1,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 4,
+     "tov": 2,
+     "pf": 1,
+     "ast": 1,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 2,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 2,
+     "lead_changes": 1
+    },
+    "leaders": [
+     {
+      "name": "Goga Bitadze",
+      "pts": 2,
+      "reb": 2,
+      "ast": 0,
+      "min": "2:55"
+     },
+     {
+      "name": "Franz Wagner",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "2:55"
+     },
+     {
+      "name": "Wendell Carter Jr.",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "2:55"
+     }
     ]
    },
-   "history": []
+   "history": [
+    {
+     "t": 2.9,
+     "m": 1
+    }
+   ]
   },
   {
    "game_id": "0022600298",
