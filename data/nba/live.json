@@ -1,44 +1,44 @@
 {
- "updated": "2026-11-28T22:25:17+00:00",
+ "updated": "2026-11-28T22:35:18+00:00",
  "board_date": "2026-11-28",
  "games": [
   {
    "game_id": "0022600297",
    "tip_utc": "2026-11-28T22:00:00Z",
    "status": 2,
-   "status_text": "Q1 4:42",
+   "status_text": "Q1 :03.7",
    "period": 1,
-   "clock": "4:42",
+   "clock": "0:04",
    "home": {
     "team": "WAS",
-    "score": 15,
+    "score": 21,
     "periods": [
-     15,
+     21,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 5,
-     "fga": 15,
+     "fgm": 8,
+     "fga": 21,
      "fg3m": 3,
-     "fg3a": 8,
+     "fg3a": 10,
      "ftm": 2,
      "fta": 2,
-     "oreb": 2,
-     "dreb": 8,
-     "tov": 2,
-     "pf": 3,
-     "ast": 3,
+     "oreb": 1,
+     "dreb": 10,
+     "tov": 4,
+     "pf": 4,
+     "ast": 6,
      "stl": 0,
      "blk": 1,
-     "pts_paint": 2,
+     "pts_paint": 6,
      "pts_second_chance": 0,
      "pts_fast_break": 0,
      "pts_off_tov": 2,
-     "pts_bench": 0,
+     "pts_bench": 4,
      "biggest_lead": 3,
-     "lead_changes": 9
+     "lead_changes": 10
     },
     "leaders": [
      {
@@ -46,76 +46,76 @@
       "pts": 6,
       "reb": 1,
       "ast": 0,
-      "min": "7:15"
+      "min": "7:50"
      },
      {
       "name": "Trae Young",
       "pts": 5,
       "reb": 1,
-      "ast": 2,
-      "min": "7:15"
+      "ast": 3,
+      "min": "10:09"
      },
      {
-      "name": "Alex Sarr",
-      "pts": 2,
+      "name": "AJ Dybantsa",
+      "pts": 4,
       "reb": 2,
-      "ast": 0,
-      "min": "7:17"
+      "ast": 1,
+      "min": "9:01"
      }
     ]
    },
    "away": {
     "team": "ORL",
-    "score": 14,
+    "score": 30,
     "periods": [
-     14,
+     30,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 6,
-     "fga": 14,
-     "fg3m": 2,
-     "fg3a": 6,
-     "ftm": 0,
-     "fta": 0,
-     "oreb": 0,
-     "dreb": 8,
+     "fgm": 12,
+     "fga": 22,
+     "fg3m": 5,
+     "fg3a": 9,
+     "ftm": 1,
+     "fta": 3,
+     "oreb": 1,
+     "dreb": 11,
      "tov": 2,
-     "pf": 2,
-     "ast": 5,
-     "stl": 1,
+     "pf": 3,
+     "ast": 9,
+     "stl": 2,
      "blk": 1,
-     "pts_paint": 8,
-     "pts_second_chance": 0,
+     "pts_paint": 12,
+     "pts_second_chance": 3,
      "pts_fast_break": 0,
-     "pts_off_tov": 0,
-     "pts_bench": 5,
-     "biggest_lead": 2,
-     "lead_changes": 9
+     "pts_off_tov": 3,
+     "pts_bench": 16,
+     "biggest_lead": 9,
+     "lead_changes": 10
     },
     "leaders": [
+     {
+      "name": "Tristan da Silva",
+      "pts": 8,
+      "reb": 0,
+      "ast": 2,
+      "min": "7:56"
+     },
+     {
+      "name": "Franz Wagner",
+      "pts": 6,
+      "reb": 2,
+      "ast": 0,
+      "min": "8:39"
+     },
      {
       "name": "Jalen Suggs",
       "pts": 5,
       "reb": 1,
       "ast": 1,
-      "min": "7:17"
-     },
-     {
-      "name": "Nikola Vučević",
-      "pts": 3,
-      "reb": 1,
-      "ast": 0,
-      "min": "2:33"
-     },
-     {
-      "name": "Franz Wagner",
-      "pts": 2,
-      "reb": 0,
-      "ast": 0,
-      "min": "4:01"
+      "min": "8:47"
      }
     ]
    },
@@ -127,6 +127,10 @@
     {
      "t": 7.3,
      "m": 1
+    },
+    {
+     "t": 11.9,
+     "m": -9
     }
    ]
   },
