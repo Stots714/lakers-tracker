@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:20:19+00:00",
+ "updated": "2026-11-29T03:25:16+00:00",
  "board_date": "2026-11-28",
  "games": [
   {
@@ -357,10 +357,10 @@
   {
    "game_id": "0022600299",
    "tip_utc": "2026-11-29T01:00:00Z",
-   "status": 2,
-   "status_text": "Q4 :13.9",
+   "status": 3,
+   "status_text": "Final",
    "period": 4,
-   "clock": "0:14",
+   "clock": "0:00",
    "home": {
     "team": "CHI",
     "score": 108,
@@ -378,7 +378,7 @@
      "ftm": 20,
      "fta": 22,
      "oreb": 8,
-     "dreb": 33,
+     "dreb": 34,
      "tov": 13,
      "pf": 20,
      "ast": 24,
@@ -398,7 +398,7 @@
       "pts": 22,
       "reb": 7,
       "ast": 0,
-      "min": "35:09"
+      "min": "35:23"
      },
      {
       "name": "Buddy Hield",
@@ -412,7 +412,7 @@
       "pts": 19,
       "reb": 2,
       "ast": 8,
-      "min": "35:35"
+      "min": "35:49"
      }
     ]
    },
@@ -427,7 +427,7 @@
     ],
     "stats": {
      "fgm": 38,
-     "fga": 86,
+     "fga": 87,
      "fg3m": 10,
      "fg3a": 29,
      "ftm": 21,
@@ -453,21 +453,21 @@
       "pts": 19,
       "reb": 6,
       "ast": 4,
-      "min": "35:00"
+      "min": "35:14"
      },
      {
       "name": "Kelly Oubre Jr.",
       "pts": 19,
       "reb": 4,
       "ast": 0,
-      "min": "36:22"
+      "min": "36:36"
      },
      {
       "name": "Obi Toppin",
       "pts": 15,
       "reb": 2,
       "ast": 0,
-      "min": "21:36"
+      "min": "21:50"
      }
     ]
    },
@@ -522,6 +522,10 @@
     },
     {
      "t": 47.8,
+     "m": 1
+    },
+    {
+     "t": 48.0,
      "m": 1
     }
    ]
@@ -706,47 +710,54 @@
    "game_id": "0022600301",
    "tip_utc": "2026-11-29T01:30:00Z",
    "status": 2,
-   "status_text": "Q4 10:52",
+   "status_text": "Q4 9:34",
    "period": 4,
-   "clock": "10:52",
+   "clock": "9:34",
    "home": {
     "team": "HOU",
-    "score": 99,
+    "score": 105,
     "periods": [
      36,
      26,
      31,
-     6
+     12
     ],
     "stats": {
-     "fgm": 38,
-     "fga": 66,
+     "fgm": 41,
+     "fga": 69,
      "fg3m": 13,
      "fg3a": 24,
      "ftm": 10,
      "fta": 10,
      "oreb": 5,
-     "dreb": 25,
+     "dreb": 27,
      "tov": 6,
      "pf": 8,
      "ast": 28,
      "stl": 4,
      "blk": 4,
-     "pts_paint": 48,
+     "pts_paint": 54,
      "pts_second_chance": 8,
-     "pts_fast_break": 17,
+     "pts_fast_break": 21,
      "pts_off_tov": 17,
      "pts_bench": 26,
-     "biggest_lead": 24,
+     "biggest_lead": 28,
      "lead_changes": 1
     },
     "leaders": [
      {
       "name": "Jabari Smith Jr.",
       "pts": 17,
-      "reb": 5,
+      "reb": 6,
       "ast": 0,
-      "min": "23:36"
+      "min": "24:57"
+     },
+     {
+      "name": "Alperen Sengun",
+      "pts": 17,
+      "reb": 7,
+      "ast": 2,
+      "min": "28:56"
      },
      {
       "name": "Kevin Durant",
@@ -754,28 +765,21 @@
       "reb": 2,
       "ast": 4,
       "min": "25:24"
-     },
-     {
-      "name": "Alperen Sengun",
-      "pts": 15,
-      "reb": 7,
-      "ast": 2,
-      "min": "27:35"
      }
     ]
    },
    "away": {
     "team": "PHI",
-    "score": 75,
+    "score": 77,
     "periods": [
      26,
      24,
      25,
-     0
+     2
     ],
     "stats": {
-     "fgm": 30,
-     "fga": 68,
+     "fgm": 31,
+     "fga": 71,
      "fg3m": 9,
      "fg3a": 26,
      "ftm": 6,
@@ -783,7 +787,7 @@
      "oreb": 6,
      "dreb": 21,
      "tov": 8,
-     "pf": 12,
+     "pf": 13,
      "ast": 21,
      "stl": 4,
      "blk": 1,
@@ -791,7 +795,7 @@
      "pts_second_chance": 8,
      "pts_fast_break": 11,
      "pts_off_tov": 6,
-     "pts_bench": 18,
+     "pts_bench": 20,
      "biggest_lead": 8,
      "lead_changes": 1
     },
@@ -808,14 +812,14 @@
       "pts": 14,
       "reb": 4,
       "ast": 7,
-      "min": "28:20"
+      "min": "29:41"
      },
      {
       "name": "Kentavious Caldwell-Pope",
       "pts": 12,
       "reb": 2,
       "ast": 3,
-      "min": "22:34"
+      "min": "23:55"
      }
     ]
    },
@@ -859,6 +863,10 @@
     {
      "t": 37.1,
      "m": 24
+    },
+    {
+     "t": 38.4,
+     "m": 28
     }
    ]
   }
