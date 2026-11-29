@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:35:17+00:00",
+ "updated": "2026-11-29T03:45:19+00:00",
  "board_date": "2026-11-28",
  "games": [
   {
@@ -709,39 +709,39 @@
   {
    "game_id": "0022600301",
    "tip_utc": "2026-11-29T01:30:00Z",
-   "status": 2,
-   "status_text": "Q4 4:28",
+   "status": 3,
+   "status_text": "Final",
    "period": 4,
-   "clock": "4:28",
+   "clock": "0:00",
    "home": {
     "team": "HOU",
-    "score": 121,
+    "score": 131,
     "periods": [
      36,
      26,
      31,
-     28
+     38
     ],
     "stats": {
-     "fgm": 47,
-     "fga": 78,
-     "fg3m": 15,
-     "fg3a": 29,
+     "fgm": 51,
+     "fga": 86,
+     "fg3m": 17,
+     "fg3a": 35,
      "ftm": 12,
      "fta": 13,
      "oreb": 6,
-     "dreb": 32,
-     "tov": 7,
-     "pf": 9,
-     "ast": 34,
-     "stl": 4,
+     "dreb": 35,
+     "tov": 9,
+     "pf": 11,
+     "ast": 36,
+     "stl": 6,
      "blk": 4,
-     "pts_paint": 62,
+     "pts_paint": 66,
      "pts_second_chance": 11,
-     "pts_fast_break": 25,
-     "pts_off_tov": 17,
-     "pts_bench": 34,
-     "biggest_lead": 36,
+     "pts_fast_break": 32,
+     "pts_off_tov": 21,
+     "pts_bench": 44,
+     "biggest_lead": 42,
      "lead_changes": 1
     },
     "leaders": [
@@ -770,32 +770,32 @@
    },
    "away": {
     "team": "PHI",
-    "score": 85,
+    "score": 93,
     "periods": [
      26,
      24,
      25,
-     10
+     18
     ],
     "stats": {
-     "fgm": 35,
-     "fga": 81,
+     "fgm": 38,
+     "fga": 88,
      "fg3m": 9,
-     "fg3a": 31,
-     "ftm": 6,
-     "fta": 8,
-     "oreb": 7,
-     "dreb": 24,
-     "tov": 9,
+     "fg3a": 34,
+     "ftm": 8,
+     "fta": 11,
+     "oreb": 8,
+     "dreb": 27,
+     "tov": 11,
      "pf": 14,
-     "ast": 22,
+     "ast": 23,
      "stl": 5,
      "blk": 1,
-     "pts_paint": 44,
+     "pts_paint": 48,
      "pts_second_chance": 8,
-     "pts_fast_break": 11,
-     "pts_off_tov": 6,
-     "pts_bench": 26,
+     "pts_fast_break": 13,
+     "pts_off_tov": 8,
+     "pts_bench": 34,
      "biggest_lead": 8,
      "lead_changes": 1
     },
@@ -871,6 +871,10 @@
     {
      "t": 43.5,
      "m": 36
+    },
+    {
+     "t": 48.0,
+     "m": 38
     }
    ]
   }
