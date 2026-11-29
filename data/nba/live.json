@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T00:25:17+00:00",
+ "updated": "2026-11-29T00:35:21+00:00",
  "board_date": "2026-11-28",
  "games": [
   {
@@ -178,116 +178,116 @@
    "game_id": "0022600298",
    "tip_utc": "2026-11-28T23:00:00Z",
    "status": 2,
-   "status_text": "Q3 9:16",
+   "status_text": "Q3 4:36",
    "period": 3,
-   "clock": "9:16",
+   "clock": "4:36",
    "home": {
     "team": "CHA",
-    "score": 62,
+    "score": 73,
     "periods": [
      21,
      29,
-     12,
+     23,
      0
     ],
     "stats": {
-     "fgm": 23,
-     "fga": 55,
+     "fgm": 27,
+     "fga": 63,
      "fg3m": 7,
-     "fg3a": 26,
-     "ftm": 9,
-     "fta": 10,
-     "oreb": 8,
-     "dreb": 11,
-     "tov": 6,
-     "pf": 10,
-     "ast": 14,
+     "fg3a": 28,
+     "ftm": 12,
+     "fta": 13,
+     "oreb": 9,
+     "dreb": 12,
+     "tov": 7,
+     "pf": 11,
+     "ast": 18,
      "stl": 4,
      "blk": 2,
-     "pts_paint": 26,
+     "pts_paint": 34,
      "pts_second_chance": 11,
      "pts_fast_break": 9,
      "pts_off_tov": 13,
-     "pts_bench": 19,
+     "pts_bench": 21,
      "biggest_lead": 2,
      "lead_changes": 1
     },
     "leaders": [
      {
       "name": "Coby White",
-      "pts": 26,
+      "pts": 28,
       "reb": 1,
-      "ast": 1,
-      "min": "16:53"
+      "ast": 2,
+      "min": "21:33"
      },
      {
       "name": "Naz Reid",
-      "pts": 15,
+      "pts": 16,
       "reb": 1,
       "ast": 2,
-      "min": "21:31"
+      "min": "26:11"
      },
      {
       "name": "Grayson Allen",
-      "pts": 7,
+      "pts": 9,
       "reb": 0,
-      "ast": 1,
-      "min": "13:34"
+      "ast": 2,
+      "min": "15:56"
      }
     ]
    },
    "away": {
     "team": "BKN",
-    "score": 78,
+    "score": 87,
     "periods": [
      39,
      34,
-     5,
+     14,
      0
     ],
     "stats": {
-     "fgm": 29,
-     "fga": 46,
-     "fg3m": 13,
-     "fg3a": 22,
+     "fgm": 33,
+     "fga": 53,
+     "fg3m": 14,
+     "fg3a": 26,
      "ftm": 7,
      "fta": 9,
      "oreb": 5,
-     "dreb": 21,
-     "tov": 10,
-     "pf": 12,
-     "ast": 18,
-     "stl": 3,
+     "dreb": 24,
+     "tov": 12,
+     "pf": 14,
+     "ast": 21,
+     "stl": 4,
      "blk": 1,
-     "pts_paint": 26,
+     "pts_paint": 30,
      "pts_second_chance": 11,
-     "pts_fast_break": 9,
-     "pts_off_tov": 7,
-     "pts_bench": 21,
+     "pts_fast_break": 14,
+     "pts_off_tov": 9,
+     "pts_bench": 24,
      "biggest_lead": 27,
      "lead_changes": 1
     },
     "leaders": [
      {
+      "name": "Julius Randle",
+      "pts": 22,
+      "reb": 5,
+      "ast": 3,
+      "min": "24:32"
+     },
+     {
       "name": "Michael Porter Jr.",
       "pts": 21,
       "reb": 6,
-      "ast": 1,
-      "min": "21:21"
-     },
-     {
-      "name": "Julius Randle",
-      "pts": 18,
-      "reb": 4,
-      "ast": 3,
-      "min": "19:52"
+      "ast": 2,
+      "min": "26:01"
      },
      {
       "name": "Egor Dëmin",
       "pts": 14,
       "reb": 1,
       "ast": 2,
-      "min": "12:18"
+      "min": "14:40"
      }
     ]
    },
@@ -323,6 +323,10 @@
     {
      "t": 26.7,
      "m": -16
+    },
+    {
+     "t": 31.4,
+     "m": -14
     }
    ]
   },
