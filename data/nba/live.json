@@ -1,121 +1,121 @@
 {
- "updated": "2026-11-29T20:55:17+00:00",
+ "updated": "2026-11-29T21:05:18+00:00",
  "board_date": "2026-11-29",
  "games": [
   {
    "game_id": "0022600305",
    "tip_utc": "2026-11-29T20:30:00Z",
    "status": 2,
-   "status_text": "Q1 5:57",
+   "status_text": "Q1 2:41",
    "period": 1,
-   "clock": "5:57",
+   "clock": "2:41",
    "home": {
     "team": "CLE",
-    "score": 14,
+    "score": 24,
     "periods": [
-     14,
+     24,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 6,
-     "fga": 12,
-     "fg3m": 1,
-     "fg3a": 4,
-     "ftm": 1,
-     "fta": 2,
-     "oreb": 1,
+     "fgm": 10,
+     "fga": 18,
+     "fg3m": 2,
+     "fg3a": 7,
+     "ftm": 2,
+     "fta": 3,
+     "oreb": 2,
      "dreb": 4,
-     "tov": 3,
-     "pf": 4,
-     "ast": 5,
-     "stl": 1,
-     "blk": 1,
-     "pts_paint": 8,
-     "pts_second_chance": 2,
-     "pts_fast_break": 2,
+     "tov": 5,
+     "pf": 6,
+     "ast": 7,
+     "stl": 2,
+     "blk": 2,
+     "pts_paint": 14,
+     "pts_second_chance": 4,
+     "pts_fast_break": 4,
      "pts_off_tov": 2,
-     "pts_bench": 0,
+     "pts_bench": 6,
      "biggest_lead": 2,
      "lead_changes": 1
     },
     "leaders": [
      {
+      "name": "James Harden",
+      "pts": 7,
+      "reb": 2,
+      "ast": 2,
+      "min": "8:19"
+     },
+     {
       "name": "Jarrett Allen",
       "pts": 6,
-      "reb": 3,
+      "reb": 2,
       "ast": 0,
-      "min": "6:01"
+      "min": "7:12"
      },
      {
       "name": "Donovan Mitchell",
       "pts": 5,
       "reb": 0,
-      "ast": 2,
-      "min": "6:01"
-     },
-     {
-      "name": "James Harden",
-      "pts": 3,
-      "reb": 2,
-      "ast": 2,
-      "min": "6:01"
+      "ast": 3,
+      "min": "7:01"
      }
     ]
    },
    "away": {
     "team": "MIA",
-    "score": 15,
+    "score": 27,
     "periods": [
-     15,
+     27,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 6,
-     "fga": 11,
-     "fg3m": 1,
-     "fg3a": 1,
-     "ftm": 2,
-     "fta": 2,
-     "oreb": 1,
-     "dreb": 5,
-     "tov": 3,
-     "pf": 3,
-     "ast": 4,
-     "stl": 1,
+     "fgm": 9,
+     "fga": 15,
+     "fg3m": 3,
+     "fg3a": 4,
+     "ftm": 6,
+     "fta": 6,
+     "oreb": 2,
+     "dreb": 6,
+     "tov": 5,
+     "pf": 5,
+     "ast": 7,
+     "stl": 2,
      "blk": 1,
-     "pts_paint": 10,
-     "pts_second_chance": 2,
-     "pts_fast_break": 2,
-     "pts_off_tov": 3,
-     "pts_bench": 4,
-     "biggest_lead": 5,
+     "pts_paint": 12,
+     "pts_second_chance": 4,
+     "pts_fast_break": 4,
+     "pts_off_tov": 8,
+     "pts_bench": 16,
+     "biggest_lead": 7,
      "lead_changes": 1
     },
     "leaders": [
+     {
+      "name": "Giannis Antetokounmpo",
+      "pts": 10,
+      "reb": 2,
+      "ast": 1,
+      "min": "6:06"
+     },
      {
       "name": "Pelle Larsson",
       "pts": 4,
       "reb": 0,
       "ast": 1,
-      "min": "6:01"
-     },
-     {
-      "name": "Giannis Antetokounmpo",
-      "pts": 4,
-      "reb": 1,
-      "ast": 0,
-      "min": "2:48"
+      "min": "7:12"
      },
      {
       "name": "Klay Thompson",
       "pts": 3,
       "reb": 0,
       "ast": 0,
-      "min": "6:01"
+      "min": "8:35"
      }
     ]
    },
@@ -127,6 +127,10 @@
     {
      "t": 6.0,
      "m": -1
+    },
+    {
+     "t": 9.3,
+     "m": -3
     }
    ]
   },
