@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:25:16+00:00",
+ "updated": "2026-11-29T03:35:17+00:00",
  "board_date": "2026-11-28",
  "games": [
   {
@@ -710,92 +710,92 @@
    "game_id": "0022600301",
    "tip_utc": "2026-11-29T01:30:00Z",
    "status": 2,
-   "status_text": "Q4 9:34",
+   "status_text": "Q4 4:28",
    "period": 4,
-   "clock": "9:34",
+   "clock": "4:28",
    "home": {
     "team": "HOU",
-    "score": 105,
+    "score": 121,
     "periods": [
      36,
      26,
      31,
-     12
+     28
     ],
     "stats": {
-     "fgm": 41,
-     "fga": 69,
-     "fg3m": 13,
-     "fg3a": 24,
-     "ftm": 10,
-     "fta": 10,
-     "oreb": 5,
-     "dreb": 27,
-     "tov": 6,
-     "pf": 8,
-     "ast": 28,
+     "fgm": 47,
+     "fga": 78,
+     "fg3m": 15,
+     "fg3a": 29,
+     "ftm": 12,
+     "fta": 13,
+     "oreb": 6,
+     "dreb": 32,
+     "tov": 7,
+     "pf": 9,
+     "ast": 34,
      "stl": 4,
      "blk": 4,
-     "pts_paint": 54,
-     "pts_second_chance": 8,
-     "pts_fast_break": 21,
+     "pts_paint": 62,
+     "pts_second_chance": 11,
+     "pts_fast_break": 25,
      "pts_off_tov": 17,
-     "pts_bench": 26,
-     "biggest_lead": 28,
+     "pts_bench": 34,
+     "biggest_lead": 36,
      "lead_changes": 1
     },
     "leaders": [
+     {
+      "name": "Alperen Sengun",
+      "pts": 21,
+      "reb": 7,
+      "ast": 4,
+      "min": "31:26"
+     },
+     {
+      "name": "Amen Thompson",
+      "pts": 20,
+      "reb": 5,
+      "ast": 5,
+      "min": "26:15"
+     },
      {
       "name": "Jabari Smith Jr.",
       "pts": 17,
       "reb": 6,
       "ast": 0,
-      "min": "24:57"
-     },
-     {
-      "name": "Alperen Sengun",
-      "pts": 17,
-      "reb": 7,
-      "ast": 2,
-      "min": "28:56"
-     },
-     {
-      "name": "Kevin Durant",
-      "pts": 16,
-      "reb": 2,
-      "ast": 4,
-      "min": "25:24"
+      "min": "27:27"
      }
     ]
    },
    "away": {
     "team": "PHI",
-    "score": 77,
+    "score": 85,
     "periods": [
      26,
      24,
      25,
-     2
+     10
     ],
     "stats": {
-     "fgm": 31,
-     "fga": 71,
+     "fgm": 35,
+     "fga": 81,
      "fg3m": 9,
-     "fg3a": 26,
+     "fg3a": 31,
      "ftm": 6,
      "fta": 8,
-     "oreb": 6,
-     "dreb": 21,
-     "tov": 8,
-     "pf": 13,
-     "ast": 21,
-     "stl": 4,
+     "oreb": 7,
+     "dreb": 24,
+     "tov": 9,
+     "pf": 14,
+     "ast": 22,
+     "stl": 5,
      "blk": 1,
-     "pts_paint": 36,
+     "pts_paint": 44,
      "pts_second_chance": 8,
      "pts_fast_break": 11,
      "pts_off_tov": 6,
-     "pts_bench": 20,
+     "pts_bench": 26,
      "biggest_lead": 8,
      "lead_changes": 1
     },
@@ -808,18 +808,18 @@
       "min": "25:31"
      },
      {
+      "name": "Kentavious Caldwell-Pope",
+      "pts": 14,
+      "reb": 2,
+      "ast": 4,
+      "min": "25:23"
+     },
+     {
       "name": "VJ Edgecombe",
       "pts": 14,
       "reb": 4,
       "ast": 7,
-      "min": "29:41"
-     },
-     {
-      "name": "Kentavious Caldwell-Pope",
-      "pts": 12,
-      "reb": 2,
-      "ast": 3,
-      "min": "23:55"
+      "min": "31:09"
      }
     ]
    },
@@ -867,6 +867,10 @@
     {
      "t": 38.4,
      "m": 28
+    },
+    {
+     "t": 43.5,
+     "m": 36
     }
    ]
   }
