@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T00:45:22+00:00",
+ "updated": "2026-11-29T00:55:16+00:00",
  "board_date": "2026-11-28",
  "games": [
   {
@@ -178,37 +178,37 @@
    "game_id": "0022600298",
    "tip_utc": "2026-11-28T23:00:00Z",
    "status": 2,
-   "status_text": "Q3 2:14",
-   "period": 3,
-   "clock": "2:14",
+   "status_text": "Q4 11:13",
+   "period": 4,
+   "clock": "11:13",
    "home": {
     "team": "CHA",
-    "score": 79,
+    "score": 88,
     "periods": [
      21,
      29,
-     29,
+     38,
      0
     ],
     "stats": {
-     "fgm": 29,
-     "fga": 66,
-     "fg3m": 9,
-     "fg3a": 31,
-     "ftm": 12,
-     "fta": 13,
-     "oreb": 10,
-     "dreb": 13,
+     "fgm": 32,
+     "fga": 72,
+     "fg3m": 10,
+     "fg3a": 33,
+     "ftm": 14,
+     "fta": 15,
+     "oreb": 12,
+     "dreb": 15,
      "tov": 8,
-     "pf": 12,
-     "ast": 20,
-     "stl": 4,
+     "pf": 14,
+     "ast": 23,
+     "stl": 5,
      "blk": 2,
-     "pts_paint": 34,
-     "pts_second_chance": 14,
+     "pts_paint": 38,
+     "pts_second_chance": 19,
      "pts_fast_break": 9,
-     "pts_off_tov": 13,
-     "pts_bench": 27,
+     "pts_off_tov": 16,
+     "pts_bench": 36,
      "biggest_lead": 2,
      "lead_changes": 1
     },
@@ -218,52 +218,52 @@
       "pts": 28,
       "reb": 1,
       "ast": 2,
-      "min": "21:33"
+      "min": "22:20"
      },
      {
       "name": "Naz Reid",
       "pts": 16,
       "reb": 1,
       "ast": 2,
-      "min": "26:11"
+      "min": "26:58"
      },
      {
       "name": "Grayson Allen",
-      "pts": 12,
+      "pts": 14,
       "reb": 1,
       "ast": 2,
-      "min": "18:05"
+      "min": "20:32"
      }
     ]
    },
    "away": {
     "team": "BKN",
-    "score": 92,
+    "score": 96,
     "periods": [
      39,
      34,
-     19,
+     23,
      0
     ],
     "stats": {
-     "fgm": 35,
-     "fga": 56,
+     "fgm": 36,
+     "fga": 60,
      "fg3m": 15,
-     "fg3a": 28,
-     "ftm": 7,
-     "fta": 11,
-     "oreb": 5,
-     "dreb": 24,
-     "tov": 13,
-     "pf": 14,
-     "ast": 23,
+     "fg3a": 30,
+     "ftm": 9,
+     "fta": 13,
+     "oreb": 6,
+     "dreb": 25,
+     "tov": 14,
+     "pf": 16,
+     "ast": 24,
      "stl": 5,
-     "blk": 1,
-     "pts_paint": 32,
-     "pts_second_chance": 14,
+     "blk": 2,
+     "pts_paint": 34,
+     "pts_second_chance": 16,
      "pts_fast_break": 16,
      "pts_off_tov": 11,
-     "pts_bench": 27,
+     "pts_bench": 31,
      "biggest_lead": 27,
      "lead_changes": 1
     },
@@ -273,21 +273,21 @@
       "pts": 23,
       "reb": 6,
       "ast": 2,
-      "min": "28:10"
+      "min": "28:23"
      },
      {
       "name": "Julius Randle",
       "pts": 22,
       "reb": 5,
       "ast": 3,
-      "min": "24:32"
+      "min": "27:33"
      },
      {
       "name": "Egor Dëmin",
-      "pts": 14,
-      "reb": 1,
+      "pts": 16,
+      "reb": 2,
       "ast": 3,
-      "min": "16:49"
+      "min": "20:03"
      }
     ]
    },
@@ -331,6 +331,10 @@
     {
      "t": 33.8,
      "m": -13
+    },
+    {
+     "t": 36.8,
+     "m": -8
     }
    ]
   },
@@ -338,9 +342,9 @@
    "game_id": "0022600299",
    "tip_utc": "2026-11-29T01:00:00Z",
    "status": 1,
-   "status_text": "8:00 pm ET",
+   "status_text": "pregame",
    "period": 0,
-   "clock": "",
+   "clock": "0:00",
    "home": {
     "team": "CHI",
     "score": 0,
@@ -349,7 +353,30 @@
      0,
      0,
      0
-    ]
+    ],
+    "stats": {
+     "fgm": 0,
+     "fga": 0,
+     "fg3m": 0,
+     "fg3a": 0,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 0,
+     "tov": 0,
+     "pf": 0,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 0,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 0,
+     "lead_changes": 0
+    },
+    "leaders": []
    },
    "away": {
     "team": "IND",
@@ -359,7 +386,30 @@
      0,
      0,
      0
-    ]
+    ],
+    "stats": {
+     "fgm": 0,
+     "fga": 0,
+     "fg3m": 0,
+     "fg3a": 0,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 0,
+     "tov": 0,
+     "pf": 0,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 0,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 0,
+     "lead_changes": 0
+    },
+    "leaders": []
    },
    "history": []
   },
@@ -367,9 +417,9 @@
    "game_id": "0022600300",
    "tip_utc": "2026-11-29T01:00:00Z",
    "status": 1,
-   "status_text": "8:00 pm ET",
+   "status_text": "pregame",
    "period": 0,
-   "clock": "",
+   "clock": "0:00",
    "home": {
     "team": "MIL",
     "score": 0,
@@ -378,7 +428,30 @@
      0,
      0,
      0
-    ]
+    ],
+    "stats": {
+     "fgm": 0,
+     "fga": 0,
+     "fg3m": 0,
+     "fg3a": 0,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 0,
+     "tov": 0,
+     "pf": 0,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 0,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 0,
+     "lead_changes": 0
+    },
+    "leaders": []
    },
    "away": {
     "team": "OKC",
@@ -388,7 +461,30 @@
      0,
      0,
      0
-    ]
+    ],
+    "stats": {
+     "fgm": 0,
+     "fga": 0,
+     "fg3m": 0,
+     "fg3a": 0,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 0,
+     "tov": 0,
+     "pf": 0,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 0,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 0,
+     "lead_changes": 0
+    },
+    "leaders": []
    },
    "history": []
   },
