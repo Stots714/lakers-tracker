@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T02:25:21+00:00",
+ "updated": "2026-11-30T02:35:18+00:00",
  "board_date": "2026-11-29",
  "games": [
   {
@@ -1442,37 +1442,37 @@
    "game_id": "0022600310",
    "tip_utc": "2026-11-30T01:30:00Z",
    "status": 2,
-   "status_text": "Q2 2:39",
+   "status_text": "Half",
    "period": 2,
-   "clock": "2:39",
+   "clock": "0:00",
    "home": {
     "team": "GSW",
-    "score": 46,
+    "score": 50,
     "periods": [
      22,
-     24,
+     28,
      0,
      0
     ],
     "stats": {
-     "fgm": 18,
-     "fga": 40,
+     "fgm": 20,
+     "fga": 46,
      "fg3m": 7,
-     "fg3a": 22,
+     "fg3a": 25,
      "ftm": 3,
      "fta": 4,
-     "oreb": 6,
-     "dreb": 14,
-     "tov": 7,
-     "pf": 4,
-     "ast": 12,
+     "oreb": 7,
+     "dreb": 18,
+     "tov": 8,
+     "pf": 5,
+     "ast": 13,
      "stl": 2,
-     "blk": 1,
-     "pts_paint": 22,
-     "pts_second_chance": 6,
+     "blk": 2,
+     "pts_paint": 26,
+     "pts_second_chance": 8,
      "pts_fast_break": 5,
      "pts_off_tov": 5,
-     "pts_bench": 18,
+     "pts_bench": 20,
      "biggest_lead": 0,
      "lead_changes": 0
     },
@@ -1480,16 +1480,16 @@
      {
       "name": "Yaxel Lendeborg",
       "pts": 14,
-      "reb": 3,
+      "reb": 4,
       "ast": 1,
-      "min": "14:34"
+      "min": "17:29"
      },
      {
       "name": "Brandin Podziemski",
       "pts": 10,
       "reb": 1,
       "ast": 1,
-      "min": "12:39"
+      "min": "14:36"
      },
      {
       "name": "Brandon Williams",
@@ -1502,32 +1502,32 @@
    },
    "away": {
     "team": "LAC",
-    "score": 55,
+    "score": 59,
     "periods": [
      31,
-     24,
+     28,
      0,
      0
     ],
     "stats": {
-     "fgm": 22,
-     "fga": 41,
-     "fg3m": 9,
-     "fg3a": 20,
-     "ftm": 2,
-     "fta": 4,
+     "fgm": 23,
+     "fga": 46,
+     "fg3m": 10,
+     "fg3a": 23,
+     "ftm": 3,
+     "fta": 6,
      "oreb": 5,
-     "dreb": 16,
+     "dreb": 18,
      "tov": 5,
      "pf": 5,
-     "ast": 15,
+     "ast": 16,
      "stl": 4,
      "blk": 1,
      "pts_paint": 18,
      "pts_second_chance": 3,
      "pts_fast_break": 8,
-     "pts_off_tov": 11,
-     "pts_bench": 16,
+     "pts_off_tov": 12,
+     "pts_bench": 19,
      "biggest_lead": 16,
      "lead_changes": 0
     },
@@ -1537,21 +1537,21 @@
       "pts": 14,
       "reb": 6,
       "ast": 1,
-      "min": "16:34"
-     },
-     {
-      "name": "Derrick Jones Jr.",
-      "pts": 9,
-      "reb": 2,
-      "ast": 1,
-      "min": "11:22"
+      "min": "17:43"
      },
      {
       "name": "Max Strus",
-      "pts": 9,
+      "pts": 12,
       "reb": 2,
       "ast": 2,
-      "min": "11:21"
+      "min": "13:07"
+     },
+     {
+      "name": "Derrick Jones Jr.",
+      "pts": 10,
+      "reb": 3,
+      "ast": 1,
+      "min": "14:17"
      }
     ]
    },
@@ -1575,6 +1575,10 @@
     {
      "t": 21.4,
      "m": -9
+    },
+    {
+     "t": 24.0,
+     "m": -9
     }
    ]
   },
@@ -1582,94 +1586,94 @@
    "game_id": "0022600311",
    "tip_utc": "2026-11-30T02:00:00Z",
    "status": 2,
-   "status_text": "Q1 4:25",
+   "status_text": "Q1 :56.9",
    "period": 1,
-   "clock": "4:25",
+   "clock": "0:57",
    "home": {
     "team": "SAC",
-    "score": 13,
+    "score": 21,
     "periods": [
-     13,
+     21,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 5,
-     "fga": 15,
-     "fg3m": 1,
-     "fg3a": 5,
-     "ftm": 2,
-     "fta": 2,
+     "fgm": 8,
+     "fga": 20,
+     "fg3m": 2,
+     "fg3a": 7,
+     "ftm": 3,
+     "fta": 3,
      "oreb": 3,
-     "dreb": 7,
-     "tov": 3,
-     "pf": 3,
-     "ast": 3,
-     "stl": 0,
-     "blk": 0,
-     "pts_paint": 6,
+     "dreb": 11,
+     "tov": 4,
+     "pf": 5,
+     "ast": 4,
+     "stl": 1,
+     "blk": 1,
+     "pts_paint": 8,
      "pts_second_chance": 4,
-     "pts_fast_break": 0,
+     "pts_fast_break": 3,
      "pts_off_tov": 0,
-     "pts_bench": 0,
+     "pts_bench": 6,
      "biggest_lead": 6,
-     "lead_changes": 3
+     "lead_changes": 4
     },
     "leaders": [
      {
       "name": "Darius Acuff Jr.",
-      "pts": 9,
-      "reb": 1,
+      "pts": 11,
+      "reb": 2,
+      "ast": 1,
+      "min": "9:10"
+     },
+     {
+      "name": "Malik Monk",
+      "pts": 6,
+      "reb": 2,
       "ast": 0,
-      "min": "7:32"
+      "min": "4:48"
      },
      {
       "name": "Keegan Murray",
       "pts": 2,
-      "reb": 0,
+      "reb": 1,
       "ast": 0,
       "min": "5:32"
-     },
-     {
-      "name": "De'Andre Hunter",
-      "pts": 2,
-      "reb": 1,
-      "ast": 1,
-      "min": "7:32"
      }
     ]
    },
    "away": {
     "team": "MIN",
-    "score": 17,
+    "score": 21,
     "periods": [
-     17,
+     21,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 5,
-     "fga": 12,
+     "fgm": 7,
+     "fga": 20,
      "fg3m": 3,
-     "fg3a": 5,
+     "fg3a": 8,
      "ftm": 4,
-     "fta": 4,
-     "oreb": 0,
-     "dreb": 7,
-     "tov": 2,
-     "pf": 3,
-     "ast": 4,
+     "fta": 6,
+     "oreb": 2,
+     "dreb": 9,
+     "tov": 3,
+     "pf": 6,
+     "ast": 6,
      "stl": 2,
-     "blk": 2,
-     "pts_paint": 4,
-     "pts_second_chance": 0,
-     "pts_fast_break": 4,
+     "blk": 3,
+     "pts_paint": 8,
+     "pts_second_chance": 2,
+     "pts_fast_break": 6,
      "pts_off_tov": 3,
-     "pts_bench": 3,
+     "pts_bench": 5,
      "biggest_lead": 4,
-     "lead_changes": 3
+     "lead_changes": 4
     },
     "leaders": [
      {
@@ -1677,21 +1681,21 @@
       "pts": 10,
       "reb": 2,
       "ast": 0,
-      "min": "7:32"
+      "min": "8:43"
+     },
+     {
+      "name": "Rudy Gobert",
+      "pts": 4,
+      "reb": 3,
+      "ast": 1,
+      "min": "6:35"
      },
      {
       "name": "Bones Hyland",
       "pts": 3,
-      "reb": 1,
-      "ast": 0,
-      "min": "2:00"
-     },
-     {
-      "name": "Jonathan Kuminga",
-      "pts": 2,
-      "reb": 0,
+      "reb": 2,
       "ast": 1,
-      "min": "6:15"
+      "min": "5:31"
      }
     ]
    },
@@ -1703,6 +1707,10 @@
     {
      "t": 7.6,
      "m": -4
+    },
+    {
+     "t": 11.1,
+     "m": 0
     }
    ]
   }
