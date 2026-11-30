@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:30:22+00:00",
+ "updated": "2026-11-30T01:35:24+00:00",
  "board_date": "2026-11-29",
  "games": [
   {
@@ -709,33 +709,33 @@
   {
    "game_id": "0022600306",
    "tip_utc": "2026-11-29T23:00:00Z",
-   "status": 2,
-   "status_text": "Q4 :15.7",
+   "status": 3,
+   "status_text": "Final",
    "period": 4,
-   "clock": "0:16",
+   "clock": "0:00",
    "home": {
     "team": "DET",
-    "score": 100,
+    "score": 101,
     "periods": [
      18,
      34,
      23,
-     25
+     26
     ],
     "stats": {
      "fgm": 39,
-     "fga": 84,
+     "fga": 85,
      "fg3m": 11,
-     "fg3a": 32,
-     "ftm": 11,
-     "fta": 16,
+     "fg3a": 33,
+     "ftm": 12,
+     "fta": 17,
      "oreb": 14,
      "dreb": 17,
      "tov": 13,
-     "pf": 18,
+     "pf": 20,
      "ast": 27,
      "stl": 9,
-     "blk": 3,
+     "blk": 4,
      "pts_paint": 46,
      "pts_second_chance": 4,
      "pts_fast_break": 22,
@@ -750,45 +750,45 @@
       "pts": 23,
       "reb": 2,
       "ast": 4,
-      "min": "32:59"
+      "min": "33:14"
      },
      {
       "name": "Paul Reed",
       "pts": 16,
       "reb": 4,
       "ast": 3,
-      "min": "28:07"
+      "min": "28:23"
      },
      {
       "name": "Ronald Holland II",
       "pts": 16,
       "reb": 3,
       "ast": 0,
-      "min": "20:14"
+      "min": "20:15"
      }
     ]
    },
    "away": {
     "team": "ORL",
-    "score": 105,
+    "score": 108,
     "periods": [
      29,
      23,
      29,
-     24
+     27
     ],
     "stats": {
      "fgm": 38,
      "fga": 80,
      "fg3m": 13,
      "fg3a": 32,
-     "ftm": 16,
-     "fta": 23,
-     "oreb": 19,
-     "dreb": 30,
+     "ftm": 19,
+     "fta": 27,
+     "oreb": 20,
+     "dreb": 31,
      "tov": 21,
      "pf": 21,
-     "ast": 27,
+     "ast": 28,
      "stl": 9,
      "blk": 3,
      "pts_paint": 44,
@@ -802,24 +802,24 @@
     "leaders": [
      {
       "name": "Franz Wagner",
-      "pts": 29,
+      "pts": 31,
       "reb": 7,
       "ast": 7,
-      "min": "36:30"
+      "min": "36:46"
      },
      {
       "name": "Desmond Bane",
       "pts": 27,
-      "reb": 5,
+      "reb": 6,
       "ast": 2,
-      "min": "33:37"
+      "min": "33:53"
      },
      {
-      "name": "Jalen Suggs",
+      "name": "Wendell Carter Jr.",
       "pts": 11,
-      "reb": 8,
-      "ast": 5,
-      "min": "32:37"
+      "reb": 10,
+      "ast": 2,
+      "min": "38:14"
      }
     ]
    },
@@ -883,6 +883,10 @@
     {
      "t": 47.7,
      "m": -5
+    },
+    {
+     "t": 48.0,
+     "m": -7
     }
    ]
   },
@@ -1246,35 +1250,35 @@
    "game_id": "0022600309",
    "tip_utc": "2026-11-29T23:00:00Z",
    "status": 2,
-   "status_text": "Q4 4:34",
+   "status_text": "Q4 3:01",
    "period": 4,
-   "clock": "4:34",
+   "clock": "3:01",
    "home": {
     "team": "POR",
-    "score": 96,
+    "score": 100,
     "periods": [
      25,
      25,
      25,
-     21
+     25
     ],
     "stats": {
-     "fgm": 30,
-     "fga": 77,
+     "fgm": 32,
+     "fga": 81,
      "fg3m": 10,
-     "fg3a": 41,
+     "fg3a": 42,
      "ftm": 26,
      "fta": 30,
      "oreb": 14,
      "dreb": 31,
      "tov": 19,
-     "pf": 23,
+     "pf": 24,
      "ast": 17,
      "stl": 8,
      "blk": 12,
-     "pts_paint": 38,
+     "pts_paint": 42,
      "pts_second_chance": 12,
-     "pts_fast_break": 21,
+     "pts_fast_break": 18,
      "pts_off_tov": 18,
      "pts_bench": 39,
      "biggest_lead": 8,
@@ -1282,56 +1286,56 @@
     },
     "leaders": [
      {
+      "name": "Ja Morant",
+      "pts": 21,
+      "reb": 3,
+      "ast": 8,
+      "min": "25:02"
+     },
+     {
       "name": "Scoot Henderson",
       "pts": 20,
       "reb": 6,
       "ast": 4,
-      "min": "28:58"
+      "min": "30:31"
      },
      {
       "name": "Sidy Cissoko",
       "pts": 18,
       "reb": 5,
       "ast": 0,
-      "min": "35:43"
-     },
-     {
-      "name": "Ja Morant",
-      "pts": 17,
-      "reb": 3,
-      "ast": 8,
-      "min": "23:30"
+      "min": "35:44"
      }
     ]
    },
    "away": {
     "team": "NOP",
-    "score": 99,
+    "score": 104,
     "periods": [
      23,
      31,
      28,
-     17
+     22
     ],
     "stats": {
-     "fgm": 30,
-     "fga": 84,
+     "fgm": 31,
+     "fga": 85,
      "fg3m": 10,
      "fg3a": 29,
-     "ftm": 29,
-     "fta": 33,
+     "ftm": 32,
+     "fta": 37,
      "oreb": 14,
-     "dreb": 25,
+     "dreb": 26,
      "tov": 14,
-     "pf": 20,
+     "pf": 21,
      "ast": 18,
      "stl": 17,
-     "blk": 4,
+     "blk": 5,
      "pts_paint": 36,
      "pts_second_chance": 11,
      "pts_fast_break": 20,
      "pts_off_tov": 25,
-     "pts_bench": 53,
+     "pts_bench": 55,
      "biggest_lead": 15,
      "lead_changes": 7
     },
@@ -1341,21 +1345,21 @@
       "pts": 28,
       "reb": 5,
       "ast": 3,
-      "min": "30:07"
+      "min": "31:40"
+     },
+     {
+      "name": "Jordan Poole",
+      "pts": 22,
+      "reb": 1,
+      "ast": 0,
+      "min": "21:05"
      },
      {
       "name": "Derik Queen",
       "pts": 20,
       "reb": 10,
       "ast": 1,
-      "min": "26:31"
-     },
-     {
-      "name": "Jordan Poole",
-      "pts": 20,
-      "reb": 0,
-      "ast": 0,
-      "min": "19:32"
+      "min": "28:04"
      }
     ]
    },
@@ -1419,6 +1423,10 @@
     {
      "t": 43.4,
      "m": -3
+    },
+    {
+     "t": 45.0,
+     "m": -4
     }
    ]
   },
