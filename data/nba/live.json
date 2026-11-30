@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T02:05:19+00:00",
+ "updated": "2026-11-30T02:15:21+00:00",
  "board_date": "2026-11-29",
  "games": [
   {
@@ -1442,37 +1442,37 @@
    "game_id": "0022600310",
    "tip_utc": "2026-11-30T01:30:00Z",
    "status": 2,
-   "status_text": "Q2 11:47",
+   "status_text": "Q2 6:31",
    "period": 2,
-   "clock": "11:47",
+   "clock": "6:31",
    "home": {
     "team": "GSW",
-    "score": 22,
+    "score": 36,
     "periods": [
      22,
-     0,
+     14,
      0,
      0
     ],
     "stats": {
-     "fgm": 8,
-     "fga": 22,
-     "fg3m": 3,
-     "fg3a": 13,
+     "fgm": 14,
+     "fga": 32,
+     "fg3m": 5,
+     "fg3a": 17,
      "ftm": 3,
      "fta": 4,
-     "oreb": 4,
-     "dreb": 10,
-     "tov": 4,
-     "pf": 0,
-     "ast": 6,
+     "oreb": 5,
+     "dreb": 12,
+     "tov": 7,
+     "pf": 1,
+     "ast": 10,
      "stl": 1,
-     "blk": 2,
-     "pts_paint": 10,
+     "blk": 1,
+     "pts_paint": 18,
      "pts_second_chance": 6,
      "pts_fast_break": 5,
      "pts_off_tov": 2,
-     "pts_bench": 4,
+     "pts_bench": 12,
      "biggest_lead": 0,
      "lead_changes": 0
     },
@@ -1482,76 +1482,76 @@
       "pts": 10,
       "reb": 3,
       "ast": 1,
-      "min": "10:42"
+      "min": "10:58"
      },
      {
       "name": "Brandin Podziemski",
-      "pts": 6,
+      "pts": 10,
       "reb": 1,
       "ast": 1,
-      "min": "7:26"
+      "min": "12:39"
      },
      {
-      "name": "Charles Bassey",
-      "pts": 2,
-      "reb": 2,
-      "ast": 0,
-      "min": "6:08"
+      "name": "Brandon Williams",
+      "pts": 7,
+      "reb": 3,
+      "ast": 4,
+      "min": "9:47"
      }
     ]
    },
    "away": {
     "team": "LAC",
-    "score": 31,
+    "score": 49,
     "periods": [
      31,
-     0,
+     18,
      0,
      0
     ],
     "stats": {
-     "fgm": 13,
-     "fga": 27,
-     "fg3m": 5,
-     "fg3a": 13,
+     "fgm": 20,
+     "fga": 36,
+     "fg3m": 9,
+     "fg3a": 19,
      "ftm": 0,
      "fta": 0,
      "oreb": 4,
-     "dreb": 10,
-     "tov": 2,
-     "pf": 3,
-     "ast": 9,
-     "stl": 3,
-     "blk": 0,
-     "pts_paint": 10,
+     "dreb": 13,
+     "tov": 4,
+     "pf": 4,
+     "ast": 14,
+     "stl": 4,
+     "blk": 1,
+     "pts_paint": 14,
      "pts_second_chance": 2,
      "pts_fast_break": 8,
-     "pts_off_tov": 8,
-     "pts_bench": 5,
-     "biggest_lead": 12,
+     "pts_off_tov": 11,
+     "pts_bench": 16,
+     "biggest_lead": 16,
      "lead_changes": 0
     },
     "leaders": [
+     {
+      "name": "Rui Hachimura",
+      "pts": 12,
+      "reb": 5,
+      "ast": 1,
+      "min": "15:18"
+     },
      {
       "name": "Derrick Jones Jr.",
       "pts": 9,
       "reb": 1,
       "ast": 1,
-      "min": "7:30"
+      "min": "7:46"
      },
      {
-      "name": "Rui Hachimura",
-      "pts": 5,
-      "reb": 3,
-      "ast": 1,
-      "min": "10:05"
-     },
-     {
-      "name": "Brook Lopez",
-      "pts": 5,
-      "reb": 3,
-      "ast": 1,
-      "min": "7:30"
+      "name": "Max Strus",
+      "pts": 9,
+      "reb": 2,
+      "ast": 2,
+      "min": "11:21"
      }
     ]
    },
@@ -1567,37 +1567,41 @@
     {
      "t": 12.2,
      "m": -9
+    },
+    {
+     "t": 17.5,
+     "m": -13
     }
    ]
   },
   {
    "game_id": "0022600311",
    "tip_utc": "2026-11-30T02:00:00Z",
-   "status": 1,
-   "status_text": "pregame",
-   "period": 0,
-   "clock": "0:00",
+   "status": 2,
+   "status_text": "Q1 9:05",
+   "period": 1,
+   "clock": "9:05",
    "home": {
     "team": "SAC",
-    "score": 0,
+    "score": 6,
     "periods": [
-     0,
+     6,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 0,
-     "fga": 0,
-     "fg3m": 0,
-     "fg3a": 0,
-     "ftm": 0,
-     "fta": 0,
+     "fgm": 2,
+     "fga": 5,
+     "fg3m": 1,
+     "fg3a": 2,
+     "ftm": 1,
+     "fta": 1,
      "oreb": 0,
      "dreb": 0,
      "tov": 0,
-     "pf": 0,
-     "ast": 0,
+     "pf": 1,
+     "ast": 2,
      "stl": 0,
      "blk": 0,
      "pts_paint": 0,
@@ -1605,45 +1609,94 @@
      "pts_fast_break": 0,
      "pts_off_tov": 0,
      "pts_bench": 0,
-     "biggest_lead": 0,
-     "lead_changes": 0
+     "biggest_lead": 3,
+     "lead_changes": 1
     },
-    "leaders": []
+    "leaders": [
+     {
+      "name": "Darius Acuff Jr.",
+      "pts": 5,
+      "reb": 0,
+      "ast": 0,
+      "min": "2:55"
+     },
+     {
+      "name": "Keegan Murray",
+      "pts": 1,
+      "reb": 0,
+      "ast": 0,
+      "min": "2:55"
+     },
+     {
+      "name": "De'Andre Hunter",
+      "pts": 0,
+      "reb": 0,
+      "ast": 1,
+      "min": "2:55"
+     }
+    ]
    },
    "away": {
     "team": "MIN",
-    "score": 0,
+    "score": 7,
     "periods": [
-     0,
+     7,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 0,
-     "fga": 0,
-     "fg3m": 0,
-     "fg3a": 0,
-     "ftm": 0,
-     "fta": 0,
+     "fgm": 2,
+     "fga": 2,
+     "fg3m": 1,
+     "fg3a": 1,
+     "ftm": 2,
+     "fta": 2,
      "oreb": 0,
-     "dreb": 0,
-     "tov": 0,
-     "pf": 0,
-     "ast": 0,
+     "dreb": 3,
+     "tov": 2,
+     "pf": 3,
+     "ast": 2,
      "stl": 0,
      "blk": 0,
-     "pts_paint": 0,
+     "pts_paint": 2,
      "pts_second_chance": 0,
      "pts_fast_break": 0,
      "pts_off_tov": 0,
      "pts_bench": 0,
-     "biggest_lead": 0,
-     "lead_changes": 0
+     "biggest_lead": 2,
+     "lead_changes": 1
     },
-    "leaders": []
+    "leaders": [
+     {
+      "name": "Ayo Dosunmu",
+      "pts": 3,
+      "reb": 1,
+      "ast": 0,
+      "min": "2:55"
+     },
+     {
+      "name": "Jonathan Kuminga",
+      "pts": 2,
+      "reb": 0,
+      "ast": 1,
+      "min": "2:55"
+     },
+     {
+      "name": "Rudy Gobert",
+      "pts": 2,
+      "reb": 1,
+      "ast": 0,
+      "min": "2:55"
+     }
+    ]
    },
-   "history": []
+   "history": [
+    {
+     "t": 2.9,
+     "m": -1
+    }
+   ]
   }
  ],
  "source": "NBA.com live data via nba_api (cdn.nba.com)"
