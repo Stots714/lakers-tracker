@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T04:05:18+00:00",
+ "updated": "2026-11-30T04:15:19+00:00",
  "board_date": "2026-11-29",
  "games": [
   {
@@ -1610,35 +1610,35 @@
    "game_id": "0022600311",
    "tip_utc": "2026-11-30T02:00:00Z",
    "status": 2,
-   "status_text": "Q4 8:39",
+   "status_text": "Q4 5:32",
    "period": 4,
-   "clock": "8:39",
+   "clock": "5:32",
    "home": {
     "team": "SAC",
-    "score": 75,
+    "score": 82,
     "periods": [
      27,
      20,
      23,
-     5
+     12
     ],
     "stats": {
-     "fgm": 23,
-     "fga": 73,
-     "fg3m": 7,
-     "fg3a": 22,
-     "ftm": 22,
-     "fta": 25,
-     "oreb": 14,
-     "dreb": 24,
-     "tov": 14,
-     "pf": 19,
-     "ast": 11,
+     "fgm": 25,
+     "fga": 78,
+     "fg3m": 8,
+     "fg3a": 23,
+     "ftm": 24,
+     "fta": 27,
+     "oreb": 16,
+     "dreb": 29,
+     "tov": 17,
+     "pf": 21,
+     "ast": 12,
      "stl": 6,
-     "blk": 3,
-     "pts_paint": 26,
-     "pts_second_chance": 14,
-     "pts_fast_break": 3,
+     "blk": 2,
+     "pts_paint": 28,
+     "pts_second_chance": 16,
+     "pts_fast_break": 6,
      "pts_off_tov": 14,
      "pts_bench": 34,
      "biggest_lead": 6,
@@ -1650,14 +1650,14 @@
       "pts": 27,
       "reb": 5,
       "ast": 4,
-      "min": "29:48"
+      "min": "32:52"
      },
      {
       "name": "Malik Monk",
       "pts": 15,
-      "reb": 2,
+      "reb": 3,
       "ast": 1,
-      "min": "18:19"
+      "min": "21:23"
      },
      {
       "name": "Precious Achiuwa",
@@ -1670,33 +1670,33 @@
    },
    "away": {
     "team": "MIN",
-    "score": 97,
+    "score": 99,
     "periods": [
      25,
      36,
      26,
-     10
+     12
     ],
     "stats": {
-     "fgm": 37,
-     "fga": 74,
+     "fgm": 38,
+     "fga": 81,
      "fg3m": 10,
-     "fg3a": 29,
+     "fg3a": 31,
      "ftm": 13,
      "fta": 21,
      "oreb": 8,
-     "dreb": 36,
+     "dreb": 37,
      "tov": 12,
-     "pf": 18,
-     "ast": 22,
-     "stl": 7,
+     "pf": 20,
+     "ast": 23,
+     "stl": 8,
      "blk": 4,
-     "pts_paint": 48,
+     "pts_paint": 50,
      "pts_second_chance": 7,
      "pts_fast_break": 19,
-     "pts_off_tov": 11,
+     "pts_off_tov": 13,
      "pts_bench": 33,
-     "biggest_lead": 22,
+     "biggest_lead": 24,
      "lead_changes": 5
     },
     "leaders": [
@@ -1705,21 +1705,21 @@
       "pts": 28,
       "reb": 6,
       "ast": 4,
-      "min": "31:11"
+      "min": "31:55"
      },
      {
       "name": "Bones Hyland",
       "pts": 15,
       "reb": 5,
       "ast": 4,
-      "min": "21:25"
+      "min": "23:45"
      },
      {
-      "name": "Jonathan Kuminga",
-      "pts": 11,
-      "reb": 4,
-      "ast": 3,
-      "min": "28:58"
+      "name": "Rudy Gobert",
+      "pts": 13,
+      "reb": 10,
+      "ast": 1,
+      "min": "21:24"
      }
     ]
    },
@@ -1767,6 +1767,10 @@
     {
      "t": 39.4,
      "m": -22
+    },
+    {
+     "t": 42.5,
+     "m": -17
     }
    ]
   }
