@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:55:19+00:00",
+ "updated": "2026-11-30T02:05:19+00:00",
  "board_date": "2026-11-29",
  "games": [
   {
@@ -1442,54 +1442,54 @@
    "game_id": "0022600310",
    "tip_utc": "2026-11-30T01:30:00Z",
    "status": 2,
-   "status_text": "Q1 4:30",
-   "period": 1,
-   "clock": "4:30",
+   "status_text": "Q2 11:47",
+   "period": 2,
+   "clock": "11:47",
    "home": {
     "team": "GSW",
-    "score": 11,
+    "score": 22,
     "periods": [
-     11,
+     22,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 5,
-     "fga": 15,
-     "fg3m": 1,
-     "fg3a": 7,
-     "ftm": 0,
-     "fta": 0,
+     "fgm": 8,
+     "fga": 22,
+     "fg3m": 3,
+     "fg3a": 13,
+     "ftm": 3,
+     "fta": 4,
      "oreb": 4,
-     "dreb": 6,
+     "dreb": 10,
      "tov": 4,
      "pf": 0,
-     "ast": 3,
+     "ast": 6,
      "stl": 1,
-     "blk": 1,
-     "pts_paint": 8,
+     "blk": 2,
+     "pts_paint": 10,
      "pts_second_chance": 6,
-     "pts_fast_break": 2,
+     "pts_fast_break": 5,
      "pts_off_tov": 2,
-     "pts_bench": 0,
+     "pts_bench": 4,
      "biggest_lead": 0,
      "lead_changes": 0
     },
     "leaders": [
      {
       "name": "Yaxel Lendeborg",
-      "pts": 6,
+      "pts": 10,
       "reb": 3,
       "ast": 1,
-      "min": "7:30"
+      "min": "10:42"
      },
      {
       "name": "Brandin Podziemski",
-      "pts": 3,
+      "pts": 6,
       "reb": 1,
       "ast": 1,
-      "min": "6:08"
+      "min": "7:26"
      },
      {
       "name": "Charles Bassey",
@@ -1502,32 +1502,32 @@
    },
    "away": {
     "team": "LAC",
-    "score": 22,
+    "score": 31,
     "periods": [
-     22,
+     31,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 9,
-     "fga": 18,
-     "fg3m": 4,
-     "fg3a": 9,
+     "fgm": 13,
+     "fga": 27,
+     "fg3m": 5,
+     "fg3a": 13,
      "ftm": 0,
      "fta": 0,
-     "oreb": 3,
-     "dreb": 6,
-     "tov": 1,
-     "pf": 1,
-     "ast": 6,
+     "oreb": 4,
+     "dreb": 10,
+     "tov": 2,
+     "pf": 3,
+     "ast": 9,
      "stl": 3,
      "blk": 0,
-     "pts_paint": 8,
-     "pts_second_chance": 0,
+     "pts_paint": 10,
+     "pts_second_chance": 2,
      "pts_fast_break": 8,
      "pts_off_tov": 8,
-     "pts_bench": 0,
+     "pts_bench": 5,
      "biggest_lead": 12,
      "lead_changes": 0
     },
@@ -1540,18 +1540,18 @@
       "min": "7:30"
      },
      {
+      "name": "Rui Hachimura",
+      "pts": 5,
+      "reb": 3,
+      "ast": 1,
+      "min": "10:05"
+     },
+     {
       "name": "Brook Lopez",
       "pts": 5,
       "reb": 3,
       "ast": 1,
       "min": "7:30"
-     },
-     {
-      "name": "Rui Hachimura",
-      "pts": 3,
-      "reb": 1,
-      "ast": 0,
-      "min": "6:08"
      }
     ]
    },
@@ -1563,6 +1563,10 @@
     {
      "t": 7.5,
      "m": -11
+    },
+    {
+     "t": 12.2,
+     "m": -9
     }
    ]
   },
