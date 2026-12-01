@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T03:10:20+00:00",
+ "updated": "2026-12-01T03:15:21+00:00",
  "board_date": "2026-11-30",
  "games": [
   {
@@ -714,32 +714,32 @@
    "game_id": "0022600316",
    "tip_utc": "2026-12-01T01:00:00Z",
    "status": 2,
-   "status_text": "Q4 8:16",
+   "status_text": "Q4 6:41",
    "period": 4,
-   "clock": "8:16",
+   "clock": "6:41",
    "home": {
     "team": "DAL",
-    "score": 76,
+    "score": 82,
     "periods": [
      23,
      26,
      22,
-     5
+     11
     ],
     "stats": {
-     "fgm": 25,
-     "fga": 62,
-     "fg3m": 7,
-     "fg3a": 31,
+     "fgm": 27,
+     "fga": 65,
+     "fg3m": 9,
+     "fg3a": 33,
      "ftm": 19,
      "fta": 22,
      "oreb": 7,
-     "dreb": 21,
+     "dreb": 22,
      "tov": 21,
-     "pf": 25,
-     "ast": 16,
+     "pf": 26,
+     "ast": 18,
      "stl": 12,
-     "blk": 5,
+     "blk": 7,
      "pts_paint": 30,
      "pts_second_chance": 8,
      "pts_fast_break": 17,
@@ -757,46 +757,46 @@
       "min": "31:10"
      },
      {
+      "name": "Max Christie",
+      "pts": 17,
+      "reb": 4,
+      "ast": 1,
+      "min": "20:17"
+     },
+     {
       "name": "Kyrie Irving",
       "pts": 15,
       "reb": 2,
       "ast": 4,
       "min": "29:20"
-     },
-     {
-      "name": "Max Christie",
-      "pts": 11,
-      "reb": 3,
-      "ast": 1,
-      "min": "18:47"
      }
     ]
    },
    "away": {
     "team": "BOS",
-    "score": 103,
+    "score": 108,
     "periods": [
      26,
      33,
      36,
-     8
+     13
     ],
     "stats": {
-     "fgm": 39,
-     "fga": 72,
+     "fgm": 40,
+     "fga": 76,
      "fg3m": 13,
      "fg3a": 31,
-     "ftm": 12,
-     "fta": 22,
-     "oreb": 11,
-     "dreb": 28,
+     "ftm": 15,
+     "fta": 26,
+     "oreb": 13,
+     "dreb": 29,
      "tov": 15,
-     "pf": 19,
+     "pf": 20,
      "ast": 31,
      "stl": 9,
      "blk": 2,
-     "pts_paint": 46,
-     "pts_second_chance": 16,
+     "pts_paint": 48,
+     "pts_second_chance": 19,
      "pts_fast_break": 8,
      "pts_off_tov": 33,
      "pts_bench": 28,
@@ -806,10 +806,10 @@
     "leaders": [
      {
       "name": "Jayson Tatum",
-      "pts": 20,
-      "reb": 6,
+      "pts": 22,
+      "reb": 7,
       "ast": 8,
-      "min": "30:25"
+      "min": "31:55"
      },
      {
       "name": "Baylor Scheierman",
@@ -820,10 +820,10 @@
      },
      {
       "name": "Jordan Walsh",
-      "pts": 14,
+      "pts": 17,
       "reb": 3,
       "ast": 0,
-      "min": "15:59"
+      "min": "16:55"
      }
     ]
    },
@@ -875,39 +875,43 @@
     {
      "t": 39.7,
      "m": -27
+    },
+    {
+     "t": 41.3,
+     "m": -26
     }
    ]
   },
   {
    "game_id": "0022600317",
    "tip_utc": "2026-12-01T01:00:00Z",
-   "status": 2,
-   "status_text": "Q4 :12.8",
+   "status": 3,
+   "status_text": "Final",
    "period": 4,
-   "clock": "0:13",
+   "clock": "0:00",
    "home": {
     "team": "MIL",
-    "score": 131,
+    "score": 132,
     "periods": [
      43,
      29,
      30,
-     29
+     30
     ],
     "stats": {
      "fgm": 50,
      "fga": 94,
      "fg3m": 20,
      "fg3a": 40,
-     "ftm": 11,
-     "fta": 16,
+     "ftm": 12,
+     "fta": 17,
      "oreb": 12,
-     "dreb": 40,
+     "dreb": 41,
      "tov": 13,
      "pf": 16,
      "ast": 38,
      "stl": 7,
-     "blk": 4,
+     "blk": 3,
      "pts_paint": 52,
      "pts_second_chance": 10,
      "pts_fast_break": 15,
@@ -922,21 +926,21 @@
       "pts": 21,
       "reb": 8,
       "ast": 8,
-      "min": "33:17"
+      "min": "33:30"
      },
      {
       "name": "Kel'el Ware",
-      "pts": 19,
+      "pts": 20,
       "reb": 10,
       "ast": 5,
-      "min": "28:59"
+      "min": "29:12"
      },
      {
       "name": "Tyler Herro",
       "pts": 19,
-      "reb": 2,
+      "reb": 3,
       "ast": 6,
-      "min": "31:46"
+      "min": "31:59"
      }
     ]
    },
@@ -951,9 +955,9 @@
     ],
     "stats": {
      "fgm": 42,
-     "fga": 92,
+     "fga": 93,
      "fg3m": 24,
-     "fg3a": 55,
+     "fg3a": 56,
      "ftm": 17,
      "fta": 23,
      "oreb": 11,
@@ -977,21 +981,21 @@
       "pts": 27,
       "reb": 5,
       "ast": 4,
-      "min": "34:55"
+      "min": "35:08"
      },
      {
       "name": "Stephon Castle",
       "pts": 27,
       "reb": 11,
       "ast": 8,
-      "min": "35:50"
+      "min": "36:03"
      },
      {
       "name": "Devin Vassell",
       "pts": 17,
       "reb": 4,
       "ast": 9,
-      "min": "35:47"
+      "min": "36:00"
      }
     ]
    },
@@ -1043,6 +1047,10 @@
     {
      "t": 47.8,
      "m": 6
+    },
+    {
+     "t": 48.0,
+     "m": 7
     }
    ]
   },
@@ -1050,116 +1058,116 @@
    "game_id": "0022600318",
    "tip_utc": "2026-12-01T03:00:00Z",
    "status": 2,
-   "status_text": "Q1 11:55",
+   "status_text": "Q1 8:30",
    "period": 1,
-   "clock": "11:55",
+   "clock": "8:30",
    "home": {
     "team": "SAC",
-    "score": 0,
+    "score": 6,
     "periods": [
-     0,
+     6,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 0,
-     "fga": 0,
+     "fgm": 3,
+     "fga": 5,
      "fg3m": 0,
-     "fg3a": 0,
+     "fg3a": 2,
      "ftm": 0,
      "fta": 0,
      "oreb": 0,
-     "dreb": 0,
-     "tov": 0,
-     "pf": 0,
-     "ast": 0,
+     "dreb": 5,
+     "tov": 2,
+     "pf": 2,
+     "ast": 2,
      "stl": 0,
      "blk": 0,
-     "pts_paint": 0,
+     "pts_paint": 2,
      "pts_second_chance": 0,
      "pts_fast_break": 0,
      "pts_off_tov": 0,
      "pts_bench": 0,
-     "biggest_lead": 0,
-     "lead_changes": 0
+     "biggest_lead": 2,
+     "lead_changes": 1
     },
     "leaders": [
+     {
+      "name": "Darius Acuff Jr.",
+      "pts": 4,
+      "reb": 0,
+      "ast": 0,
+      "min": "3:12"
+     },
+     {
+      "name": "Precious Achiuwa",
+      "pts": 2,
+      "reb": 2,
+      "ast": 0,
+      "min": "3:12"
+     },
      {
       "name": "De'Andre Hunter",
       "pts": 0,
       "reb": 0,
-      "ast": 0,
-      "min": "0:00"
-     },
-     {
-      "name": "Precious Achiuwa",
-      "pts": 0,
-      "reb": 0,
-      "ast": 0,
-      "min": "0:00"
-     },
-     {
-      "name": "Domantas Sabonis",
-      "pts": 0,
-      "reb": 0,
-      "ast": 0,
-      "min": "0:00"
+      "ast": 1,
+      "min": "3:12"
      }
     ]
    },
    "away": {
     "team": "NOP",
-    "score": 0,
+    "score": 8,
     "periods": [
-     0,
+     8,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 0,
-     "fga": 0,
+     "fgm": 3,
+     "fga": 7,
      "fg3m": 0,
-     "fg3a": 0,
-     "ftm": 0,
-     "fta": 0,
+     "fg3a": 2,
+     "ftm": 2,
+     "fta": 3,
      "oreb": 0,
-     "dreb": 0,
+     "dreb": 2,
      "tov": 0,
-     "pf": 0,
-     "ast": 0,
-     "stl": 0,
+     "pf": 1,
+     "ast": 1,
+     "stl": 2,
      "blk": 0,
-     "pts_paint": 0,
+     "pts_paint": 6,
      "pts_second_chance": 0,
-     "pts_fast_break": 0,
-     "pts_off_tov": 0,
+     "pts_fast_break": 2,
+     "pts_off_tov": 4,
      "pts_bench": 0,
-     "biggest_lead": 0,
-     "lead_changes": 0
+     "biggest_lead": 2,
+     "lead_changes": 1
     },
     "leaders": [
      {
-      "name": "Trendon Watford",
-      "pts": 0,
-      "reb": 0,
-      "ast": 0,
-      "min": "0:00"
-     },
-     {
       "name": "Zion Williamson",
-      "pts": 0,
-      "reb": 0,
+      "pts": 4,
+      "reb": 1,
       "ast": 0,
-      "min": "0:00"
+      "min": "3:12"
      },
      {
-      "name": "DeAndre Jordan",
-      "pts": 0,
+      "name": "Trendon Watford",
+      "pts": 2,
+      "reb": 0,
+      "ast": 1,
+      "min": "3:12"
+     },
+     {
+      "name": "Jeremiah Fears",
+      "pts": 2,
       "reb": 0,
       "ast": 0,
-      "min": "0:00"
+      "min": "3:12"
      }
     ]
    },
@@ -1167,6 +1175,10 @@
     {
      "t": 0.1,
      "m": 0
+    },
+    {
+     "t": 3.5,
+     "m": -2
     }
    ]
   }
