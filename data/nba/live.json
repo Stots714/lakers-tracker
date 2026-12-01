@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T03:50:20+00:00",
+ "updated": "2026-12-01T04:00:24+00:00",
  "board_date": "2026-11-30",
  "games": [
   {
@@ -1066,116 +1066,116 @@
    "game_id": "0022600318",
    "tip_utc": "2026-12-01T03:00:00Z",
    "status": 2,
-   "status_text": "Q2 7:27",
+   "status_text": "Q2 3:44",
    "period": 2,
-   "clock": "7:27",
+   "clock": "3:44",
    "home": {
     "team": "SAC",
-    "score": 24,
+    "score": 33,
     "periods": [
      22,
-     2,
+     11,
      0,
      0
     ],
     "stats": {
-     "fgm": 11,
-     "fga": 25,
-     "fg3m": 1,
-     "fg3a": 9,
+     "fgm": 15,
+     "fga": 36,
+     "fg3m": 2,
+     "fg3a": 13,
      "ftm": 1,
      "fta": 4,
-     "oreb": 0,
-     "dreb": 11,
+     "oreb": 4,
+     "dreb": 14,
      "tov": 7,
-     "pf": 8,
-     "ast": 7,
-     "stl": 4,
+     "pf": 10,
+     "ast": 10,
+     "stl": 5,
      "blk": 2,
-     "pts_paint": 16,
-     "pts_second_chance": 0,
+     "pts_paint": 22,
+     "pts_second_chance": 6,
      "pts_fast_break": 10,
-     "pts_off_tov": 4,
-     "pts_bench": 4,
+     "pts_off_tov": 8,
+     "pts_bench": 6,
      "biggest_lead": 2,
      "lead_changes": 1
     },
     "leaders": [
      {
       "name": "Darius Acuff Jr.",
-      "pts": 13,
+      "pts": 16,
       "reb": 0,
       "ast": 1,
-      "min": "13:09"
+      "min": "16:50"
      },
      {
       "name": "Keegan Murray",
-      "pts": 5,
-      "reb": 2,
-      "ast": 0,
-      "min": "10:23"
+      "pts": 9,
+      "reb": 4,
+      "ast": 1,
+      "min": "13:50"
      },
      {
       "name": "Precious Achiuwa",
       "pts": 2,
-      "reb": 1,
-      "ast": 0,
-      "min": "9:57"
+      "reb": 3,
+      "ast": 1,
+      "min": "13:38"
      }
     ]
    },
    "away": {
     "team": "NOP",
-    "score": 38,
+    "score": 42,
     "periods": [
      30,
-     8,
+     12,
      0,
      0
     ],
     "stats": {
      "fgm": 15,
-     "fga": 32,
+     "fga": 37,
      "fg3m": 3,
-     "fg3a": 13,
-     "ftm": 5,
-     "fta": 7,
-     "oreb": 3,
-     "dreb": 13,
-     "tov": 5,
-     "pf": 7,
+     "fg3a": 14,
+     "ftm": 9,
+     "fta": 11,
+     "oreb": 6,
+     "dreb": 15,
+     "tov": 7,
+     "pf": 9,
      "ast": 8,
      "stl": 3,
      "blk": 1,
      "pts_paint": 24,
-     "pts_second_chance": 4,
-     "pts_fast_break": 7,
+     "pts_second_chance": 6,
+     "pts_fast_break": 9,
      "pts_off_tov": 10,
-     "pts_bench": 14,
-     "biggest_lead": 14,
+     "pts_bench": 18,
+     "biggest_lead": 18,
      "lead_changes": 1
     },
     "leaders": [
      {
       "name": "Zion Williamson",
       "pts": 14,
-      "reb": 3,
+      "reb": 6,
       "ast": 2,
-      "min": "10:23"
+      "min": "14:04"
      },
      {
       "name": "Jordan Poole",
-      "pts": 8,
+      "pts": 10,
       "reb": 2,
       "ast": 1,
-      "min": "9:44"
+      "min": "11:34"
      },
      {
       "name": "Jeremiah Fears",
       "pts": 6,
       "reb": 1,
       "ast": 2,
-      "min": "11:44"
+      "min": "15:25"
      }
     ]
    },
@@ -1203,6 +1203,10 @@
     {
      "t": 16.6,
      "m": -14
+    },
+    {
+     "t": 20.3,
+     "m": -9
     }
    ]
   }
