@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T05:30:26+00:00",
+ "updated": "2026-12-01T05:35:18+00:00",
  "board_date": "2026-11-30",
  "games": [
   {
@@ -1065,38 +1065,38 @@
   {
    "game_id": "0022600318",
    "tip_utc": "2026-12-01T03:00:00Z",
-   "status": 2,
-   "status_text": "Q4 :52.5",
+   "status": 3,
+   "status_text": "Final",
    "period": 4,
-   "clock": "0:52",
+   "clock": "0:00",
    "home": {
     "team": "SAC",
-    "score": 103,
+    "score": 105,
     "periods": [
      22,
      21,
      28,
-     32
+     34
     ],
     "stats": {
-     "fgm": 39,
-     "fga": 84,
+     "fgm": 40,
+     "fga": 87,
      "fg3m": 8,
-     "fg3a": 29,
+     "fg3a": 30,
      "ftm": 17,
      "fta": 24,
-     "oreb": 10,
+     "oreb": 11,
      "dreb": 28,
      "tov": 12,
-     "pf": 27,
+     "pf": 28,
      "ast": 19,
      "stl": 11,
      "blk": 4,
-     "pts_paint": 56,
-     "pts_second_chance": 16,
+     "pts_paint": 58,
+     "pts_second_chance": 18,
      "pts_fast_break": 19,
      "pts_off_tov": 20,
-     "pts_bench": 30,
+     "pts_bench": 32,
      "biggest_lead": 2,
      "lead_changes": 1
     },
@@ -1106,49 +1106,49 @@
       "pts": 32,
       "reb": 2,
       "ast": 7,
-      "min": "39:22"
+      "min": "40:14"
      },
      {
       "name": "Precious Achiuwa",
       "pts": 14,
       "reb": 8,
       "ast": 4,
-      "min": "34:25"
+      "min": "35:02"
      },
      {
       "name": "Keegan Murray",
       "pts": 14,
       "reb": 7,
       "ast": 1,
-      "min": "33:03"
+      "min": "33:55"
      }
     ]
    },
    "away": {
     "team": "NOP",
-    "score": 109,
+    "score": 113,
     "periods": [
      30,
      22,
      27,
-     30
+     34
     ],
     "stats": {
-     "fgm": 36,
-     "fga": 78,
+     "fgm": 37,
+     "fga": 80,
      "fg3m": 12,
      "fg3a": 32,
-     "ftm": 25,
-     "fta": 35,
-     "oreb": 13,
-     "dreb": 31,
+     "ftm": 27,
+     "fta": 37,
+     "oreb": 14,
+     "dreb": 32,
      "tov": 16,
      "pf": 26,
      "ast": 22,
      "stl": 5,
      "blk": 3,
-     "pts_paint": 46,
-     "pts_second_chance": 10,
+     "pts_paint": 48,
+     "pts_second_chance": 12,
      "pts_fast_break": 11,
      "pts_off_tov": 15,
      "pts_bench": 30,
@@ -1158,24 +1158,24 @@
     "leaders": [
      {
       "name": "Zion Williamson",
-      "pts": 32,
-      "reb": 10,
+      "pts": 34,
+      "reb": 12,
       "ast": 5,
-      "min": "37:06"
+      "min": "37:58"
      },
      {
       "name": "Jeremiah Fears",
-      "pts": 19,
+      "pts": 21,
       "reb": 3,
       "ast": 6,
-      "min": "36:29"
+      "min": "37:21"
      },
      {
       "name": "Bryce McGowens",
       "pts": 18,
       "reb": 2,
       "ast": 2,
-      "min": "33:14"
+      "min": "34:06"
      }
     ]
    },
@@ -1239,6 +1239,10 @@
     {
      "t": 47.1,
      "m": -6
+    },
+    {
+     "t": 48.0,
+     "m": -8
     }
    ]
   }
