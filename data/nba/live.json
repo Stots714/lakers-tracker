@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T06:10:20+00:00",
+ "updated": "2026-12-02T06:20:18+00:00",
  "board_date": "2026-12-01",
  "games": [
   {
@@ -1262,37 +1262,37 @@
    "game_id": "0022600325",
    "tip_utc": "2026-12-02T04:00:00Z",
    "status": 2,
-   "status_text": "Q4 8:51",
+   "status_text": "Q4 5:33",
    "period": 4,
-   "clock": "8:51",
+   "clock": "5:33",
    "home": {
     "team": "POR",
-    "score": 86,
+    "score": 92,
     "periods": [
      29,
      30,
      27,
-     0
+     6
     ],
     "stats": {
-     "fgm": 32,
-     "fga": 74,
+     "fgm": 35,
+     "fga": 80,
      "fg3m": 7,
-     "fg3a": 31,
+     "fg3a": 34,
      "ftm": 15,
      "fta": 18,
      "oreb": 9,
-     "dreb": 31,
-     "tov": 13,
-     "pf": 16,
-     "ast": 18,
-     "stl": 4,
+     "dreb": 34,
+     "tov": 14,
+     "pf": 17,
+     "ast": 19,
+     "stl": 5,
      "blk": 8,
-     "pts_paint": 48,
-     "pts_second_chance": 13,
-     "pts_fast_break": 7,
+     "pts_paint": 54,
+     "pts_second_chance": 11,
+     "pts_fast_break": 9,
      "pts_off_tov": 9,
-     "pts_bench": 21,
+     "pts_bench": 25,
      "biggest_lead": 10,
      "lead_changes": 12
     },
@@ -1300,58 +1300,65 @@
      {
       "name": "Toumani Camara",
       "pts": 19,
-      "reb": 3,
+      "reb": 5,
       "ast": 0,
-      "min": "28:50"
+      "min": "32:08"
      },
      {
       "name": "Donovan Clingan",
       "pts": 16,
       "reb": 10,
       "ast": 2,
-      "min": "30:22"
+      "min": "30:40"
      },
      {
       "name": "Deni Avdija",
-      "pts": 14,
-      "reb": 11,
+      "pts": 16,
+      "reb": 13,
       "ast": 6,
-      "min": "25:49"
+      "min": "29:07"
      }
     ]
    },
    "away": {
     "team": "MIN",
-    "score": 96,
+    "score": 103,
     "periods": [
      21,
      38,
      28,
-     9
+     16
     ],
     "stats": {
-     "fgm": 37,
-     "fga": 85,
-     "fg3m": 13,
-     "fg3a": 28,
-     "ftm": 9,
-     "fta": 15,
-     "oreb": 17,
-     "dreb": 26,
-     "tov": 6,
-     "pf": 15,
-     "ast": 22,
-     "stl": 8,
+     "fgm": 39,
+     "fga": 92,
+     "fg3m": 14,
+     "fg3a": 30,
+     "ftm": 11,
+     "fta": 17,
+     "oreb": 19,
+     "dreb": 28,
+     "tov": 7,
+     "pf": 18,
+     "ast": 23,
+     "stl": 9,
      "blk": 4,
-     "pts_paint": 42,
-     "pts_second_chance": 21,
-     "pts_fast_break": 11,
-     "pts_off_tov": 7,
+     "pts_paint": 44,
+     "pts_second_chance": 26,
+     "pts_fast_break": 13,
+     "pts_off_tov": 9,
      "pts_bench": 37,
-     "biggest_lead": 10,
+     "biggest_lead": 11,
      "lead_changes": 12
     },
     "leaders": [
+     {
+      "name": "Jonathan Kuminga",
+      "pts": 20,
+      "reb": 6,
+      "ast": 3,
+      "min": "28:58"
+     },
      {
       "name": "Terrence Shannon Jr",
       "pts": 17,
@@ -1360,18 +1367,11 @@
       "min": "28:01"
      },
      {
-      "name": "Jonathan Kuminga",
-      "pts": 15,
-      "reb": 5,
-      "ast": 3,
-      "min": "25:40"
-     },
-     {
       "name": "Bones Hyland",
       "pts": 13,
-      "reb": 5,
-      "ast": 7,
-      "min": "13:09"
+      "reb": 4,
+      "ast": 8,
+      "min": "16:27"
      }
     ]
    },
@@ -1423,6 +1423,10 @@
     {
      "t": 39.1,
      "m": -10
+    },
+    {
+     "t": 42.5,
+     "m": -11
     }
    ]
   }
