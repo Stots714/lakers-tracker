@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:30:24+00:00",
+ "updated": "2026-12-02T05:40:20+00:00",
  "board_date": "2026-12-01",
  "games": [
   {
@@ -1077,35 +1077,35 @@
   {
    "game_id": "0022600326",
    "tip_utc": "2026-12-02T03:00:00Z",
-   "status": 2,
-   "status_text": "Q4 :19.3",
+   "status": 3,
+   "status_text": "Final",
    "period": 4,
-   "clock": "0:19",
+   "clock": "0:00",
    "home": {
     "team": "GSW",
-    "score": 105,
+    "score": 110,
     "periods": [
      34,
      26,
      14,
-     31
+     36
     ],
     "stats": {
-     "fgm": 35,
-     "fga": 84,
-     "fg3m": 12,
-     "fg3a": 48,
-     "ftm": 20,
-     "fta": 28,
-     "oreb": 9,
-     "dreb": 26,
+     "fgm": 37,
+     "fga": 88,
+     "fg3m": 13,
+     "fg3a": 51,
+     "ftm": 23,
+     "fta": 31,
+     "oreb": 11,
+     "dreb": 27,
      "tov": 17,
-     "pf": 20,
-     "ast": 24,
+     "pf": 22,
+     "ast": 25,
      "stl": 16,
      "blk": 5,
-     "pts_paint": 38,
-     "pts_second_chance": 14,
+     "pts_paint": 40,
+     "pts_second_chance": 19,
      "pts_fast_break": 18,
      "pts_off_tov": 23,
      "pts_bench": 40,
@@ -1114,48 +1114,48 @@
     },
     "leaders": [
      {
+      "name": "Yaxel Lendeborg",
+      "pts": 22,
+      "reb": 8,
+      "ast": 3,
+      "min": "33:43"
+     },
+     {
       "name": "Brandin Podziemski",
       "pts": 21,
       "reb": 3,
-      "ast": 4,
-      "min": "36:04"
-     },
-     {
-      "name": "Yaxel Lendeborg",
-      "pts": 17,
-      "reb": 6,
-      "ast": 3,
-      "min": "33:23"
+      "ast": 5,
+      "min": "36:24"
      },
      {
       "name": "Brandon Williams",
       "pts": 15,
       "reb": 4,
       "ast": 2,
-      "min": "17:14"
+      "min": "17:34"
      }
     ]
    },
    "away": {
     "team": "UTA",
-    "score": 111,
+    "score": 114,
     "periods": [
      18,
      29,
      27,
-     37
+     40
     ],
     "stats": {
      "fgm": 39,
      "fga": 78,
      "fg3m": 15,
      "fg3a": 38,
-     "ftm": 18,
-     "fta": 22,
+     "ftm": 21,
+     "fta": 26,
      "oreb": 8,
      "dreb": 36,
      "tov": 24,
-     "pf": 20,
+     "pf": 21,
      "ast": 31,
      "stl": 11,
      "blk": 4,
@@ -1173,21 +1173,21 @@
       "pts": 26,
       "reb": 6,
       "ast": 0,
-      "min": "34:02"
+      "min": "34:22"
      },
      {
       "name": "Darryn Peterson",
-      "pts": 18,
+      "pts": 19,
       "reb": 5,
       "ast": 4,
-      "min": "39:17"
+      "min": "39:36"
      },
      {
-      "name": "Brice Sensabaugh",
+      "name": "Keyonte George",
       "pts": 18,
       "reb": 4,
-      "ast": 6,
-      "min": "33:53"
+      "ast": 5,
+      "min": "39:54"
      }
     ]
    },
@@ -1251,6 +1251,10 @@
     {
      "t": 47.7,
      "m": -6
+    },
+    {
+     "t": 48.0,
+     "m": -4
     }
    ]
   },
@@ -1258,34 +1262,34 @@
    "game_id": "0022600325",
    "tip_utc": "2026-12-02T04:00:00Z",
    "status": 2,
-   "status_text": "Q3 9:53",
+   "status_text": "Q3 6:38",
    "period": 3,
-   "clock": "9:53",
+   "clock": "6:38",
    "home": {
     "team": "POR",
-    "score": 61,
+    "score": 65,
     "periods": [
      29,
      30,
-     2,
+     6,
      0
     ],
     "stats": {
-     "fgm": 25,
-     "fga": 51,
+     "fgm": 27,
+     "fga": 57,
      "fg3m": 5,
-     "fg3a": 19,
+     "fg3a": 22,
      "ftm": 6,
      "fta": 9,
-     "oreb": 6,
-     "dreb": 18,
-     "tov": 7,
-     "pf": 8,
-     "ast": 13,
+     "oreb": 8,
+     "dreb": 23,
+     "tov": 9,
+     "pf": 12,
+     "ast": 14,
      "stl": 3,
-     "blk": 5,
-     "pts_paint": 38,
-     "pts_second_chance": 9,
+     "blk": 7,
+     "pts_paint": 42,
+     "pts_second_chance": 11,
      "pts_fast_break": 5,
      "pts_off_tov": 9,
      "pts_bench": 18,
@@ -1295,47 +1299,47 @@
     "leaders": [
      {
       "name": "Donovan Clingan",
-      "pts": 14,
-      "reb": 5,
+      "pts": 16,
+      "reb": 9,
       "ast": 1,
-      "min": "19:24"
+      "min": "22:39"
      },
      {
       "name": "Toumani Camara",
-      "pts": 9,
-      "reb": 1,
+      "pts": 11,
+      "reb": 3,
       "ast": 0,
-      "min": "20:17"
+      "min": "23:32"
      },
      {
       "name": "Deni Avdija",
       "pts": 9,
-      "reb": 6,
-      "ast": 4,
-      "min": "17:20"
+      "reb": 7,
+      "ast": 5,
+      "min": "20:35"
      }
     ]
    },
    "away": {
     "team": "MIN",
-    "score": 65,
+    "score": 66,
     "periods": [
      21,
      38,
-     6,
+     7,
      0
     ],
     "stats": {
      "fgm": 26,
-     "fga": 57,
+     "fga": 61,
      "fg3m": 8,
      "fg3a": 19,
-     "ftm": 5,
-     "fta": 7,
+     "ftm": 6,
+     "fta": 9,
      "oreb": 12,
-     "dreb": 17,
+     "dreb": 18,
      "tov": 5,
-     "pf": 7,
+     "pf": 9,
      "ast": 17,
      "stl": 5,
      "blk": 1,
@@ -1351,23 +1355,23 @@
      {
       "name": "Jonathan Kuminga",
       "pts": 15,
-      "reb": 4,
+      "reb": 5,
       "ast": 3,
-      "min": "17:12"
+      "min": "20:27"
      },
      {
       "name": "Terrence Shannon Jr",
       "pts": 14,
       "reb": 1,
       "ast": 2,
-      "min": "18:08"
+      "min": "21:23"
      },
      {
       "name": "Jaden McDaniels",
       "pts": 12,
       "reb": 5,
       "ast": 2,
-      "min": "20:14"
+      "min": "23:29"
      }
     ]
    },
@@ -1403,6 +1407,10 @@
     {
      "t": 26.1,
      "m": -4
+    },
+    {
+     "t": 29.4,
+     "m": -1
     }
    ]
   }
