@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T03:55:20+00:00",
+ "updated": "2026-12-02T04:05:16+00:00",
  "board_date": "2026-12-01",
  "games": [
   {
@@ -713,38 +713,38 @@
   {
    "game_id": "0022600323",
    "tip_utc": "2026-12-02T01:30:00Z",
-   "status": 2,
-   "status_text": "Q4 :12.5",
+   "status": 3,
+   "status_text": "Final",
    "period": 4,
-   "clock": "0:12",
+   "clock": "0:00",
    "home": {
     "team": "HOU",
-    "score": 118,
+    "score": 119,
     "periods": [
      32,
      26,
      32,
-     28
+     29
     ],
     "stats": {
      "fgm": 40,
      "fga": 68,
      "fg3m": 10,
      "fg3a": 23,
-     "ftm": 28,
-     "fta": 37,
+     "ftm": 29,
+     "fta": 39,
      "oreb": 9,
      "dreb": 31,
      "tov": 23,
      "pf": 19,
-     "ast": 25,
+     "ast": 26,
      "stl": 8,
      "blk": 4,
      "pts_paint": 50,
      "pts_second_chance": 10,
      "pts_fast_break": 23,
      "pts_off_tov": 17,
-     "pts_bench": 33,
+     "pts_bench": 34,
      "biggest_lead": 12,
      "lead_changes": 13
     },
@@ -754,49 +754,49 @@
       "pts": 23,
       "reb": 6,
       "ast": 9,
-      "min": "38:27"
+      "min": "38:39"
      },
      {
       "name": "Alperen Sengun",
       "pts": 19,
       "reb": 10,
       "ast": 7,
-      "min": "38:52"
+      "min": "38:54"
      },
      {
       "name": "Amen Thompson",
       "pts": 18,
       "reb": 2,
       "ast": 1,
-      "min": "35:37"
+      "min": "35:50"
      }
     ]
    },
    "away": {
     "team": "TOR",
-    "score": 112,
+    "score": 114,
     "periods": [
      33,
      27,
      23,
-     29
+     31
     ],
     "stats": {
-     "fgm": 46,
-     "fga": 91,
+     "fgm": 47,
+     "fga": 94,
      "fg3m": 11,
-     "fg3a": 25,
+     "fg3a": 26,
      "ftm": 9,
-     "fta": 12,
-     "oreb": 14,
+     "fta": 14,
+     "oreb": 16,
      "dreb": 20,
      "tov": 16,
-     "pf": 26,
+     "pf": 27,
      "ast": 26,
      "stl": 13,
      "blk": 5,
-     "pts_paint": 54,
-     "pts_second_chance": 18,
+     "pts_paint": 56,
+     "pts_second_chance": 20,
      "pts_fast_break": 22,
      "pts_off_tov": 29,
      "pts_bench": 25,
@@ -809,21 +809,21 @@
       "pts": 39,
       "reb": 4,
       "ast": 9,
-      "min": "38:05"
+      "min": "38:17"
      },
      {
       "name": "Immanuel Quickley",
       "pts": 15,
       "reb": 3,
       "ast": 9,
-      "min": "32:33"
+      "min": "32:45"
      },
      {
       "name": "Allen Graves",
       "pts": 12,
       "reb": 7,
       "ast": 0,
-      "min": "28:55"
+      "min": "29:06"
      }
     ]
    },
@@ -887,6 +887,10 @@
     {
      "t": 47.8,
      "m": 6
+    },
+    {
+     "t": 48.0,
+     "m": 5
     }
    ]
   },
@@ -894,32 +898,32 @@
    "game_id": "0022600324",
    "tip_utc": "2026-12-02T02:00:00Z",
    "status": 2,
-   "status_text": "Q4 11:47",
+   "status_text": "Q4 7:56",
    "period": 4,
-   "clock": "11:47",
+   "clock": "7:56",
    "home": {
     "team": "PHX",
-    "score": 72,
+    "score": 77,
     "periods": [
      22,
      22,
      28,
-     0
+     5
     ],
     "stats": {
-     "fgm": 27,
-     "fga": 62,
+     "fgm": 29,
+     "fga": 70,
      "fg3m": 6,
-     "fg3a": 22,
-     "ftm": 12,
-     "fta": 21,
-     "oreb": 8,
-     "dreb": 25,
-     "tov": 13,
+     "fg3a": 24,
+     "ftm": 13,
+     "fta": 22,
+     "oreb": 10,
+     "dreb": 30,
+     "tov": 14,
      "pf": 13,
-     "ast": 13,
+     "ast": 14,
      "stl": 4,
-     "blk": 2,
+     "blk": 4,
      "pts_paint": 32,
      "pts_second_chance": 11,
      "pts_fast_break": 13,
@@ -931,55 +935,55 @@
     "leaders": [
      {
       "name": "Dillon Brooks",
-      "pts": 16,
-      "reb": 3,
+      "pts": 20,
+      "reb": 4,
       "ast": 0,
-      "min": "19:13"
+      "min": "23:04"
      },
      {
       "name": "Miles Bridges",
       "pts": 13,
       "reb": 5,
-      "ast": 1,
-      "min": "22:54"
+      "ast": 2,
+      "min": "23:47"
      },
      {
       "name": "Jalen Green",
-      "pts": 12,
-      "reb": 3,
+      "pts": 13,
+      "reb": 5,
       "ast": 4,
-      "min": "18:15"
+      "min": "22:06"
      }
     ]
    },
    "away": {
     "team": "LAC",
-    "score": 83,
+    "score": 88,
     "periods": [
      33,
      22,
      28,
-     0
+     5
     ],
     "stats": {
-     "fgm": 29,
-     "fga": 62,
-     "fg3m": 13,
-     "fg3a": 26,
+     "fgm": 31,
+     "fga": 70,
+     "fg3m": 14,
+     "fg3a": 29,
      "ftm": 12,
      "fta": 15,
-     "oreb": 5,
-     "dreb": 24,
+     "oreb": 6,
+     "dreb": 27,
      "tov": 12,
      "pf": 19,
-     "ast": 21,
+     "ast": 22,
      "stl": 8,
      "blk": 6,
-     "pts_paint": 20,
-     "pts_second_chance": 7,
-     "pts_fast_break": 10,
+     "pts_paint": 22,
+     "pts_second_chance": 10,
+     "pts_fast_break": 12,
      "pts_off_tov": 18,
-     "pts_bench": 19,
+     "pts_bench": 22,
      "biggest_lead": 14,
      "lead_changes": 1
     },
@@ -1000,10 +1004,10 @@
      },
      {
       "name": "Rui Hachimura",
-      "pts": 13,
+      "pts": 15,
       "reb": 2,
       "ast": 1,
-      "min": "20:30"
+      "min": "24:21"
      }
     ]
    },
@@ -1051,6 +1055,10 @@
     {
      "t": 36.2,
      "m": -11
+    },
+    {
+     "t": 40.1,
+     "m": -11
     }
    ]
   },
@@ -1058,33 +1066,33 @@
    "game_id": "0022600326",
    "tip_utc": "2026-12-02T03:00:00Z",
    "status": 2,
-   "status_text": "Q2 5:07",
+   "status_text": "Q2 1:04",
    "period": 2,
-   "clock": "5:07",
+   "clock": "1:04",
    "home": {
     "team": "GSW",
-    "score": 52,
+    "score": 60,
     "periods": [
      34,
-     18,
+     26,
      0,
      0
     ],
     "stats": {
-     "fgm": 19,
-     "fga": 39,
-     "fg3m": 9,
-     "fg3a": 23,
+     "fgm": 22,
+     "fga": 45,
+     "fg3m": 11,
+     "fg3a": 27,
      "ftm": 5,
      "fta": 9,
      "oreb": 3,
-     "dreb": 11,
-     "tov": 3,
-     "pf": 8,
-     "ast": 15,
-     "stl": 13,
+     "dreb": 14,
+     "tov": 7,
+     "pf": 11,
+     "ast": 17,
+     "stl": 14,
      "blk": 1,
-     "pts_paint": 16,
+     "pts_paint": 18,
      "pts_second_chance": 7,
      "pts_fast_break": 13,
      "pts_off_tov": 18,
@@ -1096,53 +1104,53 @@
      {
       "name": "Yaxel Lendeborg",
       "pts": 11,
-      "reb": 0,
+      "reb": 1,
       "ast": 2,
-      "min": "13:00"
+      "min": "14:57"
+     },
+     {
+      "name": "Brandin Podziemski",
+      "pts": 8,
+      "reb": 1,
+      "ast": 3,
+      "min": "14:59"
      },
      {
       "name": "De'Anthony Melton",
       "pts": 7,
       "reb": 0,
       "ast": 2,
-      "min": "10:36"
-     },
-     {
-      "name": "Brandon Williams",
-      "pts": 7,
-      "reb": 4,
-      "ast": 2,
-      "min": "7:33"
+      "min": "12:42"
      }
     ]
    },
    "away": {
     "team": "UTA",
-    "score": 31,
+    "score": 46,
     "periods": [
      18,
-     13,
+     28,
      0,
      0
     ],
     "stats": {
-     "fgm": 13,
-     "fga": 28,
-     "fg3m": 3,
-     "fg3a": 13,
-     "ftm": 2,
-     "fta": 4,
-     "oreb": 4,
-     "dreb": 16,
-     "tov": 15,
-     "pf": 5,
-     "ast": 13,
-     "stl": 2,
+     "fgm": 18,
+     "fga": 37,
+     "fg3m": 4,
+     "fg3a": 17,
+     "ftm": 6,
+     "fta": 10,
+     "oreb": 6,
+     "dreb": 19,
+     "tov": 16,
+     "pf": 6,
+     "ast": 15,
+     "stl": 6,
      "blk": 4,
-     "pts_paint": 14,
-     "pts_second_chance": 1,
-     "pts_fast_break": 4,
-     "pts_off_tov": 5,
+     "pts_paint": 22,
+     "pts_second_chance": 5,
+     "pts_fast_break": 11,
+     "pts_off_tov": 10,
      "pts_bench": 15,
      "biggest_lead": 3,
      "lead_changes": 1
@@ -1150,10 +1158,10 @@
     "leaders": [
      {
       "name": "Ace Bailey",
-      "pts": 9,
-      "reb": 1,
+      "pts": 15,
+      "reb": 3,
       "ast": 0,
-      "min": "11:51"
+      "min": "15:54"
      },
      {
       "name": "Kyle Filipowski",
@@ -1164,10 +1172,10 @@
      },
      {
       "name": "Darryn Peterson",
-      "pts": 3,
-      "reb": 1,
-      "ast": 0,
-      "min": "12:57"
+      "pts": 7,
+      "reb": 2,
+      "ast": 1,
+      "min": "17:00"
      }
     ]
    },
@@ -1191,6 +1199,10 @@
     {
      "t": 18.9,
      "m": 21
+    },
+    {
+     "t": 22.9,
+     "m": 14
     }
    ]
   },
