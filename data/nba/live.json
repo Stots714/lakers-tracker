@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T04:40:21+00:00",
+ "updated": "2026-12-02T04:50:20+00:00",
  "board_date": "2026-12-01",
  "games": [
   {
@@ -1078,94 +1078,94 @@
    "game_id": "0022600326",
    "tip_utc": "2026-12-02T03:00:00Z",
    "status": 2,
-   "status_text": "Q3 3:52",
+   "status_text": "END Q3",
    "period": 3,
-   "clock": "3:52",
+   "clock": "0:00",
    "home": {
     "team": "GSW",
-    "score": 67,
+    "score": 74,
     "periods": [
      34,
      26,
-     7,
+     14,
      0
     ],
     "stats": {
-     "fgm": 24,
-     "fga": 58,
-     "fg3m": 11,
-     "fg3a": 37,
-     "ftm": 8,
-     "fta": 13,
-     "oreb": 5,
-     "dreb": 18,
-     "tov": 12,
-     "pf": 14,
-     "ast": 18,
-     "stl": 15,
-     "blk": 2,
-     "pts_paint": 20,
-     "pts_second_chance": 8,
-     "pts_fast_break": 13,
+     "fgm": 26,
+     "fga": 67,
+     "fg3m": 12,
+     "fg3a": 42,
+     "ftm": 10,
+     "fta": 17,
+     "oreb": 8,
+     "dreb": 23,
+     "tov": 13,
+     "pf": 15,
+     "ast": 19,
+     "stl": 16,
+     "blk": 4,
+     "pts_paint": 22,
+     "pts_second_chance": 11,
+     "pts_fast_break": 18,
      "pts_off_tov": 18,
      "pts_bench": 24,
      "biggest_lead": 21,
-     "lead_changes": 1
+     "lead_changes": 2
     },
     "leaders": [
      {
       "name": "Yaxel Lendeborg",
-      "pts": 12,
-      "reb": 4,
+      "pts": 15,
+      "reb": 5,
       "ast": 2,
-      "min": "24:09"
+      "min": "24:56"
      },
      {
       "name": "Brandin Podziemski",
-      "pts": 10,
+      "pts": 14,
       "reb": 2,
       "ast": 3,
-      "min": "22:05"
+      "min": "25:10"
      },
      {
       "name": "Draymond Green",
       "pts": 7,
       "reb": 0,
       "ast": 1,
-      "min": "20:06"
+      "min": "20:18"
      }
     ]
    },
    "away": {
     "team": "UTA",
-    "score": 67,
+    "score": 74,
     "periods": [
      18,
      29,
-     20,
+     27,
      0
     ],
     "stats": {
-     "fgm": 24,
-     "fga": 49,
-     "fg3m": 8,
-     "fg3a": 24,
-     "ftm": 11,
-     "fta": 15,
-     "oreb": 6,
-     "dreb": 26,
-     "tov": 20,
-     "pf": 12,
-     "ast": 19,
+     "fgm": 26,
+     "fga": 59,
+     "fg3m": 9,
+     "fg3a": 28,
+     "ftm": 13,
+     "fta": 17,
+     "oreb": 8,
+     "dreb": 30,
+     "tov": 21,
+     "pf": 13,
+     "ast": 21,
      "stl": 9,
-     "blk": 3,
+     "blk": 4,
      "pts_paint": 26,
      "pts_second_chance": 5,
-     "pts_fast_break": 11,
-     "pts_off_tov": 18,
-     "pts_bench": 23,
-     "biggest_lead": 3,
-     "lead_changes": 1
+     "pts_fast_break": 14,
+     "pts_off_tov": 20,
+     "pts_bench": 30,
+     "biggest_lead": 4,
+     "lead_changes": 2
     },
     "leaders": [
      {
@@ -1176,18 +1176,18 @@
       "min": "22:22"
      },
      {
-      "name": "Darryn Peterson",
-      "pts": 11,
+      "name": "Brice Sensabaugh",
+      "pts": 13,
       "reb": 4,
-      "ast": 2,
-      "min": "24:32"
+      "ast": 4,
+      "min": "26:07"
      },
      {
-      "name": "Keyonte George",
+      "name": "Darryn Peterson",
       "pts": 11,
-      "reb": 3,
-      "ast": 4,
-      "min": "26:55"
+      "reb": 5,
+      "ast": 2,
+      "min": "27:37"
      }
     ]
    },
@@ -1231,6 +1231,10 @@
     {
      "t": 32.1,
      "m": 0
+    },
+    {
+     "t": 36.0,
+     "m": 0
     }
    ]
   },
@@ -1238,47 +1242,47 @@
    "game_id": "0022600325",
    "tip_utc": "2026-12-02T04:00:00Z",
    "status": 2,
-   "status_text": "Q2 11:45",
+   "status_text": "Q2 7:21",
    "period": 2,
-   "clock": "11:45",
+   "clock": "7:21",
    "home": {
     "team": "POR",
-    "score": 29,
+    "score": 35,
     "periods": [
      29,
-     0,
+     6,
      0,
      0
     ],
     "stats": {
-     "fgm": 13,
-     "fga": 19,
+     "fgm": 16,
+     "fga": 30,
      "fg3m": 1,
-     "fg3a": 5,
+     "fg3a": 12,
      "ftm": 2,
      "fta": 3,
-     "oreb": 0,
-     "dreb": 11,
-     "tov": 4,
-     "pf": 4,
-     "ast": 6,
+     "oreb": 2,
+     "dreb": 13,
+     "tov": 5,
+     "pf": 5,
+     "ast": 8,
      "stl": 2,
-     "blk": 0,
-     "pts_paint": 24,
-     "pts_second_chance": 0,
+     "blk": 2,
+     "pts_paint": 28,
+     "pts_second_chance": 2,
      "pts_fast_break": 5,
      "pts_off_tov": 7,
-     "pts_bench": 6,
-     "biggest_lead": 9,
+     "pts_bench": 8,
+     "biggest_lead": 10,
      "lead_changes": 3
     },
     "leaders": [
      {
       "name": "Donovan Clingan",
-      "pts": 7,
+      "pts": 11,
       "reb": 2,
       "ast": 0,
-      "min": "7:34"
+      "min": "11:43"
      },
      {
       "name": "Deni Avdija",
@@ -1290,64 +1294,64 @@
      {
       "name": "Sidy Cissoko",
       "pts": 4,
-      "reb": 0,
+      "reb": 3,
       "ast": 1,
-      "min": "8:15"
+      "min": "12:36"
      }
     ]
    },
    "away": {
     "team": "MIN",
-    "score": 21,
+    "score": 32,
     "periods": [
      21,
-     0,
+     11,
      0,
      0
     ],
     "stats": {
-     "fgm": 9,
-     "fga": 27,
+     "fgm": 14,
+     "fga": 37,
      "fg3m": 3,
-     "fg3a": 10,
-     "ftm": 0,
-     "fta": 0,
-     "oreb": 6,
-     "dreb": 6,
+     "fg3a": 11,
+     "ftm": 1,
+     "fta": 1,
+     "oreb": 9,
+     "dreb": 10,
      "tov": 4,
-     "pf": 2,
-     "ast": 6,
+     "pf": 3,
+     "ast": 9,
      "stl": 4,
      "blk": 0,
-     "pts_paint": 10,
-     "pts_second_chance": 7,
+     "pts_paint": 20,
+     "pts_second_chance": 12,
      "pts_fast_break": 5,
-     "pts_off_tov": 3,
-     "pts_bench": 6,
+     "pts_off_tov": 5,
+     "pts_bench": 8,
      "biggest_lead": 2,
      "lead_changes": 3
     },
     "leaders": [
      {
+      "name": "Jonathan Kuminga",
+      "pts": 7,
+      "reb": 3,
+      "ast": 3,
+      "min": "11:10"
+     },
+     {
+      "name": "Rudy Gobert",
+      "pts": 6,
+      "reb": 8,
+      "ast": 1,
+      "min": "12:27"
+     },
+     {
       "name": "Terrence Shannon Jr",
       "pts": 5,
       "reb": 0,
       "ast": 0,
-      "min": "8:25"
-     },
-     {
-      "name": "Jonathan Kuminga",
-      "pts": 4,
-      "reb": 1,
-      "ast": 1,
-      "min": "6:49"
-     },
-     {
-      "name": "Rudy Gobert",
-      "pts": 4,
-      "reb": 5,
-      "ast": 1,
-      "min": "8:58"
+      "min": "8:37"
      }
     ]
    },
@@ -1367,6 +1371,10 @@
     {
      "t": 12.2,
      "m": 8
+    },
+    {
+     "t": 16.6,
+     "m": 3
     }
    ]
   }
