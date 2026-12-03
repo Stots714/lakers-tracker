@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:25:16+00:00",
+ "updated": "2026-12-03T05:35:16+00:00",
  "board_date": "2026-12-02",
  "games": [
   {
@@ -1858,39 +1858,39 @@
    "game_id": "0022600335",
    "tip_utc": "2026-12-03T03:30:00Z",
    "status": 2,
-   "status_text": "Q4 10:11",
+   "status_text": "Q4 7:07",
    "period": 4,
-   "clock": "10:11",
+   "clock": "7:07",
    "home": {
     "team": "LAC",
-    "score": 99,
+    "score": 104,
     "periods": [
      36,
      37,
      26,
-     0
+     5
     ],
     "stats": {
-     "fgm": 33,
-     "fga": 71,
+     "fgm": 34,
+     "fga": 76,
      "fg3m": 15,
-     "fg3a": 30,
-     "ftm": 18,
-     "fta": 19,
-     "oreb": 8,
-     "dreb": 29,
-     "tov": 9,
-     "pf": 19,
+     "fg3a": 31,
+     "ftm": 21,
+     "fta": 23,
+     "oreb": 10,
+     "dreb": 31,
+     "tov": 11,
+     "pf": 20,
      "ast": 24,
      "stl": 7,
-     "blk": 5,
-     "pts_paint": 34,
-     "pts_second_chance": 8,
+     "blk": 6,
+     "pts_paint": 36,
+     "pts_second_chance": 10,
      "pts_fast_break": 10,
      "pts_off_tov": 13,
-     "pts_bench": 46,
+     "pts_bench": 47,
      "biggest_lead": 24,
-     "lead_changes": 2
+     "lead_changes": 5
     },
     "leaders": [
      {
@@ -1898,54 +1898,54 @@
       "pts": 25,
       "reb": 2,
       "ast": 4,
-      "min": "19:49"
+      "min": "21:27"
      },
      {
       "name": "Derrick Jones Jr.",
       "pts": 20,
       "reb": 3,
       "ast": 0,
-      "min": "22:23"
+      "min": "25:27"
      },
      {
       "name": "Brook Lopez",
-      "pts": 15,
-      "reb": 8,
+      "pts": 19,
+      "reb": 11,
       "ast": 2,
-      "min": "19:33"
+      "min": "22:37"
      }
     ]
    },
    "away": {
     "team": "MIN",
-    "score": 98,
+    "score": 107,
     "periods": [
      19,
      31,
      42,
-     6
+     15
     ],
     "stats": {
-     "fgm": 33,
-     "fga": 68,
+     "fgm": 36,
+     "fga": 74,
      "fg3m": 12,
      "fg3a": 27,
-     "ftm": 20,
-     "fta": 26,
-     "oreb": 9,
-     "dreb": 29,
+     "ftm": 23,
+     "fta": 29,
+     "oreb": 10,
+     "dreb": 31,
      "tov": 10,
-     "pf": 17,
-     "ast": 20,
-     "stl": 4,
-     "blk": 2,
-     "pts_paint": 38,
+     "pf": 19,
+     "ast": 22,
+     "stl": 5,
+     "blk": 3,
+     "pts_paint": 44,
      "pts_second_chance": 14,
-     "pts_fast_break": 14,
-     "pts_off_tov": 12,
-     "pts_bench": 30,
-     "biggest_lead": 1,
-     "lead_changes": 2
+     "pts_fast_break": 16,
+     "pts_off_tov": 14,
+     "pts_bench": 34,
+     "biggest_lead": 4,
+     "lead_changes": 5
     },
     "leaders": [
      {
@@ -1965,9 +1965,9 @@
      {
       "name": "Joan Beringer",
       "pts": 17,
-      "reb": 9,
-      "ast": 3,
-      "min": "29:38"
+      "reb": 11,
+      "ast": 4,
+      "min": "32:42"
      }
     ]
    },
@@ -2011,6 +2011,10 @@
     {
      "t": 37.8,
      "m": 1
+    },
+    {
+     "t": 40.9,
+     "m": -3
     }
    ]
   }
