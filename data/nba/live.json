@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T04:20:19+00:00",
+ "updated": "2026-12-03T04:30:22+00:00",
  "board_date": "2026-12-02",
  "games": [
   {
@@ -1669,10 +1669,10 @@
   {
    "game_id": "0022600334",
    "tip_utc": "2026-12-03T02:00:00Z",
-   "status": 2,
-   "status_text": "Q4 2:20",
+   "status": 3,
+   "status_text": "Final",
    "period": 4,
-   "clock": "2:20",
+   "clock": "0:00",
    "home": {
     "team": "PHX",
     "score": 116,
@@ -1684,21 +1684,21 @@
     ],
     "stats": {
      "fgm": 45,
-     "fga": 87,
+     "fga": 91,
      "fg3m": 13,
-     "fg3a": 32,
+     "fg3a": 35,
      "ftm": 13,
      "fta": 16,
-     "oreb": 15,
-     "dreb": 34,
-     "tov": 19,
-     "pf": 18,
+     "oreb": 16,
+     "dreb": 36,
+     "tov": 21,
+     "pf": 20,
      "ast": 25,
-     "stl": 6,
+     "stl": 7,
      "blk": 2,
      "pts_paint": 36,
      "pts_second_chance": 9,
-     "pts_fast_break": 7,
+     "pts_fast_break": 9,
      "pts_off_tov": 21,
      "pts_bench": 24,
      "biggest_lead": 22,
@@ -1730,32 +1730,32 @@
    },
    "away": {
     "team": "SAC",
-    "score": 97,
+    "score": 101,
     "periods": [
      23,
      24,
      30,
-     20
+     24
     ],
     "stats": {
-     "fgm": 37,
-     "fga": 85,
+     "fgm": 38,
+     "fga": 87,
      "fg3m": 11,
-     "fg3a": 36,
-     "ftm": 12,
-     "fta": 16,
+     "fg3a": 37,
+     "ftm": 14,
+     "fta": 20,
      "oreb": 11,
-     "dreb": 23,
-     "tov": 14,
+     "dreb": 26,
+     "tov": 15,
      "pf": 18,
      "ast": 22,
-     "stl": 11,
+     "stl": 12,
      "blk": 3,
-     "pts_paint": 46,
+     "pts_paint": 48,
      "pts_second_chance": 14,
      "pts_fast_break": 15,
-     "pts_off_tov": 18,
-     "pts_bench": 23,
+     "pts_off_tov": 20,
+     "pts_bench": 25,
      "biggest_lead": 1,
      "lead_changes": 6
     },
@@ -1776,10 +1776,10 @@
      },
      {
       "name": "Emanuel Sharp",
-      "pts": 15,
-      "reb": 3,
+      "pts": 17,
+      "reb": 4,
       "ast": 1,
-      "min": "26:40"
+      "min": "29:00"
      }
     ]
    },
@@ -1847,6 +1847,10 @@
     {
      "t": 45.7,
      "m": 19
+    },
+    {
+     "t": 48.0,
+     "m": 15
     }
    ]
   },
@@ -1854,35 +1858,35 @@
    "game_id": "0022600335",
    "tip_utc": "2026-12-03T03:30:00Z",
    "status": 2,
-   "status_text": "Q2 6:01",
+   "status_text": "Q2 2:17",
    "period": 2,
-   "clock": "6:01",
+   "clock": "2:17",
    "home": {
     "team": "LAC",
-    "score": 52,
+    "score": 65,
     "periods": [
      36,
-     16,
+     29,
      0,
      0
     ],
     "stats": {
-     "fgm": 18,
-     "fga": 39,
-     "fg3m": 7,
-     "fg3a": 15,
-     "ftm": 9,
-     "fta": 9,
+     "fgm": 22,
+     "fga": 45,
+     "fg3m": 10,
+     "fg3a": 18,
+     "ftm": 11,
+     "fta": 11,
      "oreb": 8,
-     "dreb": 15,
-     "tov": 2,
-     "pf": 7,
-     "ast": 11,
+     "dreb": 20,
+     "tov": 4,
+     "pf": 9,
+     "ast": 14,
      "stl": 5,
      "blk": 3,
-     "pts_paint": 20,
+     "pts_paint": 22,
      "pts_second_chance": 8,
-     "pts_fast_break": 6,
+     "pts_fast_break": 8,
      "pts_off_tov": 11,
      "pts_bench": 23,
      "biggest_lead": 24,
@@ -1892,9 +1896,16 @@
      {
       "name": "Brook Lopez",
       "pts": 15,
-      "reb": 4,
+      "reb": 8,
+      "ast": 2,
+      "min": "14:26"
+     },
+     {
+      "name": "Derrick Jones Jr.",
+      "pts": 13,
+      "reb": 2,
       "ast": 0,
-      "min": "10:44"
+      "min": "12:16"
      },
      {
       "name": "Keaton Wagler",
@@ -1902,68 +1913,61 @@
       "reb": 1,
       "ast": 2,
       "min": "9:25"
-     },
-     {
-      "name": "Kobe Sanders",
-      "pts": 7,
-      "reb": 2,
-      "ast": 0,
-      "min": "8:34"
      }
     ]
    },
    "away": {
     "team": "MIN",
-    "score": 34,
+    "score": 45,
     "periods": [
      19,
-     15,
+     26,
      0,
      0
     ],
     "stats": {
-     "fgm": 12,
-     "fga": 27,
-     "fg3m": 4,
-     "fg3a": 12,
-     "ftm": 6,
-     "fta": 7,
+     "fgm": 15,
+     "fga": 34,
+     "fg3m": 6,
+     "fg3a": 16,
+     "ftm": 9,
+     "fta": 12,
      "oreb": 1,
-     "dreb": 13,
+     "dreb": 15,
      "tov": 8,
-     "pf": 9,
-     "ast": 7,
+     "pf": 10,
+     "ast": 10,
      "stl": 1,
      "blk": 2,
-     "pts_paint": 12,
+     "pts_paint": 14,
      "pts_second_chance": 2,
-     "pts_fast_break": 5,
-     "pts_off_tov": 2,
-     "pts_bench": 11,
+     "pts_fast_break": 7,
+     "pts_off_tov": 3,
+     "pts_bench": 12,
      "biggest_lead": 1,
      "lead_changes": 2
     },
     "leaders": [
      {
+      "name": "Terrence Shannon Jr",
+      "pts": 12,
+      "reb": 0,
+      "ast": 0,
+      "min": "17:08"
+     },
+     {
       "name": "Bones Hyland",
       "pts": 11,
       "reb": 2,
-      "ast": 0,
-      "min": "8:10"
-     },
-     {
-      "name": "Terrence Shannon Jr",
-      "pts": 8,
-      "reb": 0,
-      "ast": 0,
-      "min": "13:26"
+      "ast": 2,
+      "min": "11:52"
      },
      {
       "name": "Joan Beringer",
-      "pts": 6,
+      "pts": 9,
       "reb": 4,
       "ast": 1,
-      "min": "13:28"
+      "min": "17:10"
      }
     ]
    },
@@ -1983,6 +1987,10 @@
     {
      "t": 18.0,
      "m": 18
+    },
+    {
+     "t": 21.7,
+     "m": 20
     }
    ]
   }
