@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:15:19+00:00",
+ "updated": "2026-12-03T05:25:16+00:00",
  "board_date": "2026-12-02",
  "games": [
   {
@@ -1858,116 +1858,116 @@
    "game_id": "0022600335",
    "tip_utc": "2026-12-03T03:30:00Z",
    "status": 2,
-   "status_text": "Q3 2:05",
-   "period": 3,
-   "clock": "2:05",
+   "status_text": "Q4 10:11",
+   "period": 4,
+   "clock": "10:11",
    "home": {
     "team": "LAC",
-    "score": 94,
+    "score": 99,
     "periods": [
      36,
      37,
-     21,
+     26,
      0
     ],
     "stats": {
-     "fgm": 31,
-     "fga": 64,
-     "fg3m": 14,
-     "fg3a": 26,
+     "fgm": 33,
+     "fga": 71,
+     "fg3m": 15,
+     "fg3a": 30,
      "ftm": 18,
      "fta": 19,
      "oreb": 8,
-     "dreb": 27,
-     "tov": 8,
-     "pf": 17,
-     "ast": 23,
+     "dreb": 29,
+     "tov": 9,
+     "pf": 19,
+     "ast": 24,
      "stl": 7,
      "blk": 5,
-     "pts_paint": 32,
+     "pts_paint": 34,
      "pts_second_chance": 8,
      "pts_fast_break": 10,
      "pts_off_tov": 13,
-     "pts_bench": 41,
+     "pts_bench": 46,
      "biggest_lead": 24,
      "lead_changes": 2
     },
     "leaders": [
      {
+      "name": "Keaton Wagler",
+      "pts": 25,
+      "reb": 2,
+      "ast": 4,
+      "min": "19:49"
+     },
+     {
       "name": "Derrick Jones Jr.",
       "pts": 20,
       "reb": 3,
       "ast": 0,
-      "min": "21:14"
-     },
-     {
-      "name": "Keaton Wagler",
-      "pts": 20,
-      "reb": 2,
-      "ast": 4,
-      "min": "15:55"
+      "min": "22:23"
      },
      {
       "name": "Brook Lopez",
       "pts": 15,
       "reb": 8,
       "ast": 2,
-      "min": "17:44"
+      "min": "19:33"
      }
     ]
    },
    "away": {
     "team": "MIN",
-    "score": 83,
+    "score": 98,
     "periods": [
      19,
      31,
-     33,
-     0
+     42,
+     6
     ],
     "stats": {
-     "fgm": 29,
-     "fga": 61,
-     "fg3m": 11,
-     "fg3a": 24,
-     "ftm": 14,
-     "fta": 20,
-     "oreb": 8,
-     "dreb": 24,
+     "fgm": 33,
+     "fga": 68,
+     "fg3m": 12,
+     "fg3a": 27,
+     "ftm": 20,
+     "fta": 26,
+     "oreb": 9,
+     "dreb": 29,
      "tov": 10,
-     "pf": 15,
-     "ast": 17,
-     "stl": 3,
+     "pf": 17,
+     "ast": 20,
+     "stl": 4,
      "blk": 2,
-     "pts_paint": 32,
-     "pts_second_chance": 12,
-     "pts_fast_break": 10,
-     "pts_off_tov": 10,
-     "pts_bench": 23,
+     "pts_paint": 38,
+     "pts_second_chance": 14,
+     "pts_fast_break": 14,
+     "pts_off_tov": 12,
+     "pts_bench": 30,
      "biggest_lead": 1,
      "lead_changes": 2
     },
     "leaders": [
      {
       "name": "Terrence Shannon Jr",
-      "pts": 19,
-      "reb": 1,
+      "pts": 21,
+      "reb": 2,
       "ast": 1,
-      "min": "27:39"
+      "min": "30:24"
      },
      {
       "name": "Bones Hyland",
-      "pts": 16,
+      "pts": 21,
       "reb": 2,
       "ast": 2,
-      "min": "17:29"
+      "min": "19:34"
      },
      {
       "name": "Joan Beringer",
-      "pts": 15,
+      "pts": 17,
       "reb": 9,
       "ast": 3,
-      "min": "27:49"
+      "min": "29:38"
      }
     ]
    },
@@ -2007,6 +2007,10 @@
     {
      "t": 33.9,
      "m": 11
+    },
+    {
+     "t": 37.8,
+     "m": 1
     }
    ]
   }
