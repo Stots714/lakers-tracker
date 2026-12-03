@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-03T00:25:19+00:00",
+ "updated": "2026-12-03T00:35:20+00:00",
  "board_date": "2026-12-02",
  "games": [
   {
    "game_id": "0022600327",
    "tip_utc": "2026-12-03T00:00:00Z",
    "status": 2,
-   "status_text": "Q1 6:41",
+   "status_text": "Q1 2:35",
    "period": 1,
-   "clock": "6:41",
+   "clock": "2:35",
    "home": {
     "team": "DET",
     "score": 18,
@@ -20,15 +20,15 @@
     ],
     "stats": {
      "fgm": 5,
-     "fga": 8,
+     "fga": 13,
      "fg3m": 2,
-     "fg3a": 5,
+     "fg3a": 8,
      "ftm": 6,
      "fta": 7,
      "oreb": 0,
-     "dreb": 2,
-     "tov": 0,
-     "pf": 0,
+     "dreb": 6,
+     "tov": 3,
+     "pf": 3,
      "ast": 4,
      "stl": 2,
      "blk": 0,
@@ -38,7 +38,7 @@
      "pts_off_tov": 7,
      "pts_bench": 0,
      "biggest_lead": 4,
-     "lead_changes": 3
+     "lead_changes": 4
     },
     "leaders": [
      {
@@ -46,54 +46,54 @@
       "pts": 5,
       "reb": 0,
       "ast": 0,
-      "min": "4:39"
+      "min": "6:15"
      },
      {
       "name": "Ausar Thompson",
       "pts": 4,
       "reb": 1,
       "ast": 3,
-      "min": "5:19"
+      "min": "7:08"
      },
      {
       "name": "John Collins",
       "pts": 3,
       "reb": 1,
       "ast": 0,
-      "min": "5:19"
+      "min": "7:49"
      }
     ]
    },
    "away": {
     "team": "MEM",
-    "score": 14,
+    "score": 20,
     "periods": [
-     14,
+     20,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 6,
-     "fga": 8,
-     "fg3m": 2,
-     "fg3a": 2,
-     "ftm": 0,
-     "fta": 0,
+     "fgm": 8,
+     "fga": 14,
+     "fg3m": 3,
+     "fg3a": 3,
+     "ftm": 1,
+     "fta": 1,
      "oreb": 0,
-     "dreb": 4,
-     "tov": 2,
+     "dreb": 9,
+     "tov": 4,
      "pf": 5,
-     "ast": 4,
-     "stl": 0,
+     "ast": 6,
+     "stl": 3,
      "blk": 0,
-     "pts_paint": 6,
+     "pts_paint": 8,
      "pts_second_chance": 0,
      "pts_fast_break": 0,
      "pts_off_tov": 0,
-     "pts_bench": 0,
+     "pts_bench": 6,
      "biggest_lead": 5,
-     "lead_changes": 3
+     "lead_changes": 4
     },
     "leaders": [
      {
@@ -101,7 +101,7 @@
       "pts": 7,
       "reb": 1,
       "ast": 1,
-      "min": "5:19"
+      "min": "5:45"
      },
      {
       "name": "Zach Edey",
@@ -115,7 +115,7 @@
       "pts": 3,
       "reb": 1,
       "ast": 2,
-      "min": "5:19"
+      "min": "5:45"
      }
     ]
    },
@@ -127,6 +127,10 @@
     {
      "t": 5.3,
      "m": 4
+    },
+    {
+     "t": 9.4,
+     "m": -2
     }
    ]
   },
@@ -134,94 +138,94 @@
    "game_id": "0022600328",
    "tip_utc": "2026-12-03T00:00:00Z",
    "status": 2,
-   "status_text": "Q1 4:59",
+   "status_text": "Q1 :16.0",
    "period": 1,
-   "clock": "4:59",
+   "clock": "0:16",
    "home": {
     "team": "PHI",
-    "score": 14,
+    "score": 34,
     "periods": [
-     14,
+     34,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 5,
-     "fga": 18,
-     "fg3m": 1,
-     "fg3a": 5,
+     "fgm": 13,
+     "fga": 29,
+     "fg3m": 5,
+     "fg3a": 11,
      "ftm": 3,
      "fta": 3,
-     "oreb": 3,
-     "dreb": 4,
+     "oreb": 4,
+     "dreb": 8,
      "tov": 1,
-     "pf": 3,
-     "ast": 2,
-     "stl": 3,
+     "pf": 4,
+     "ast": 6,
+     "stl": 5,
      "blk": 0,
-     "pts_paint": 6,
-     "pts_second_chance": 4,
-     "pts_fast_break": 5,
-     "pts_off_tov": 10,
-     "pts_bench": 0,
-     "biggest_lead": 2,
-     "lead_changes": 1
+     "pts_paint": 14,
+     "pts_second_chance": 6,
+     "pts_fast_break": 16,
+     "pts_off_tov": 13,
+     "pts_bench": 6,
+     "biggest_lead": 7,
+     "lead_changes": 2
     },
     "leaders": [
      {
       "name": "Tyrese Maxey",
-      "pts": 7,
-      "reb": 2,
-      "ast": 1,
-      "min": "7:01"
+      "pts": 14,
+      "reb": 4,
+      "ast": 3,
+      "min": "11:44"
      },
      {
       "name": "Kentavious Caldwell-Pope",
-      "pts": 3,
-      "reb": 0,
-      "ast": 0,
-      "min": "6:12"
-     },
-     {
-      "name": "Jabari Walker",
-      "pts": 2,
+      "pts": 6,
       "reb": 1,
       "ast": 0,
-      "min": "7:01"
+      "min": "10:55"
+     },
+     {
+      "name": "Justin Edwards",
+      "pts": 6,
+      "reb": 1,
+      "ast": 0,
+      "min": "7:00"
      }
     ]
    },
    "away": {
     "team": "DEN",
-    "score": 19,
+    "score": 27,
     "periods": [
-     19,
+     27,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 7,
-     "fga": 11,
+     "fgm": 11,
+     "fga": 19,
      "fg3m": 2,
      "fg3a": 4,
      "ftm": 3,
      "fta": 3,
      "oreb": 0,
-     "dreb": 8,
-     "tov": 5,
+     "dreb": 9,
+     "tov": 7,
      "pf": 2,
-     "ast": 6,
+     "ast": 8,
      "stl": 1,
-     "blk": 2,
-     "pts_paint": 8,
+     "blk": 4,
+     "pts_paint": 12,
      "pts_second_chance": 0,
      "pts_fast_break": 3,
      "pts_off_tov": 0,
-     "pts_bench": 0,
+     "pts_bench": 4,
      "biggest_lead": 9,
-     "lead_changes": 1
+     "lead_changes": 2
     },
     "leaders": [
      {
@@ -229,20 +233,20 @@
       "pts": 6,
       "reb": 6,
       "ast": 3,
-      "min": "7:01"
+      "min": "8:59"
+     },
+     {
+      "name": "Jamal Murray",
+      "pts": 6,
+      "reb": 1,
+      "ast": 2,
+      "min": "11:44"
      },
      {
       "name": "Cameron Johnson",
       "pts": 5,
       "reb": 0,
       "ast": 0,
-      "min": "7:01"
-     },
-     {
-      "name": "Aaron Gordon",
-      "pts": 3,
-      "reb": 1,
-      "ast": 1,
       "min": "7:01"
      }
     ]
@@ -255,6 +259,10 @@
     {
      "t": 7.0,
      "m": -5
+    },
+    {
+     "t": 11.7,
+     "m": 7
     }
    ]
   },
