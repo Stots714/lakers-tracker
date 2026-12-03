@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T04:40:21+00:00",
+ "updated": "2026-12-03T04:55:16+00:00",
  "board_date": "2026-12-02",
  "games": [
   {
@@ -1858,32 +1858,32 @@
    "game_id": "0022600335",
    "tip_utc": "2026-12-03T03:30:00Z",
    "status": 2,
-   "status_text": "Half",
-   "period": 2,
-   "clock": "0:00",
+   "status_text": "Q3 10:20",
+   "period": 3,
+   "clock": "10:20",
    "home": {
     "team": "LAC",
-    "score": 73,
+    "score": 76,
     "periods": [
      36,
      37,
-     0,
+     3,
      0
     ],
     "stats": {
-     "fgm": 25,
-     "fga": 50,
-     "fg3m": 11,
-     "fg3a": 21,
+     "fgm": 26,
+     "fga": 52,
+     "fg3m": 12,
+     "fg3a": 22,
      "ftm": 12,
      "fta": 12,
      "oreb": 8,
      "dreb": 22,
-     "tov": 6,
+     "tov": 7,
      "pf": 11,
-     "ast": 17,
+     "ast": 18,
      "stl": 7,
-     "blk": 3,
+     "blk": 4,
      "pts_paint": 26,
      "pts_second_chance": 8,
      "pts_fast_break": 10,
@@ -1894,11 +1894,18 @@
     },
     "leaders": [
      {
+      "name": "Derrick Jones Jr.",
+      "pts": 16,
+      "reb": 3,
+      "ast": 0,
+      "min": "14:58"
+     },
+     {
       "name": "Brook Lopez",
       "pts": 15,
       "reb": 8,
       "ast": 2,
-      "min": "14:26"
+      "min": "16:06"
      },
      {
       "name": "Keaton Wagler",
@@ -1906,43 +1913,36 @@
       "reb": 1,
       "ast": 3,
       "min": "10:48"
-     },
-     {
-      "name": "Derrick Jones Jr.",
-      "pts": 13,
-      "reb": 3,
-      "ast": 0,
-      "min": "13:18"
      }
     ]
    },
    "away": {
     "team": "MIN",
-    "score": 50,
+    "score": 59,
     "periods": [
      19,
      31,
-     0,
+     9,
      0
     ],
     "stats": {
-     "fgm": 16,
-     "fga": 37,
-     "fg3m": 7,
-     "fg3a": 18,
+     "fgm": 20,
+     "fga": 45,
+     "fg3m": 8,
+     "fg3a": 19,
      "ftm": 11,
      "fta": 16,
-     "oreb": 2,
-     "dreb": 16,
+     "oreb": 6,
+     "dreb": 17,
      "tov": 10,
      "pf": 11,
-     "ast": 10,
-     "stl": 3,
+     "ast": 11,
+     "stl": 4,
      "blk": 2,
-     "pts_paint": 14,
-     "pts_second_chance": 2,
-     "pts_fast_break": 8,
-     "pts_off_tov": 5,
+     "pts_paint": 20,
+     "pts_second_chance": 8,
+     "pts_fast_break": 10,
+     "pts_off_tov": 7,
      "pts_bench": 15,
      "biggest_lead": 1,
      "lead_changes": 2
@@ -1950,10 +1950,10 @@
     "leaders": [
      {
       "name": "Terrence Shannon Jr",
-      "pts": 14,
+      "pts": 17,
       "reb": 0,
       "ast": 0,
-      "min": "19:27"
+      "min": "21:07"
      },
      {
       "name": "Bones Hyland",
@@ -1963,11 +1963,11 @@
       "min": "14:11"
      },
      {
-      "name": "Joan Beringer",
+      "name": "Jaden McDaniels",
       "pts": 9,
-      "reb": 4,
-      "ast": 1,
-      "min": "19:29"
+      "reb": 9,
+      "ast": 5,
+      "min": "19:28"
      }
     ]
    },
@@ -1995,6 +1995,10 @@
     {
      "t": 24.0,
      "m": 23
+    },
+    {
+     "t": 25.7,
+     "m": 17
     }
    ]
   }
