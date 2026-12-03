@@ -1,64 +1,254 @@
 {
- "updated": "2026-12-02T17:00:35+00:00",
+ "updated": "2026-12-03T00:15:25+00:00",
  "board_date": "2026-12-02",
  "games": [
   {
    "game_id": "0022600327",
    "tip_utc": "2026-12-03T00:00:00Z",
-   "status": 1,
-   "status_text": "7:00 pm ET",
-   "period": 0,
-   "clock": "",
+   "status": 2,
+   "status_text": "Q1 8:39",
+   "period": 1,
+   "clock": "8:39",
    "home": {
     "team": "DET",
-    "score": 0,
+    "score": 7,
     "periods": [
-     0,
+     7,
      0,
      0,
      0
+    ],
+    "stats": {
+     "fgm": 2,
+     "fga": 5,
+     "fg3m": 2,
+     "fg3a": 5,
+     "ftm": 1,
+     "fta": 2,
+     "oreb": 0,
+     "dreb": 1,
+     "tov": 0,
+     "pf": 0,
+     "ast": 1,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 0,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 1,
+     "lead_changes": 2
+    },
+    "leaders": [
+     {
+      "name": "Duncan Robinson",
+      "pts": 3,
+      "reb": 0,
+      "ast": 0,
+      "min": "3:19"
+     },
+     {
+      "name": "Isaiah Joe",
+      "pts": 3,
+      "reb": 0,
+      "ast": 0,
+      "min": "3:19"
+     },
+     {
+      "name": "John Collins",
+      "pts": 1,
+      "reb": 1,
+      "ast": 0,
+      "min": "3:19"
+     }
     ]
    },
    "away": {
     "team": "MEM",
-    "score": 0,
+    "score": 12,
     "periods": [
-     0,
+     12,
      0,
      0,
      0
+    ],
+    "stats": {
+     "fgm": 5,
+     "fga": 6,
+     "fg3m": 2,
+     "fg3a": 2,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 4,
+     "tov": 1,
+     "pf": 2,
+     "ast": 3,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 6,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 5,
+     "lead_changes": 2
+    },
+    "leaders": [
+     {
+      "name": "Jaylen Wells",
+      "pts": 5,
+      "reb": 1,
+      "ast": 1,
+      "min": "3:19"
+     },
+     {
+      "name": "Zach Edey",
+      "pts": 4,
+      "reb": 0,
+      "ast": 0,
+      "min": "3:19"
+     },
+     {
+      "name": "Ty Jerome",
+      "pts": 3,
+      "reb": 1,
+      "ast": 1,
+      "min": "3:19"
+     }
     ]
    },
-   "history": []
+   "history": [
+    {
+     "t": 3.3,
+     "m": -5
+    }
+   ]
   },
   {
    "game_id": "0022600328",
    "tip_utc": "2026-12-03T00:00:00Z",
-   "status": 1,
-   "status_text": "7:00 pm ET",
-   "period": 0,
-   "clock": "",
+   "status": 2,
+   "status_text": "Q1 8:59",
+   "period": 1,
+   "clock": "8:59",
    "home": {
     "team": "PHI",
-    "score": 0,
+    "score": 4,
     "periods": [
-     0,
+     4,
      0,
      0,
      0
+    ],
+    "stats": {
+     "fgm": 1,
+     "fga": 6,
+     "fg3m": 0,
+     "fg3a": 2,
+     "ftm": 2,
+     "fta": 2,
+     "oreb": 0,
+     "dreb": 2,
+     "tov": 0,
+     "pf": 1,
+     "ast": 1,
+     "stl": 1,
+     "blk": 0,
+     "pts_paint": 2,
+     "pts_second_chance": 0,
+     "pts_fast_break": 2,
+     "pts_off_tov": 4,
+     "pts_bench": 0,
+     "biggest_lead": 2,
+     "lead_changes": 1
+    },
+    "leaders": [
+     {
+      "name": "Jabari Walker",
+      "pts": 2,
+      "reb": 0,
+      "ast": 0,
+      "min": "3:01"
+     },
+     {
+      "name": "Tyrese Maxey",
+      "pts": 2,
+      "reb": 0,
+      "ast": 0,
+      "min": "3:01"
+     },
+     {
+      "name": "Kentavious Caldwell-Pope",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "3:01"
+     }
     ]
    },
    "away": {
     "team": "DEN",
-    "score": 0,
+    "score": 7,
     "periods": [
-     0,
+     7,
      0,
      0,
      0
+    ],
+    "stats": {
+     "fgm": 3,
+     "fga": 5,
+     "fg3m": 1,
+     "fg3a": 2,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 4,
+     "tov": 3,
+     "pf": 1,
+     "ast": 2,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 2,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 5,
+     "lead_changes": 1
+    },
+    "leaders": [
+     {
+      "name": "Aaron Gordon",
+      "pts": 3,
+      "reb": 1,
+      "ast": 0,
+      "min": "3:01"
+     },
+     {
+      "name": "Cameron Johnson",
+      "pts": 2,
+      "reb": 0,
+      "ast": 0,
+      "min": "3:01"
+     },
+     {
+      "name": "Nikola Jokić",
+      "pts": 2,
+      "reb": 2,
+      "ast": 2,
+      "min": "3:01"
+     }
     ]
    },
-   "history": []
+   "history": [
+    {
+     "t": 3.0,
+     "m": -3
+    }
+   ]
   },
   {
    "game_id": "0022600329",
