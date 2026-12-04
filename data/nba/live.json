@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T03:10:19+00:00",
+ "updated": "2026-12-04T03:20:22+00:00",
  "board_date": "2026-12-03",
  "games": [
   {
@@ -190,93 +190,93 @@
    "game_id": "0022600338",
    "tip_utc": "2026-12-04T01:00:00Z",
    "status": 2,
-   "status_text": "Q4 7:27",
+   "status_text": "Q4 4:16",
    "period": 4,
-   "clock": "7:27",
+   "clock": "4:16",
    "home": {
     "team": "CHI",
-    "score": 85,
+    "score": 90,
     "periods": [
      23,
      31,
      24,
-     7
+     12
     ],
     "stats": {
-     "fgm": 28,
-     "fga": 70,
-     "fg3m": 12,
-     "fg3a": 35,
+     "fgm": 30,
+     "fga": 76,
+     "fg3m": 13,
+     "fg3a": 39,
      "ftm": 17,
-     "fta": 21,
-     "oreb": 10,
-     "dreb": 32,
-     "tov": 20,
-     "pf": 19,
-     "ast": 19,
+     "fta": 22,
+     "oreb": 11,
+     "dreb": 33,
+     "tov": 21,
+     "pf": 23,
+     "ast": 20,
      "stl": 6,
      "blk": 6,
-     "pts_paint": 26,
-     "pts_second_chance": 14,
+     "pts_paint": 28,
+     "pts_second_chance": 17,
      "pts_fast_break": 11,
      "pts_off_tov": 11,
-     "pts_bench": 27,
+     "pts_bench": 29,
      "biggest_lead": 7,
      "lead_changes": 9
     },
     "leaders": [
      {
+      "name": "Buddy Hield",
+      "pts": 17,
+      "reb": 8,
+      "ast": 1,
+      "min": "29:09"
+     },
+     {
       "name": "Matas Buzelis",
       "pts": 16,
       "reb": 4,
       "ast": 3,
-      "min": "25:33"
+      "min": "28:44"
      },
      {
-      "name": "Buddy Hield",
-      "pts": 14,
-      "reb": 8,
+      "name": "Tre Jones",
+      "pts": 13,
+      "reb": 4,
       "ast": 1,
-      "min": "25:58"
-     },
-     {
-      "name": "Josh Giddey",
-      "pts": 12,
-      "reb": 6,
-      "ast": 4,
-      "min": "23:20"
+      "min": "18:54"
      }
     ]
    },
    "away": {
     "team": "CLE",
-    "score": 100,
+    "score": 109,
     "periods": [
      26,
      32,
      27,
-     15
+     24
     ],
     "stats": {
-     "fgm": 36,
-     "fga": 83,
-     "fg3m": 10,
-     "fg3a": 31,
-     "ftm": 18,
-     "fta": 22,
-     "oreb": 10,
-     "dreb": 27,
-     "tov": 9,
+     "fgm": 38,
+     "fga": 87,
+     "fg3m": 11,
+     "fg3a": 33,
+     "ftm": 22,
+     "fta": 28,
+     "oreb": 12,
+     "dreb": 29,
+     "tov": 10,
      "pf": 17,
-     "ast": 20,
+     "ast": 22,
      "stl": 10,
      "blk": 6,
-     "pts_paint": 50,
-     "pts_second_chance": 23,
-     "pts_fast_break": 6,
-     "pts_off_tov": 25,
+     "pts_paint": 52,
+     "pts_second_chance": 26,
+     "pts_fast_break": 8,
+     "pts_off_tov": 27,
      "pts_bench": 28,
-     "biggest_lead": 17,
+     "biggest_lead": 19,
      "lead_changes": 9
     },
     "leaders": [
@@ -285,21 +285,21 @@
       "pts": 22,
       "reb": 6,
       "ast": 3,
-      "min": "31:40"
-     },
-     {
-      "name": "James Harden",
-      "pts": 18,
-      "reb": 3,
-      "ast": 8,
-      "min": "27:03"
+      "min": "34:51"
      },
      {
       "name": "Jarrett Allen",
-      "pts": 17,
-      "reb": 9,
+      "pts": 20,
+      "reb": 12,
       "ast": 1,
-      "min": "27:02"
+      "min": "30:13"
+     },
+     {
+      "name": "James Harden",
+      "pts": 19,
+      "reb": 4,
+      "ast": 9,
+      "min": "30:14"
      }
     ]
    },
@@ -355,83 +355,136 @@
     {
      "t": 40.5,
      "m": -15
+    },
+    {
+     "t": 43.7,
+     "m": -19
     }
    ]
   },
   {
    "game_id": "0022600340",
    "tip_utc": "2026-12-04T03:00:00Z",
-   "status": 1,
-   "status_text": "pregame",
-   "period": 0,
-   "clock": "0:00",
+   "status": 2,
+   "status_text": "Q1 7:30",
+   "period": 1,
+   "clock": "7:30",
    "home": {
     "team": "POR",
-    "score": 0,
+    "score": 8,
     "periods": [
-     0,
+     8,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 0,
-     "fga": 0,
+     "fgm": 2,
+     "fga": 10,
      "fg3m": 0,
-     "fg3a": 0,
-     "ftm": 0,
-     "fta": 0,
-     "oreb": 0,
-     "dreb": 0,
-     "tov": 0,
+     "fg3a": 5,
+     "ftm": 4,
+     "fta": 4,
+     "oreb": 5,
+     "dreb": 4,
+     "tov": 3,
      "pf": 0,
-     "ast": 0,
-     "stl": 0,
-     "blk": 0,
-     "pts_paint": 0,
-     "pts_second_chance": 0,
-     "pts_fast_break": 0,
-     "pts_off_tov": 0,
+     "ast": 1,
+     "stl": 1,
+     "blk": 1,
+     "pts_paint": 4,
+     "pts_second_chance": 2,
+     "pts_fast_break": 6,
+     "pts_off_tov": 4,
      "pts_bench": 0,
-     "biggest_lead": 0,
+     "biggest_lead": 6,
      "lead_changes": 0
     },
-    "leaders": []
+    "leaders": [
+     {
+      "name": "Toumani Camara",
+      "pts": 2,
+      "reb": 5,
+      "ast": 0,
+      "min": "4:30"
+     },
+     {
+      "name": "Sidy Cissoko",
+      "pts": 2,
+      "reb": 2,
+      "ast": 1,
+      "min": "4:30"
+     },
+     {
+      "name": "Donovan Clingan",
+      "pts": 2,
+      "reb": 2,
+      "ast": 0,
+      "min": "4:30"
+     }
+    ]
    },
    "away": {
     "team": "UTA",
-    "score": 0,
+    "score": 8,
     "periods": [
-     0,
+     8,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 0,
-     "fga": 0,
-     "fg3m": 0,
-     "fg3a": 0,
+     "fgm": 3,
+     "fga": 8,
+     "fg3m": 2,
+     "fg3a": 5,
      "ftm": 0,
      "fta": 0,
      "oreb": 0,
-     "dreb": 0,
-     "tov": 0,
-     "pf": 0,
-     "ast": 0,
-     "stl": 0,
-     "blk": 0,
+     "dreb": 3,
+     "tov": 2,
+     "pf": 3,
+     "ast": 2,
+     "stl": 2,
+     "blk": 2,
      "pts_paint": 0,
      "pts_second_chance": 0,
      "pts_fast_break": 0,
-     "pts_off_tov": 0,
+     "pts_off_tov": 3,
      "pts_bench": 0,
      "biggest_lead": 0,
      "lead_changes": 0
     },
-    "leaders": []
+    "leaders": [
+     {
+      "name": "Brice Sensabaugh",
+      "pts": 5,
+      "reb": 0,
+      "ast": 0,
+      "min": "4:30"
+     },
+     {
+      "name": "Keyonte George",
+      "pts": 3,
+      "reb": 2,
+      "ast": 0,
+      "min": "4:30"
+     },
+     {
+      "name": "Ace Bailey",
+      "pts": 0,
+      "reb": 0,
+      "ast": 2,
+      "min": "4:30"
+     }
+    ]
    },
-   "history": []
+   "history": [
+    {
+     "t": 4.5,
+     "m": 0
+    }
+   ]
   }
  ],
  "source": "NBA.com live data via nba_api (cdn.nba.com)"
