@@ -1,59 +1,59 @@
 {
- "updated": "2026-12-04T01:25:19+00:00",
+ "updated": "2026-12-04T01:35:22+00:00",
  "board_date": "2026-12-03",
  "games": [
   {
    "game_id": "0022600337",
    "tip_utc": "2026-12-04T00:30:00Z",
    "status": 2,
-   "status_text": "Q2 5:51",
+   "status_text": "Q2 :53.5",
    "period": 2,
-   "clock": "5:51",
+   "clock": "0:54",
    "home": {
     "team": "MIA",
-    "score": 41,
+    "score": 51,
     "periods": [
      28,
-     13,
+     23,
      0,
      0
     ],
     "stats": {
-     "fgm": 17,
-     "fga": 37,
+     "fgm": 21,
+     "fga": 48,
      "fg3m": 3,
-     "fg3a": 14,
-     "ftm": 4,
-     "fta": 8,
-     "oreb": 2,
-     "dreb": 17,
-     "tov": 4,
-     "pf": 5,
-     "ast": 11,
-     "stl": 4,
-     "blk": 4,
-     "pts_paint": 24,
-     "pts_second_chance": 2,
+     "fg3a": 18,
+     "ftm": 6,
+     "fta": 11,
+     "oreb": 3,
+     "dreb": 20,
+     "tov": 5,
+     "pf": 7,
+     "ast": 12,
+     "stl": 5,
+     "blk": 5,
+     "pts_paint": 32,
+     "pts_second_chance": 4,
      "pts_fast_break": 12,
      "pts_off_tov": 6,
      "pts_bench": 11,
      "biggest_lead": 10,
-     "lead_changes": 3
+     "lead_changes": 8
     },
     "leaders": [
      {
-      "name": "Bam Adebayo",
-      "pts": 14,
-      "reb": 6,
-      "ast": 2,
-      "min": "13:46"
+      "name": "Giannis Antetokounmpo",
+      "pts": 21,
+      "reb": 5,
+      "ast": 0,
+      "min": "16:10"
      },
      {
-      "name": "Giannis Antetokounmpo",
-      "pts": 12,
-      "reb": 4,
-      "ast": 0,
-      "min": "11:12"
+      "name": "Bam Adebayo",
+      "pts": 15,
+      "reb": 6,
+      "ast": 2,
+      "min": "15:20"
      },
      {
       "name": "Myron Gardner",
@@ -66,56 +66,56 @@
    },
    "away": {
     "team": "WAS",
-    "score": 39,
+    "score": 57,
     "periods": [
      25,
-     14,
+     32,
      0,
      0
     ],
     "stats": {
-     "fgm": 17,
-     "fga": 43,
-     "fg3m": 3,
-     "fg3a": 13,
+     "fgm": 24,
+     "fga": 54,
+     "fg3m": 7,
+     "fg3a": 20,
      "ftm": 2,
      "fta": 3,
-     "oreb": 5,
-     "dreb": 18,
-     "tov": 5,
-     "pf": 7,
-     "ast": 10,
-     "stl": 1,
-     "blk": 2,
-     "pts_paint": 24,
+     "oreb": 6,
+     "dreb": 25,
+     "tov": 6,
+     "pf": 9,
+     "ast": 14,
+     "stl": 2,
+     "blk": 3,
+     "pts_paint": 28,
      "pts_second_chance": 2,
-     "pts_fast_break": 0,
-     "pts_off_tov": 5,
-     "pts_bench": 7,
+     "pts_fast_break": 5,
+     "pts_off_tov": 8,
+     "pts_bench": 21,
      "biggest_lead": 8,
-     "lead_changes": 3
+     "lead_changes": 8
     },
     "leaders": [
      {
       "name": "AJ Dybantsa",
-      "pts": 12,
-      "reb": 9,
-      "ast": 2,
-      "min": "12:03"
+      "pts": 14,
+      "reb": 11,
+      "ast": 3,
+      "min": "17:01"
      },
      {
-      "name": "Kyshawn George",
-      "pts": 7,
-      "reb": 2,
-      "ast": 2,
-      "min": "12:55"
+      "name": "Tre Johnson",
+      "pts": 14,
+      "reb": 1,
+      "ast": 0,
+      "min": "10:25"
      },
      {
       "name": "Anthony Davis",
-      "pts": 7,
-      "reb": 6,
-      "ast": 1,
-      "min": "12:21"
+      "pts": 9,
+      "reb": 9,
+      "ast": 2,
+      "min": "17:19"
      }
     ]
    },
@@ -139,6 +139,10 @@
     {
      "t": 18.1,
      "m": 2
+    },
+    {
+     "t": 23.1,
+     "m": -6
     }
    ]
   },
@@ -146,37 +150,37 @@
    "game_id": "0022600338",
    "tip_utc": "2026-12-04T01:00:00Z",
    "status": 2,
-   "status_text": "Q1 4:49",
+   "status_text": "Q1 1:36",
    "period": 1,
-   "clock": "4:49",
+   "clock": "1:36",
    "home": {
     "team": "CHI",
-    "score": 16,
+    "score": 20,
     "periods": [
-     16,
+     20,
      0,
      0,
      0
     ],
     "stats": {
      "fgm": 6,
-     "fga": 14,
+     "fga": 18,
      "fg3m": 4,
-     "fg3a": 6,
-     "ftm": 0,
-     "fta": 0,
+     "fg3a": 9,
+     "ftm": 4,
+     "fta": 4,
      "oreb": 0,
-     "dreb": 6,
-     "tov": 1,
-     "pf": 4,
+     "dreb": 10,
+     "tov": 3,
+     "pf": 5,
      "ast": 5,
-     "stl": 2,
+     "stl": 3,
      "blk": 1,
      "pts_paint": 4,
      "pts_second_chance": 0,
      "pts_fast_break": 2,
-     "pts_off_tov": 2,
-     "pts_bench": 3,
+     "pts_off_tov": 4,
+     "pts_bench": 5,
      "biggest_lead": 7,
      "lead_changes": 1
     },
@@ -186,7 +190,7 @@
       "pts": 6,
       "reb": 2,
       "ast": 0,
-      "min": "6:37"
+      "min": "7:38"
      },
      {
       "name": "Isaac Okoro",
@@ -198,64 +202,64 @@
      {
       "name": "Noa Essengue",
       "pts": 3,
-      "reb": 1,
+      "reb": 3,
       "ast": 0,
-      "min": "1:48"
+      "min": "5:01"
      }
     ]
    },
    "away": {
     "team": "CLE",
-    "score": 17,
+    "score": 23,
     "periods": [
-     17,
+     23,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 7,
-     "fga": 17,
+     "fgm": 8,
+     "fga": 23,
      "fg3m": 1,
-     "fg3a": 7,
-     "ftm": 2,
-     "fta": 3,
+     "fg3a": 8,
+     "ftm": 6,
+     "fta": 7,
      "oreb": 3,
-     "dreb": 8,
-     "tov": 3,
-     "pf": 1,
+     "dreb": 12,
+     "tov": 4,
+     "pf": 3,
      "ast": 4,
-     "stl": 1,
-     "blk": 2,
-     "pts_paint": 12,
-     "pts_second_chance": 6,
+     "stl": 2,
+     "blk": 3,
+     "pts_paint": 14,
+     "pts_second_chance": 10,
      "pts_fast_break": 0,
      "pts_off_tov": 2,
-     "pts_bench": 0,
-     "biggest_lead": 4,
+     "pts_bench": 4,
+     "biggest_lead": 5,
      "lead_changes": 1
     },
     "leaders": [
+     {
+      "name": "Peyton Watson",
+      "pts": 7,
+      "reb": 1,
+      "ast": 1,
+      "min": "8:14"
+     },
      {
       "name": "James Harden",
       "pts": 6,
       "reb": 0,
       "ast": 2,
-      "min": "7:11"
-     },
-     {
-      "name": "Peyton Watson",
-      "pts": 5,
-      "reb": 1,
-      "ast": 1,
-      "min": "7:11"
+      "min": "8:14"
      },
      {
       "name": "Jarrett Allen",
       "pts": 4,
       "reb": 6,
       "ast": 0,
-      "min": "7:11"
+      "min": "6:37"
      }
     ]
    },
@@ -267,6 +271,10 @@
     {
      "t": 7.2,
      "m": -1
+    },
+    {
+     "t": 10.4,
+     "m": -3
     }
    ]
   },
