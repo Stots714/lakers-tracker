@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-04T03:05:17+00:00",
+ "updated": "2026-12-04T03:10:19+00:00",
  "board_date": "2026-12-03",
  "games": [
   {
    "game_id": "0022600337",
    "tip_utc": "2026-12-04T00:30:00Z",
-   "status": 2,
-   "status_text": "Q4 :02.4",
+   "status": 3,
+   "status_text": "Final",
    "period": 4,
-   "clock": "0:02",
+   "clock": "0:00",
    "home": {
     "team": "MIA",
-    "score": 123,
+    "score": 125,
     "periods": [
      28,
      23,
      32,
-     40
+     42
     ],
     "stats": {
      "fgm": 45,
      "fga": 87,
      "fg3m": 16,
      "fg3a": 38,
-     "ftm": 17,
-     "fta": 33,
+     "ftm": 19,
+     "fta": 35,
      "oreb": 6,
      "dreb": 39,
      "tov": 11,
@@ -46,21 +46,21 @@
       "pts": 29,
       "reb": 13,
       "ast": 3,
-      "min": "34:12"
+      "min": "34:17"
      },
      {
       "name": "Bam Adebayo",
       "pts": 23,
       "reb": 13,
       "ast": 9,
-      "min": "35:22"
+      "min": "35:27"
      },
      {
       "name": "Klay Thompson",
-      "pts": 16,
+      "pts": 18,
       "reb": 4,
       "ast": 1,
-      "min": "28:43"
+      "min": "28:48"
      }
     ]
    },
@@ -75,21 +75,21 @@
     ],
     "stats": {
      "fgm": 48,
-     "fga": 98,
+     "fga": 99,
      "fg3m": 17,
-     "fg3a": 41,
+     "fg3a": 42,
      "ftm": 8,
      "fta": 12,
      "oreb": 7,
      "dreb": 42,
      "tov": 13,
-     "pf": 24,
+     "pf": 25,
      "ast": 32,
      "stl": 4,
      "blk": 4,
      "pts_paint": 48,
      "pts_second_chance": 4,
-     "pts_fast_break": 11,
+     "pts_fast_break": 14,
      "pts_off_tov": 15,
      "pts_bench": 33,
      "biggest_lead": 16,
@@ -101,21 +101,21 @@
       "pts": 28,
       "reb": 6,
       "ast": 7,
-      "min": "30:15"
+      "min": "30:20"
      },
      {
       "name": "AJ Dybantsa",
       "pts": 25,
       "reb": 14,
       "ast": 3,
-      "min": "34:38"
+      "min": "34:43"
      },
      {
       "name": "Tre Johnson",
       "pts": 22,
       "reb": 1,
       "ast": 1,
-      "min": "23:48"
+      "min": "23:52"
      }
     ]
    },
@@ -179,6 +179,10 @@
     {
      "t": 48.0,
      "m": 2
+    },
+    {
+     "t": 48.0,
+     "m": 4
     }
    ]
   },
@@ -186,27 +190,27 @@
    "game_id": "0022600338",
    "tip_utc": "2026-12-04T01:00:00Z",
    "status": 2,
-   "status_text": "Q4 8:15",
+   "status_text": "Q4 7:27",
    "period": 4,
-   "clock": "8:15",
+   "clock": "7:27",
    "home": {
     "team": "CHI",
-    "score": 84,
+    "score": 85,
     "periods": [
      23,
      31,
      24,
-     6
+     7
     ],
     "stats": {
      "fgm": 28,
-     "fga": 69,
+     "fga": 70,
      "fg3m": 12,
-     "fg3a": 34,
-     "ftm": 16,
-     "fta": 20,
+     "fg3a": 35,
+     "ftm": 17,
+     "fta": 21,
      "oreb": 10,
-     "dreb": 31,
+     "dreb": 32,
      "tov": 20,
      "pf": 19,
      "ast": 19,
@@ -216,7 +220,7 @@
      "pts_second_chance": 14,
      "pts_fast_break": 11,
      "pts_off_tov": 11,
-     "pts_bench": 26,
+     "pts_bench": 27,
      "biggest_lead": 7,
      "lead_changes": 9
     },
@@ -233,7 +237,7 @@
       "pts": 14,
       "reb": 8,
       "ast": 1,
-      "min": "25:10"
+      "min": "25:58"
      },
      {
       "name": "Josh Giddey",
@@ -246,24 +250,24 @@
    },
    "away": {
     "team": "CLE",
-    "score": 97,
+    "score": 100,
     "periods": [
      26,
      32,
      27,
-     12
+     15
     ],
     "stats": {
-     "fgm": 35,
-     "fga": 82,
-     "fg3m": 9,
-     "fg3a": 30,
+     "fgm": 36,
+     "fga": 83,
+     "fg3m": 10,
+     "fg3a": 31,
      "ftm": 18,
-     "fta": 20,
+     "fta": 22,
      "oreb": 10,
-     "dreb": 26,
+     "dreb": 27,
      "tov": 9,
-     "pf": 16,
+     "pf": 17,
      "ast": 20,
      "stl": 10,
      "blk": 6,
@@ -281,21 +285,21 @@
       "pts": 22,
       "reb": 6,
       "ast": 3,
-      "min": "30:52"
+      "min": "31:40"
+     },
+     {
+      "name": "James Harden",
+      "pts": 18,
+      "reb": 3,
+      "ast": 8,
+      "min": "27:03"
      },
      {
       "name": "Jarrett Allen",
       "pts": 17,
-      "reb": 8,
+      "reb": 9,
       "ast": 1,
-      "min": "26:14"
-     },
-     {
-      "name": "James Harden",
-      "pts": 15,
-      "reb": 3,
-      "ast": 8,
-      "min": "26:15"
+      "min": "27:02"
      }
     ]
    },
@@ -347,6 +351,10 @@
     {
      "t": 39.8,
      "m": -13
+    },
+    {
+     "t": 40.5,
+     "m": -15
     }
    ]
   },
