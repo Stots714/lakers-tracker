@@ -1,121 +1,121 @@
 {
- "updated": "2026-12-04T00:56:26+00:00",
+ "updated": "2026-12-04T01:05:21+00:00",
  "board_date": "2026-12-03",
  "games": [
   {
    "game_id": "0022600337",
    "tip_utc": "2026-12-04T00:30:00Z",
    "status": 2,
-   "status_text": "Q1 4:39",
+   "status_text": "Q1 :22.1",
    "period": 1,
-   "clock": "4:39",
+   "clock": "0:22",
    "home": {
     "team": "MIA",
-    "score": 15,
+    "score": 25,
     "periods": [
-     15,
+     25,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 7,
-     "fga": 16,
+     "fgm": 11,
+     "fga": 23,
      "fg3m": 1,
-     "fg3a": 7,
-     "ftm": 0,
-     "fta": 3,
-     "oreb": 1,
-     "dreb": 7,
-     "tov": 2,
-     "pf": 0,
-     "ast": 5,
+     "fg3a": 8,
+     "ftm": 2,
+     "fta": 6,
+     "oreb": 2,
+     "dreb": 12,
+     "tov": 3,
+     "pf": 2,
+     "ast": 7,
      "stl": 1,
-     "blk": 4,
-     "pts_paint": 12,
-     "pts_second_chance": 0,
-     "pts_fast_break": 4,
-     "pts_off_tov": 0,
-     "pts_bench": 0,
+     "blk": 3,
+     "pts_paint": 20,
+     "pts_second_chance": 2,
+     "pts_fast_break": 8,
+     "pts_off_tov": 2,
+     "pts_bench": 2,
      "biggest_lead": 2,
      "lead_changes": 2
     },
     "leaders": [
      {
-      "name": "Giannis Antetokounmpo",
-      "pts": 8,
-      "reb": 3,
-      "ast": 0,
-      "min": "7:21"
-     },
-     {
       "name": "Bam Adebayo",
-      "pts": 7,
-      "reb": 4,
+      "pts": 11,
+      "reb": 5,
       "ast": 2,
-      "min": "6:49"
+      "min": "8:54"
      },
      {
-      "name": "Pelle Larsson",
-      "pts": 0,
-      "reb": 0,
-      "ast": 1,
-      "min": "7:21"
+      "name": "Giannis Antetokounmpo",
+      "pts": 10,
+      "reb": 4,
+      "ast": 0,
+      "min": "9:28"
+     },
+     {
+      "name": "Klay Thompson",
+      "pts": 2,
+      "reb": 1,
+      "ast": 0,
+      "min": "9:28"
      }
     ]
    },
    "away": {
     "team": "WAS",
-    "score": 18,
+    "score": 25,
     "periods": [
-     18,
+     25,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 8,
-     "fga": 19,
+     "fgm": 11,
+     "fga": 27,
      "fg3m": 2,
-     "fg3a": 5,
-     "ftm": 0,
-     "fta": 0,
+     "fg3a": 7,
+     "ftm": 1,
+     "fta": 1,
      "oreb": 3,
-     "dreb": 10,
-     "tov": 1,
-     "pf": 2,
-     "ast": 5,
+     "dreb": 11,
+     "tov": 2,
+     "pf": 4,
+     "ast": 6,
      "stl": 0,
      "blk": 0,
-     "pts_paint": 10,
+     "pts_paint": 16,
      "pts_second_chance": 0,
      "pts_fast_break": 0,
-     "pts_off_tov": 2,
-     "pts_bench": 3,
+     "pts_off_tov": 4,
+     "pts_bench": 5,
      "biggest_lead": 8,
      "lead_changes": 2
     },
     "leaders": [
      {
       "name": "AJ Dybantsa",
-      "pts": 6,
+      "pts": 8,
       "reb": 6,
-      "ast": 0,
-      "min": "7:21"
-     },
-     {
-      "name": "Anthony Davis",
-      "pts": 4,
-      "reb": 4,
-      "ast": 0,
-      "min": "7:21"
-     },
-     {
-      "name": "Alex Sarr",
-      "pts": 3,
-      "reb": 2,
       "ast": 1,
-      "min": "5:33"
+      "min": "9:10"
+     },
+     {
+      "name": "Kyshawn George",
+      "pts": 5,
+      "reb": 1,
+      "ast": 1,
+      "min": "9:12"
+     },
+     {
+      "name": "Will Riley",
+      "pts": 5,
+      "reb": 0,
+      "ast": 0,
+      "min": "4:38"
      }
     ]
    },
@@ -127,6 +127,10 @@
     {
      "t": 7.3,
      "m": -3
+    },
+    {
+     "t": 11.6,
+     "m": 0
     }
    ]
   },
