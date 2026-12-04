@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:25:17+00:00",
+ "updated": "2026-12-04T05:30:25+00:00",
  "board_date": "2026-12-03",
  "games": [
   {
@@ -373,38 +373,38 @@
   {
    "game_id": "0022600340",
    "tip_utc": "2026-12-04T03:00:00Z",
-   "status": 2,
-   "status_text": "Q4 :59.1",
+   "status": 3,
+   "status_text": "Final",
    "period": 4,
-   "clock": "0:59",
+   "clock": "0:00",
    "home": {
     "team": "POR",
-    "score": 114,
+    "score": 118,
     "periods": [
      13,
      40,
      33,
-     28
+     32
     ],
     "stats": {
-     "fgm": 39,
-     "fga": 89,
+     "fgm": 40,
+     "fga": 90,
      "fg3m": 16,
      "fg3a": 42,
-     "ftm": 20,
-     "fta": 23,
+     "ftm": 22,
+     "fta": 25,
      "oreb": 19,
-     "dreb": 30,
-     "tov": 19,
+     "dreb": 33,
+     "tov": 21,
      "pf": 24,
-     "ast": 25,
+     "ast": 26,
      "stl": 6,
      "blk": 5,
-     "pts_paint": 38,
+     "pts_paint": 40,
      "pts_second_chance": 8,
-     "pts_fast_break": 19,
+     "pts_fast_break": 21,
      "pts_off_tov": 19,
-     "pts_bench": 42,
+     "pts_bench": 44,
      "biggest_lead": 13,
      "lead_changes": 4
     },
@@ -413,52 +413,52 @@
       "name": "Deni Avdija",
       "pts": 27,
       "reb": 8,
-      "ast": 9,
-      "min": "31:44"
+      "ast": 10,
+      "min": "32:43"
      },
      {
       "name": "Scoot Henderson",
       "pts": 26,
       "reb": 3,
       "ast": 2,
-      "min": "31:56"
+      "min": "32:55"
      },
      {
       "name": "Toumani Camara",
-      "pts": 16,
+      "pts": 18,
       "reb": 8,
       "ast": 1,
-      "min": "32:55"
+      "min": "33:54"
      }
     ]
    },
    "away": {
     "team": "UTA",
-    "score": 106,
+    "score": 109,
     "periods": [
      23,
      29,
      24,
-     30
+     33
     ],
     "stats": {
-     "fgm": 34,
-     "fga": 77,
+     "fgm": 35,
+     "fga": 81,
      "fg3m": 8,
-     "fg3a": 26,
-     "ftm": 30,
-     "fta": 36,
+     "fg3a": 29,
+     "ftm": 31,
+     "fta": 37,
      "oreb": 7,
      "dreb": 27,
      "tov": 17,
-     "pf": 21,
+     "pf": 22,
      "ast": 21,
-     "stl": 13,
+     "stl": 14,
      "blk": 9,
-     "pts_paint": 38,
+     "pts_paint": 40,
      "pts_second_chance": 12,
      "pts_fast_break": 3,
-     "pts_off_tov": 18,
+     "pts_off_tov": 19,
      "pts_bench": 38,
      "biggest_lead": 18,
      "lead_changes": 4
@@ -469,14 +469,14 @@
       "pts": 22,
       "reb": 2,
       "ast": 3,
-      "min": "36:10"
+      "min": "37:09"
      },
      {
       "name": "Keyonte George",
-      "pts": 18,
+      "pts": 19,
       "reb": 3,
       "ast": 3,
-      "min": "39:00"
+      "min": "39:59"
      },
      {
       "name": "Cam Thomas",
@@ -543,6 +543,10 @@
     {
      "t": 47.0,
      "m": 8
+    },
+    {
+     "t": 48.0,
+     "m": 9
     }
    ]
   }
