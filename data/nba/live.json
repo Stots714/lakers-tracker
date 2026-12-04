@@ -1,42 +1,42 @@
 {
- "updated": "2026-12-04T02:55:16+00:00",
+ "updated": "2026-12-04T03:05:17+00:00",
  "board_date": "2026-12-03",
  "games": [
   {
    "game_id": "0022600337",
    "tip_utc": "2026-12-04T00:30:00Z",
    "status": 2,
-   "status_text": "Q4 1:01",
+   "status_text": "Q4 :02.4",
    "period": 4,
-   "clock": "1:01",
+   "clock": "0:02",
    "home": {
     "team": "MIA",
-    "score": 118,
+    "score": 123,
     "periods": [
      28,
      23,
      32,
-     35
+     40
     ],
     "stats": {
      "fgm": 45,
      "fga": 87,
      "fg3m": 16,
      "fg3a": 38,
-     "ftm": 12,
-     "fta": 24,
+     "ftm": 17,
+     "fta": 33,
      "oreb": 6,
-     "dreb": 38,
+     "dreb": 39,
      "tov": 11,
      "pf": 16,
      "ast": 34,
-     "stl": 8,
+     "stl": 9,
      "blk": 7,
      "pts_paint": 54,
      "pts_second_chance": 4,
      "pts_fast_break": 17,
-     "pts_off_tov": 13,
-     "pts_bench": 38,
+     "pts_off_tov": 14,
+     "pts_bench": 39,
      "biggest_lead": 10,
      "lead_changes": 9
     },
@@ -44,47 +44,47 @@
      {
       "name": "Giannis Antetokounmpo",
       "pts": 29,
-      "reb": 12,
+      "reb": 13,
       "ast": 3,
-      "min": "33:16"
+      "min": "34:12"
      },
      {
       "name": "Bam Adebayo",
-      "pts": 20,
+      "pts": 23,
       "reb": 13,
       "ast": 9,
-      "min": "34:26"
+      "min": "35:22"
      },
      {
-      "name": "Davion Mitchell",
+      "name": "Klay Thompson",
       "pts": 16,
-      "reb": 2,
-      "ast": 12,
-      "min": "35:50"
+      "reb": 4,
+      "ast": 1,
+      "min": "28:43"
      }
     ]
    },
    "away": {
     "team": "WAS",
-    "score": 112,
+    "score": 121,
     "periods": [
      25,
      37,
      26,
-     24
+     33
     ],
     "stats": {
-     "fgm": 45,
-     "fga": 93,
-     "fg3m": 14,
-     "fg3a": 37,
+     "fgm": 48,
+     "fga": 98,
+     "fg3m": 17,
+     "fg3a": 41,
      "ftm": 8,
      "fta": 12,
      "oreb": 7,
-     "dreb": 40,
-     "tov": 12,
-     "pf": 20,
-     "ast": 31,
+     "dreb": 42,
+     "tov": 13,
+     "pf": 24,
+     "ast": 32,
      "stl": 4,
      "blk": 4,
      "pts_paint": 48,
@@ -98,24 +98,24 @@
     "leaders": [
      {
       "name": "Kyshawn George",
-      "pts": 22,
-      "reb": 5,
+      "pts": 28,
+      "reb": 6,
       "ast": 7,
-      "min": "29:17"
+      "min": "30:15"
      },
      {
       "name": "AJ Dybantsa",
-      "pts": 22,
+      "pts": 25,
       "reb": 14,
       "ast": 3,
-      "min": "33:42"
+      "min": "34:38"
      },
      {
       "name": "Tre Johnson",
       "pts": 22,
       "reb": 1,
       "ast": 1,
-      "min": "22:56"
+      "min": "23:48"
      }
     ]
    },
@@ -175,6 +175,10 @@
     {
      "t": 47.0,
      "m": 6
+    },
+    {
+     "t": 48.0,
+     "m": 2
     }
    ]
   },
@@ -182,34 +186,34 @@
    "game_id": "0022600338",
    "tip_utc": "2026-12-04T01:00:00Z",
    "status": 2,
-   "status_text": "END Q3",
-   "period": 3,
-   "clock": "0:00",
+   "status_text": "Q4 8:15",
+   "period": 4,
+   "clock": "8:15",
    "home": {
     "team": "CHI",
-    "score": 78,
+    "score": 84,
     "periods": [
      23,
      31,
      24,
-     0
+     6
     ],
     "stats": {
-     "fgm": 26,
-     "fga": 64,
-     "fg3m": 11,
-     "fg3a": 32,
-     "ftm": 15,
-     "fta": 18,
-     "oreb": 9,
-     "dreb": 29,
-     "tov": 17,
-     "pf": 14,
-     "ast": 17,
+     "fgm": 28,
+     "fga": 69,
+     "fg3m": 12,
+     "fg3a": 34,
+     "ftm": 16,
+     "fta": 20,
+     "oreb": 10,
+     "dreb": 31,
+     "tov": 20,
+     "pf": 19,
+     "ast": 19,
      "stl": 6,
      "blk": 6,
      "pts_paint": 26,
-     "pts_second_chance": 13,
+     "pts_second_chance": 14,
      "pts_fast_break": 11,
      "pts_off_tov": 11,
      "pts_bench": 26,
@@ -219,79 +223,79 @@
     "leaders": [
      {
       "name": "Matas Buzelis",
-      "pts": 14,
+      "pts": 16,
       "reb": 4,
       "ast": 3,
-      "min": "21:48"
+      "min": "25:33"
      },
      {
       "name": "Buddy Hield",
       "pts": 14,
       "reb": 8,
       "ast": 1,
-      "min": "22:57"
+      "min": "25:10"
      },
      {
       "name": "Josh Giddey",
       "pts": 12,
-      "reb": 4,
-      "ast": 3,
-      "min": "20:42"
+      "reb": 6,
+      "ast": 4,
+      "min": "23:20"
      }
     ]
    },
    "away": {
     "team": "CLE",
-    "score": 85,
+    "score": 97,
     "periods": [
      26,
      32,
      27,
-     0
+     12
     ],
     "stats": {
-     "fgm": 31,
-     "fga": 74,
-     "fg3m": 8,
-     "fg3a": 26,
-     "ftm": 15,
-     "fta": 16,
-     "oreb": 9,
-     "dreb": 24,
+     "fgm": 35,
+     "fga": 82,
+     "fg3m": 9,
+     "fg3a": 30,
+     "ftm": 18,
+     "fta": 20,
+     "oreb": 10,
+     "dreb": 26,
      "tov": 9,
-     "pf": 15,
-     "ast": 17,
-     "stl": 8,
+     "pf": 16,
+     "ast": 20,
+     "stl": 10,
      "blk": 6,
-     "pts_paint": 44,
-     "pts_second_chance": 21,
+     "pts_paint": 50,
+     "pts_second_chance": 23,
      "pts_fast_break": 6,
-     "pts_off_tov": 23,
-     "pts_bench": 26,
+     "pts_off_tov": 25,
+     "pts_bench": 28,
      "biggest_lead": 17,
      "lead_changes": 9
     },
     "leaders": [
      {
       "name": "Donovan Mitchell",
-      "pts": 20,
-      "reb": 5,
-      "ast": 2,
-      "min": "27:07"
+      "pts": 22,
+      "reb": 6,
+      "ast": 3,
+      "min": "30:52"
      },
      {
       "name": "Jarrett Allen",
-      "pts": 12,
+      "pts": 17,
       "reb": 8,
-      "ast": 0,
-      "min": "22:29"
+      "ast": 1,
+      "min": "26:14"
      },
      {
       "name": "James Harden",
-      "pts": 12,
+      "pts": 15,
       "reb": 3,
       "ast": 8,
-      "min": "25:08"
+      "min": "26:15"
      }
     ]
    },
@@ -339,6 +343,10 @@
     {
      "t": 36.0,
      "m": -7
+    },
+    {
+     "t": 39.8,
+     "m": -13
     }
    ]
   },
