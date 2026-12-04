@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:05:20+00:00",
+ "updated": "2026-12-04T05:15:18+00:00",
  "board_date": "2026-12-03",
  "games": [
   {
@@ -374,92 +374,92 @@
    "game_id": "0022600340",
    "tip_utc": "2026-12-04T03:00:00Z",
    "status": 2,
-   "status_text": "Q4 7:04",
+   "status_text": "Q4 3:44",
    "period": 4,
-   "clock": "7:04",
+   "clock": "3:44",
    "home": {
     "team": "POR",
-    "score": 98,
+    "score": 108,
     "periods": [
      13,
      40,
      33,
-     12
+     22
     ],
     "stats": {
-     "fgm": 33,
-     "fga": 76,
-     "fg3m": 14,
-     "fg3a": 37,
-     "ftm": 18,
-     "fta": 20,
-     "oreb": 15,
-     "dreb": 27,
+     "fgm": 36,
+     "fga": 83,
+     "fg3m": 16,
+     "fg3a": 40,
+     "ftm": 20,
+     "fta": 23,
+     "oreb": 17,
+     "dreb": 29,
      "tov": 18,
      "pf": 20,
-     "ast": 20,
+     "ast": 23,
      "stl": 6,
      "blk": 4,
-     "pts_paint": 32,
-     "pts_second_chance": 5,
+     "pts_paint": 34,
+     "pts_second_chance": 8,
      "pts_fast_break": 19,
      "pts_off_tov": 19,
-     "pts_bench": 34,
-     "biggest_lead": 10,
+     "pts_bench": 40,
+     "biggest_lead": 13,
      "lead_changes": 4
     },
     "leaders": [
      {
       "name": "Deni Avdija",
-      "pts": 24,
-      "reb": 5,
-      "ast": 8,
-      "min": "25:50"
+      "pts": 25,
+      "reb": 7,
+      "ast": 9,
+      "min": "28:59"
      },
      {
       "name": "Scoot Henderson",
-      "pts": 21,
+      "pts": 24,
       "reb": 3,
       "ast": 2,
-      "min": "25:51"
+      "min": "29:11"
      },
      {
-      "name": "Ja Morant",
+      "name": "Toumani Camara",
       "pts": 14,
-      "reb": 1,
-      "ast": 3,
-      "min": "24:46"
+      "reb": 8,
+      "ast": 1,
+      "min": "30:10"
      }
     ]
    },
    "away": {
     "team": "UTA",
-    "score": 91,
+    "score": 99,
     "periods": [
      23,
      29,
      24,
-     15
+     23
     ],
     "stats": {
-     "fgm": 31,
-     "fga": 69,
-     "fg3m": 7,
-     "fg3a": 24,
-     "ftm": 22,
-     "fta": 27,
+     "fgm": 34,
+     "fga": 75,
+     "fg3m": 8,
+     "fg3a": 25,
+     "ftm": 23,
+     "fta": 28,
      "oreb": 7,
-     "dreb": 23,
-     "tov": 15,
-     "pf": 19,
-     "ast": 19,
+     "dreb": 26,
+     "tov": 16,
+     "pf": 21,
+     "ast": 21,
      "stl": 13,
      "blk": 9,
-     "pts_paint": 34,
-     "pts_second_chance": 9,
+     "pts_paint": 38,
+     "pts_second_chance": 11,
      "pts_fast_break": 3,
      "pts_off_tov": 17,
-     "pts_bench": 36,
+     "pts_bench": 38,
      "biggest_lead": 18,
      "lead_changes": 4
     },
@@ -469,21 +469,21 @@
       "pts": 19,
       "reb": 2,
       "ast": 3,
-      "min": "30:05"
+      "min": "33:25"
      },
      {
       "name": "Cam Thomas",
       "pts": 17,
       "reb": 0,
       "ast": 2,
-      "min": "18:20"
+      "min": "19:16"
      },
      {
       "name": "Jaxson Hayes",
-      "pts": 14,
-      "reb": 9,
+      "pts": 16,
+      "reb": 10,
       "ast": 3,
-      "min": "21:17"
+      "min": "24:37"
      }
     ]
    },
@@ -535,6 +535,10 @@
     {
      "t": 40.9,
      "m": 7
+    },
+    {
+     "t": 44.3,
+     "m": 9
     }
    ]
   }
