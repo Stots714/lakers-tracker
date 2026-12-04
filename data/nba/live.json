@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:25:19+00:00",
+ "updated": "2026-12-04T04:35:18+00:00",
  "board_date": "2026-12-03",
  "games": [
   {
@@ -374,116 +374,116 @@
    "game_id": "0022600340",
    "tip_utc": "2026-12-04T03:00:00Z",
    "status": 2,
-   "status_text": "Q3 9:22",
+   "status_text": "Q3 5:48",
    "period": 3,
-   "clock": "9:22",
+   "clock": "5:48",
    "home": {
     "team": "POR",
-    "score": 60,
+    "score": 68,
     "periods": [
      13,
      40,
-     7,
+     15,
      0
     ],
     "stats": {
-     "fgm": 20,
-     "fga": 51,
-     "fg3m": 9,
-     "fg3a": 27,
-     "ftm": 11,
-     "fta": 12,
-     "oreb": 14,
-     "dreb": 21,
+     "fgm": 22,
+     "fga": 56,
+     "fg3m": 10,
+     "fg3a": 31,
+     "ftm": 14,
+     "fta": 16,
+     "oreb": 15,
+     "dreb": 22,
      "tov": 17,
-     "pf": 11,
-     "ast": 11,
+     "pf": 13,
+     "ast": 14,
      "stl": 5,
      "blk": 3,
-     "pts_paint": 18,
-     "pts_second_chance": 4,
-     "pts_fast_break": 17,
+     "pts_paint": 20,
+     "pts_second_chance": 5,
+     "pts_fast_break": 19,
      "pts_off_tov": 11,
      "pts_bench": 22,
      "biggest_lead": 6,
-     "lead_changes": 2
+     "lead_changes": 4
     },
     "leaders": [
      {
       "name": "Deni Avdija",
-      "pts": 17,
+      "pts": 19,
       "reb": 5,
-      "ast": 3,
-      "min": "16:45"
+      "ast": 4,
+      "min": "19:48"
      },
      {
       "name": "Scoot Henderson",
       "pts": 15,
       "reb": 2,
       "ast": 2,
-      "min": "16:45"
+      "min": "17:14"
      },
      {
       "name": "Toumani Camara",
-      "pts": 8,
+      "pts": 11,
       "reb": 8,
-      "ast": 0,
-      "min": "20:24"
+      "ast": 1,
+      "min": "23:56"
      }
     ]
    },
    "away": {
     "team": "UTA",
-    "score": 56,
+    "score": 65,
     "periods": [
      23,
      29,
-     4,
+     13,
      0
     ],
     "stats": {
-     "fgm": 21,
-     "fga": 47,
-     "fg3m": 4,
-     "fg3a": 15,
-     "ftm": 10,
-     "fta": 14,
-     "oreb": 5,
-     "dreb": 14,
-     "tov": 10,
-     "pf": 10,
-     "ast": 14,
+     "fgm": 24,
+     "fga": 53,
+     "fg3m": 5,
+     "fg3a": 18,
+     "ftm": 12,
+     "fta": 16,
+     "oreb": 6,
+     "dreb": 16,
+     "tov": 11,
+     "pf": 13,
+     "ast": 15,
      "stl": 12,
      "blk": 5,
      "pts_paint": 24,
      "pts_second_chance": 7,
      "pts_fast_break": 3,
      "pts_off_tov": 15,
-     "pts_bench": 17,
+     "pts_bench": 19,
      "biggest_lead": 18,
-     "lead_changes": 2
+     "lead_changes": 4
     },
     "leaders": [
      {
       "name": "Darryn Peterson",
-      "pts": 13,
+      "pts": 15,
       "reb": 2,
-      "ast": 2,
-      "min": "20:40"
+      "ast": 3,
+      "min": "24:12"
      },
      {
       "name": "Jaxson Hayes",
-      "pts": 12,
-      "reb": 7,
+      "pts": 14,
+      "reb": 8,
       "ast": 2,
-      "min": "15:00"
+      "min": "17:44"
      },
      {
-      "name": "Keyonte George",
-      "pts": 9,
-      "reb": 2,
-      "ast": 2,
-      "min": "22:15"
+      "name": "Ace Bailey",
+      "pts": 13,
+      "reb": 5,
+      "ast": 3,
+      "min": "25:48"
      }
     ]
    },
@@ -519,6 +519,10 @@
     {
      "t": 26.6,
      "m": 4
+    },
+    {
+     "t": 30.2,
+     "m": 3
     }
    ]
   }
