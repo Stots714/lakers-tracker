@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T04:20:24+00:00",
+ "updated": "2026-12-05T04:30:29+00:00",
  "board_date": "2026-12-04",
  "games": [
   {
@@ -186,34 +186,34 @@
    "game_id": "0022601203",
    "tip_utc": "2026-12-05T02:30:00Z",
    "status": 2,
-   "status_text": "Q3 7:15",
+   "status_text": "Q3 4:52",
    "period": 3,
-   "clock": "7:15",
+   "clock": "4:52",
    "home": {
     "team": "DAL",
-    "score": 64,
+    "score": 70,
     "periods": [
      33,
      15,
-     16,
+     22,
      0
     ],
     "stats": {
-     "fgm": 25,
-     "fga": 58,
+     "fgm": 27,
+     "fga": 63,
      "fg3m": 7,
-     "fg3a": 25,
-     "ftm": 7,
-     "fta": 8,
-     "oreb": 7,
-     "dreb": 21,
+     "fg3a": 28,
+     "ftm": 9,
+     "fta": 10,
+     "oreb": 9,
+     "dreb": 23,
      "tov": 8,
      "pf": 15,
-     "ast": 15,
+     "ast": 17,
      "stl": 2,
      "blk": 1,
-     "pts_paint": 32,
-     "pts_second_chance": 3,
+     "pts_paint": 36,
+     "pts_second_chance": 5,
      "pts_fast_break": 6,
      "pts_off_tov": 4,
      "pts_bench": 5,
@@ -225,51 +225,51 @@
       "name": "Cooper Flagg",
       "pts": 25,
       "reb": 4,
-      "ast": 1,
-      "min": "23:45"
+      "ast": 2,
+      "min": "26:08"
      },
      {
       "name": "Daniel Gafford",
       "pts": 16,
-      "reb": 4,
+      "reb": 5,
       "ast": 4,
-      "min": "19:26"
+      "min": "21:49"
      },
      {
       "name": "Kyrie Irving",
-      "pts": 12,
+      "pts": 14,
       "reb": 4,
       "ast": 7,
-      "min": "23:03"
+      "min": "25:26"
      }
     ]
    },
    "away": {
     "team": "SAS",
-    "score": 76,
+    "score": 82,
     "periods": [
      34,
      29,
-     13,
+     19,
      0
     ],
     "stats": {
-     "fgm": 29,
-     "fga": 56,
+     "fgm": 32,
+     "fga": 60,
      "fg3m": 5,
-     "fg3a": 20,
+     "fg3a": 21,
      "ftm": 13,
-     "fta": 17,
+     "fta": 18,
      "oreb": 6,
-     "dreb": 21,
+     "dreb": 22,
      "tov": 4,
-     "pf": 9,
-     "ast": 14,
+     "pf": 11,
+     "ast": 16,
      "stl": 6,
      "blk": 4,
-     "pts_paint": 34,
+     "pts_paint": 40,
      "pts_second_chance": 12,
-     "pts_fast_break": 7,
+     "pts_fast_break": 9,
      "pts_off_tov": 11,
      "pts_bench": 13,
      "biggest_lead": 17,
@@ -288,14 +288,14 @@
       "pts": 16,
       "reb": 6,
       "ast": 7,
-      "min": "20:01"
+      "min": "20:15"
      },
      {
       "name": "Dylan Harper",
-      "pts": 10,
+      "pts": 14,
       "reb": 2,
       "ast": 1,
-      "min": "20:40"
+      "min": "23:03"
      }
     ]
    },
@@ -338,6 +338,10 @@
     },
     {
      "t": 28.8,
+     "m": -12
+    },
+    {
+     "t": 31.1,
      "m": -12
     }
    ]
