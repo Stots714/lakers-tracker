@@ -1,41 +1,41 @@
 {
- "updated": "2026-12-05T01:45:19+00:00",
+ "updated": "2026-12-05T01:55:17+00:00",
  "board_date": "2026-12-04",
  "games": [
   {
    "game_id": "0022601202",
    "tip_utc": "2026-12-05T00:00:00Z",
    "status": 2,
-   "status_text": "Q3 6:21",
+   "status_text": "Q3 2:39",
    "period": 3,
-   "clock": "6:21",
+   "clock": "2:39",
    "home": {
     "team": "ATL",
-    "score": 62,
+    "score": 71,
     "periods": [
      28,
      23,
-     11,
+     20,
      0
     ],
     "stats": {
-     "fgm": 26,
-     "fga": 51,
+     "fgm": 29,
+     "fga": 55,
      "fg3m": 6,
      "fg3a": 22,
-     "ftm": 4,
-     "fta": 4,
+     "ftm": 7,
+     "fta": 8,
      "oreb": 7,
-     "dreb": 22,
-     "tov": 13,
-     "pf": 11,
-     "ast": 20,
+     "dreb": 25,
+     "tov": 14,
+     "pf": 15,
+     "ast": 22,
      "stl": 1,
-     "blk": 5,
-     "pts_paint": 34,
+     "blk": 6,
+     "pts_paint": 38,
      "pts_second_chance": 10,
-     "pts_fast_break": 6,
-     "pts_off_tov": 8,
+     "pts_fast_break": 8,
+     "pts_off_tov": 10,
      "pts_bench": 8,
      "biggest_lead": 3,
      "lead_changes": 2
@@ -43,56 +43,56 @@
     "leaders": [
      {
       "name": "Nickeil Alexander-Walker",
-      "pts": 17,
+      "pts": 19,
       "reb": 3,
       "ast": 2,
-      "min": "24:46"
+      "min": "26:48"
      },
      {
       "name": "Dyson Daniels",
-      "pts": 13,
-      "reb": 4,
-      "ast": 1,
-      "min": "22:02"
+      "pts": 15,
+      "reb": 6,
+      "ast": 2,
+      "min": "23:42"
      },
      {
       "name": "Jalen Johnson",
-      "pts": 10,
-      "reb": 6,
+      "pts": 15,
+      "reb": 7,
       "ast": 5,
-      "min": "23:02"
+      "min": "26:44"
      }
     ]
    },
    "away": {
     "team": "PHI",
-    "score": 74,
+    "score": 79,
     "periods": [
      28,
      31,
-     15,
+     20,
      0
     ],
     "stats": {
      "fgm": 27,
-     "fga": 56,
+     "fga": 60,
      "fg3m": 8,
-     "fg3a": 18,
-     "ftm": 12,
-     "fta": 13,
-     "oreb": 4,
-     "dreb": 15,
-     "tov": 6,
-     "pf": 7,
+     "fg3a": 20,
+     "ftm": 16,
+     "fta": 19,
+     "oreb": 5,
+     "dreb": 16,
+     "tov": 7,
+     "pf": 9,
      "ast": 21,
-     "stl": 9,
+     "stl": 10,
      "blk": 2,
      "pts_paint": 36,
-     "pts_second_chance": 6,
+     "pts_second_chance": 8,
      "pts_fast_break": 17,
-     "pts_off_tov": 17,
-     "pts_bench": 4,
-     "biggest_lead": 12,
+     "pts_off_tov": 18,
+     "pts_bench": 6,
+     "biggest_lead": 13,
      "lead_changes": 2
     },
     "leaders": [
@@ -101,21 +101,21 @@
       "pts": 23,
       "reb": 3,
       "ast": 3,
-      "min": "22:06"
+      "min": "22:57"
      },
      {
       "name": "Joel Embiid",
-      "pts": 14,
-      "reb": 3,
+      "pts": 15,
+      "reb": 5,
       "ast": 9,
-      "min": "22:51"
+      "min": "26:33"
      },
      {
       "name": "VJ Edgecombe",
-      "pts": 14,
+      "pts": 15,
       "reb": 2,
       "ast": 4,
-      "min": "23:05"
+      "min": "23:56"
      }
     ]
    },
@@ -155,6 +155,10 @@
     {
      "t": 29.6,
      "m": -12
+    },
+    {
+     "t": 33.4,
+     "m": -8
     }
    ]
   },
