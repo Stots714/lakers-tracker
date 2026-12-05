@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-05T02:15:19+00:00",
+ "updated": "2026-12-05T02:25:16+00:00",
  "board_date": "2026-12-04",
  "games": [
   {
    "game_id": "0022601202",
    "tip_utc": "2026-12-05T00:00:00Z",
    "status": 2,
-   "status_text": "Q4 6:00",
+   "status_text": "Q4 2:49",
    "period": 4,
-   "clock": "6:00",
+   "clock": "2:49",
    "home": {
     "team": "ATL",
-    "score": 92,
+    "score": 97,
     "periods": [
      28,
      23,
      26,
-     15
+     20
     ],
     "stats": {
-     "fgm": 38,
-     "fga": 72,
-     "fg3m": 7,
-     "fg3a": 28,
+     "fgm": 40,
+     "fga": 77,
+     "fg3m": 8,
+     "fg3a": 29,
      "ftm": 9,
      "fta": 11,
      "oreb": 9,
-     "dreb": 33,
+     "dreb": 35,
      "tov": 14,
      "pf": 18,
-     "ast": 28,
+     "ast": 29,
      "stl": 2,
      "blk": 7,
-     "pts_paint": 52,
+     "pts_paint": 54,
      "pts_second_chance": 14,
      "pts_fast_break": 12,
      "pts_off_tov": 14,
-     "pts_bench": 25,
-     "biggest_lead": 6,
+     "pts_bench": 30,
+     "biggest_lead": 9,
      "lead_changes": 3
     },
     "leaders": [
@@ -46,49 +46,49 @@
       "pts": 19,
       "reb": 3,
       "ast": 2,
-      "min": "26:48"
+      "min": "28:23"
      },
      {
       "name": "Dyson Daniels",
       "pts": 17,
-      "reb": 9,
+      "reb": 10,
       "ast": 3,
-      "min": "32:21"
+      "min": "35:32"
      },
      {
       "name": "Jalen Johnson",
       "pts": 17,
       "reb": 7,
-      "ast": 5,
-      "min": "29:23"
+      "ast": 6,
+      "min": "30:58"
      }
     ]
    },
    "away": {
     "team": "PHI",
-    "score": 86,
+    "score": 92,
     "periods": [
      28,
      31,
      23,
-     4
+     10
     ],
     "stats": {
-     "fgm": 29,
-     "fga": 71,
-     "fg3m": 8,
-     "fg3a": 24,
+     "fgm": 31,
+     "fga": 78,
+     "fg3m": 10,
+     "fg3a": 30,
      "ftm": 20,
      "fta": 23,
-     "oreb": 5,
-     "dreb": 21,
-     "tov": 9,
+     "oreb": 7,
+     "dreb": 23,
+     "tov": 10,
      "pf": 13,
-     "ast": 22,
+     "ast": 24,
      "stl": 10,
-     "blk": 5,
+     "blk": 6,
      "pts_paint": 38,
-     "pts_second_chance": 8,
+     "pts_second_chance": 11,
      "pts_fast_break": 17,
      "pts_off_tov": 18,
      "pts_bench": 8,
@@ -98,24 +98,24 @@
     "leaders": [
      {
       "name": "LeBron James",
-      "pts": 25,
+      "pts": 28,
       "reb": 4,
       "ast": 4,
-      "min": "29:40"
+      "min": "32:51"
      },
      {
       "name": "Joel Embiid",
-      "pts": 17,
+      "pts": 20,
       "reb": 5,
       "ast": 9,
-      "min": "29:12"
+      "min": "32:23"
      },
      {
       "name": "VJ Edgecombe",
       "pts": 15,
-      "reb": 3,
-      "ast": 4,
-      "min": "29:56"
+      "reb": 6,
+      "ast": 6,
+      "min": "33:07"
      }
     ]
    },
@@ -167,6 +167,10 @@
     {
      "t": 42.0,
      "m": 6
+    },
+    {
+     "t": 45.2,
+     "m": 5
     }
    ]
   },
@@ -174,9 +178,9 @@
    "game_id": "0022601203",
    "tip_utc": "2026-12-05T02:30:00Z",
    "status": 1,
-   "status_text": "9:30 pm ET",
+   "status_text": "pregame",
    "period": 0,
-   "clock": "",
+   "clock": "0:00",
    "home": {
     "team": "DAL",
     "score": 0,
@@ -185,7 +189,30 @@
      0,
      0,
      0
-    ]
+    ],
+    "stats": {
+     "fgm": 0,
+     "fga": 0,
+     "fg3m": 0,
+     "fg3a": 0,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 0,
+     "tov": 0,
+     "pf": 0,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 0,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 0,
+     "lead_changes": 0
+    },
+    "leaders": []
    },
    "away": {
     "team": "SAS",
@@ -195,7 +222,30 @@
      0,
      0,
      0
-    ]
+    ],
+    "stats": {
+     "fgm": 0,
+     "fga": 0,
+     "fg3m": 0,
+     "fg3a": 0,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 0,
+     "tov": 0,
+     "pf": 0,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 0,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 0,
+     "lead_changes": 0
+    },
+    "leaders": []
    },
    "history": []
   }
