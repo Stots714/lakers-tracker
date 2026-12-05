@@ -1,35 +1,130 @@
 {
- "updated": "2026-12-04T17:05:16+00:00",
+ "updated": "2026-12-05T00:15:26+00:00",
  "board_date": "2026-12-04",
  "games": [
   {
    "game_id": "0022601202",
    "tip_utc": "2026-12-05T00:00:00Z",
-   "status": 1,
-   "status_text": "7:00 pm ET",
-   "period": 0,
-   "clock": "",
+   "status": 2,
+   "status_text": "Q1 10:30",
+   "period": 1,
+   "clock": "10:30",
    "home": {
     "team": "ATL",
-    "score": 0,
+    "score": 3,
     "periods": [
-     0,
+     3,
      0,
      0,
      0
+    ],
+    "stats": {
+     "fgm": 1,
+     "fga": 3,
+     "fg3m": 1,
+     "fg3a": 2,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 0,
+     "tov": 0,
+     "pf": 1,
+     "ast": 1,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 0,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 0,
+     "lead_changes": 0
+    },
+    "leaders": [
+     {
+      "name": "Nickeil Alexander-Walker",
+      "pts": 3,
+      "reb": 0,
+      "ast": 0,
+      "min": "1:29"
+     },
+     {
+      "name": "Dyson Daniels",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "1:29"
+     },
+     {
+      "name": "Jalen Johnson",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "1:29"
+     }
     ]
    },
    "away": {
     "team": "PHI",
-    "score": 0,
+    "score": 6,
     "periods": [
-     0,
+     6,
      0,
      0,
      0
+    ],
+    "stats": {
+     "fgm": 2,
+     "fga": 2,
+     "fg3m": 0,
+     "fg3a": 0,
+     "ftm": 2,
+     "fta": 2,
+     "oreb": 0,
+     "dreb": 2,
+     "tov": 0,
+     "pf": 1,
+     "ast": 2,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 4,
+     "pts_second_chance": 0,
+     "pts_fast_break": 2,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 4,
+     "lead_changes": 0
+    },
+    "leaders": [
+     {
+      "name": "Dominick Barlow",
+      "pts": 2,
+      "reb": 1,
+      "ast": 0,
+      "min": "1:29"
+     },
+     {
+      "name": "VJ Edgecombe",
+      "pts": 2,
+      "reb": 1,
+      "ast": 0,
+      "min": "1:29"
+     },
+     {
+      "name": "Tyrese Maxey",
+      "pts": 2,
+      "reb": 0,
+      "ast": 0,
+      "min": "1:29"
+     }
     ]
    },
-   "history": []
+   "history": [
+    {
+     "t": 1.5,
+     "m": -3
+    }
+   ]
   },
   {
    "game_id": "0022601203",
