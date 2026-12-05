@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:40:18+00:00",
+ "updated": "2026-12-05T03:50:17+00:00",
  "board_date": "2026-12-04",
  "games": [
   {
@@ -186,35 +186,35 @@
    "game_id": "0022601203",
    "tip_utc": "2026-12-05T02:30:00Z",
    "status": 2,
-   "status_text": "Q2 4:27",
+   "status_text": "Q2 :38.5",
    "period": 2,
-   "clock": "4:27",
+   "clock": "0:38",
    "home": {
     "team": "DAL",
-    "score": 42,
+    "score": 46,
     "periods": [
      33,
-     9,
+     13,
      0,
      0
     ],
     "stats": {
-     "fgm": 16,
-     "fga": 38,
+     "fgm": 18,
+     "fga": 46,
      "fg3m": 5,
-     "fg3a": 16,
+     "fg3a": 20,
      "ftm": 5,
      "fta": 6,
-     "oreb": 4,
+     "oreb": 6,
      "dreb": 14,
-     "tov": 4,
-     "pf": 9,
-     "ast": 10,
+     "tov": 7,
+     "pf": 12,
+     "ast": 11,
      "stl": 2,
      "blk": 0,
-     "pts_paint": 20,
+     "pts_paint": 24,
      "pts_second_chance": 3,
-     "pts_fast_break": 4,
+     "pts_fast_break": 6,
      "pts_off_tov": 4,
      "pts_bench": 5,
      "biggest_lead": 3,
@@ -223,10 +223,10 @@
     "leaders": [
      {
       "name": "Cooper Flagg",
-      "pts": 17,
+      "pts": 19,
       "reb": 4,
       "ast": 0,
-      "min": "14:33"
+      "min": "18:21"
      },
      {
       "name": "Daniel Gafford",
@@ -239,63 +239,63 @@
       "name": "Kyrie Irving",
       "pts": 7,
       "reb": 2,
-      "ast": 4,
-      "min": "15:23"
+      "ast": 5,
+      "min": "17:38"
      }
     ]
    },
    "away": {
     "team": "SAS",
-    "score": 46,
+    "score": 61,
     "periods": [
      34,
-     12,
+     27,
      0,
      0
     ],
     "stats": {
-     "fgm": 18,
-     "fga": 38,
+     "fgm": 24,
+     "fga": 45,
      "fg3m": 4,
      "fg3a": 16,
-     "ftm": 6,
-     "fta": 8,
-     "oreb": 4,
-     "dreb": 15,
+     "ftm": 9,
+     "fta": 12,
+     "oreb": 6,
+     "dreb": 18,
      "tov": 4,
-     "pf": 7,
-     "ast": 9,
-     "stl": 3,
-     "blk": 3,
-     "pts_paint": 20,
-     "pts_second_chance": 11,
+     "pf": 8,
+     "ast": 11,
+     "stl": 5,
+     "blk": 4,
+     "pts_paint": 28,
+     "pts_second_chance": 12,
      "pts_fast_break": 2,
-     "pts_off_tov": 3,
-     "pts_bench": 9,
-     "biggest_lead": 10,
+     "pts_off_tov": 9,
+     "pts_bench": 13,
+     "biggest_lead": 15,
      "lead_changes": 2
     },
     "leaders": [
+     {
+      "name": "Victor Wembanyama",
+      "pts": 15,
+      "reb": 4,
+      "ast": 1,
+      "min": "17:36"
+     },
+     {
+      "name": "De'Aaron Fox",
+      "pts": 13,
+      "reb": 4,
+      "ast": 3,
+      "min": "14:37"
+     },
      {
       "name": "Dylan Harper",
       "pts": 10,
       "reb": 2,
       "ast": 1,
-      "min": "14:15"
-     },
-     {
-      "name": "Victor Wembanyama",
-      "pts": 9,
-      "reb": 3,
-      "ast": 0,
-      "min": "13:48"
-     },
-     {
-      "name": "De'Aaron Fox",
-      "pts": 9,
-      "reb": 2,
-      "ast": 3,
-      "min": "10:49"
+      "min": "15:15"
      }
     ]
    },
@@ -323,6 +323,10 @@
     {
      "t": 19.6,
      "m": -4
+    },
+    {
+     "t": 23.4,
+     "m": -15
     }
    ]
   }
