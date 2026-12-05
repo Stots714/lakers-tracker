@@ -1,46 +1,53 @@
 {
- "updated": "2026-12-05T00:35:17+00:00",
+ "updated": "2026-12-05T00:45:17+00:00",
  "board_date": "2026-12-04",
  "games": [
   {
    "game_id": "0022601202",
    "tip_utc": "2026-12-05T00:00:00Z",
    "status": 2,
-   "status_text": "Q1 2:59",
-   "period": 1,
-   "clock": "2:59",
+   "status_text": "Q2 12:00",
+   "period": 2,
+   "clock": "12:00",
    "home": {
     "team": "ATL",
-    "score": 20,
+    "score": 28,
     "periods": [
-     20,
+     28,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 7,
-     "fga": 14,
-     "fg3m": 2,
-     "fg3a": 6,
+     "fgm": 10,
+     "fga": 25,
+     "fg3m": 4,
+     "fg3a": 14,
      "ftm": 4,
      "fta": 4,
-     "oreb": 2,
-     "dreb": 5,
+     "oreb": 6,
+     "dreb": 9,
      "tov": 6,
-     "pf": 4,
-     "ast": 5,
+     "pf": 5,
+     "ast": 7,
      "stl": 0,
-     "blk": 2,
-     "pts_paint": 8,
-     "pts_second_chance": 3,
+     "blk": 3,
+     "pts_paint": 10,
+     "pts_second_chance": 8,
      "pts_fast_break": 2,
-     "pts_off_tov": 3,
+     "pts_off_tov": 6,
      "pts_bench": 3,
      "biggest_lead": 3,
      "lead_changes": 2
     },
     "leaders": [
+     {
+      "name": "Nickeil Alexander-Walker",
+      "pts": 11,
+      "reb": 3,
+      "ast": 0,
+      "min": "11:18"
+     },
      {
       "name": "Jalen Johnson",
       "pts": 6,
@@ -54,37 +61,30 @@
       "reb": 1,
       "ast": 1,
       "min": "8:20"
-     },
-     {
-      "name": "Nickeil Alexander-Walker",
-      "pts": 3,
-      "reb": 1,
-      "ast": 0,
-      "min": "8:20"
      }
     ]
    },
    "away": {
     "team": "PHI",
-    "score": 26,
+    "score": 28,
     "periods": [
-     26,
+     28,
      0,
      0,
      0
     ],
     "stats": {
      "fgm": 10,
-     "fga": 18,
+     "fga": 22,
      "fg3m": 2,
      "fg3a": 6,
-     "ftm": 4,
-     "fta": 4,
+     "ftm": 6,
+     "fta": 6,
      "oreb": 1,
-     "dreb": 4,
-     "tov": 1,
-     "pf": 4,
-     "ast": 7,
+     "dreb": 8,
+     "tov": 3,
+     "pf": 5,
+     "ast": 8,
      "stl": 4,
      "blk": 1,
      "pts_paint": 16,
@@ -101,21 +101,21 @@
       "pts": 8,
       "reb": 1,
       "ast": 4,
-      "min": "9:01"
+      "min": "11:45"
      },
      {
       "name": "Tyrese Maxey",
-      "pts": 6,
+      "pts": 8,
       "reb": 1,
-      "ast": 1,
-      "min": "9:01"
+      "ast": 2,
+      "min": "12:00"
      },
      {
       "name": "VJ Edgecombe",
       "pts": 4,
       "reb": 1,
       "ast": 1,
-      "min": "5:11"
+      "min": "5:26"
      }
     ]
    },
@@ -131,6 +131,10 @@
     {
      "t": 9.0,
      "m": -6
+    },
+    {
+     "t": 12.0,
+     "m": 0
     }
    ]
   },
