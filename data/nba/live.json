@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T04:00:24+00:00",
+ "updated": "2026-12-05T04:10:20+00:00",
  "board_date": "2026-12-04",
  "games": [
   {
@@ -186,30 +186,30 @@
    "game_id": "0022601203",
    "tip_utc": "2026-12-05T02:30:00Z",
    "status": 2,
-   "status_text": "Half",
-   "period": 2,
-   "clock": "0:00",
+   "status_text": "Q3 11:03",
+   "period": 3,
+   "clock": "11:03",
    "home": {
     "team": "DAL",
-    "score": 48,
+    "score": 51,
     "periods": [
      33,
      15,
-     0,
+     3,
      0
     ],
     "stats": {
-     "fgm": 19,
-     "fga": 48,
-     "fg3m": 5,
-     "fg3a": 21,
+     "fgm": 20,
+     "fga": 50,
+     "fg3m": 6,
+     "fg3a": 23,
      "ftm": 5,
      "fta": 6,
      "oreb": 6,
-     "dreb": 15,
+     "dreb": 17,
      "tov": 7,
-     "pf": 12,
-     "ast": 11,
+     "pf": 13,
+     "ast": 12,
      "stl": 2,
      "blk": 0,
      "pts_paint": 26,
@@ -225,46 +225,46 @@
       "name": "Cooper Flagg",
       "pts": 21,
       "reb": 4,
-      "ast": 0,
-      "min": "19:00"
+      "ast": 1,
+      "min": "19:41"
      },
      {
       "name": "Daniel Gafford",
       "pts": 11,
       "reb": 3,
       "ast": 3,
-      "min": "14:41"
+      "min": "15:22"
      },
      {
       "name": "Kyrie Irving",
-      "pts": 7,
+      "pts": 10,
       "reb": 2,
       "ast": 5,
-      "min": "18:18"
+      "min": "18:59"
      }
     ]
    },
    "away": {
     "team": "SAS",
-    "score": 63,
+    "score": 64,
     "periods": [
      34,
      29,
-     0,
+     1,
      0
     ],
     "stats": {
      "fgm": 25,
-     "fga": 47,
+     "fga": 48,
      "fg3m": 4,
      "fg3a": 16,
-     "ftm": 9,
-     "fta": 12,
+     "ftm": 10,
+     "fta": 14,
      "oreb": 6,
-     "dreb": 18,
+     "dreb": 19,
      "tov": 4,
      "pf": 8,
-     "ast": 12,
+     "ast": 11,
      "stl": 5,
      "blk": 4,
      "pts_paint": 30,
@@ -281,21 +281,21 @@
       "pts": 17,
       "reb": 4,
       "ast": 1,
-      "min": "18:15"
+      "min": "18:56"
      },
      {
       "name": "De'Aaron Fox",
       "pts": 13,
-      "reb": 4,
+      "reb": 5,
       "ast": 4,
-      "min": "15:16"
+      "min": "15:57"
      },
      {
       "name": "Dylan Harper",
       "pts": 10,
       "reb": 2,
       "ast": 1,
-      "min": "15:55"
+      "min": "16:36"
      }
     ]
    },
@@ -331,6 +331,10 @@
     {
      "t": 24.0,
      "m": -15
+    },
+    {
+     "t": 24.9,
+     "m": -13
     }
    ]
   }
