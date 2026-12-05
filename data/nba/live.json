@@ -1,42 +1,42 @@
 {
- "updated": "2026-12-05T01:55:17+00:00",
+ "updated": "2026-12-05T02:05:22+00:00",
  "board_date": "2026-12-04",
  "games": [
   {
    "game_id": "0022601202",
    "tip_utc": "2026-12-05T00:00:00Z",
    "status": 2,
-   "status_text": "Q3 2:39",
-   "period": 3,
-   "clock": "2:39",
+   "status_text": "Q4 11:16",
+   "period": 4,
+   "clock": "11:16",
    "home": {
     "team": "ATL",
-    "score": 71,
+    "score": 77,
     "periods": [
      28,
      23,
-     20,
+     26,
      0
     ],
     "stats": {
-     "fgm": 29,
-     "fga": 55,
+     "fgm": 32,
+     "fga": 63,
      "fg3m": 6,
-     "fg3a": 22,
+     "fg3a": 25,
      "ftm": 7,
      "fta": 8,
-     "oreb": 7,
-     "dreb": 25,
+     "oreb": 8,
+     "dreb": 28,
      "tov": 14,
-     "pf": 15,
+     "pf": 16,
      "ast": 22,
      "stl": 1,
-     "blk": 6,
-     "pts_paint": 38,
-     "pts_second_chance": 10,
-     "pts_fast_break": 8,
-     "pts_off_tov": 10,
-     "pts_bench": 8,
+     "blk": 7,
+     "pts_paint": 44,
+     "pts_second_chance": 12,
+     "pts_fast_break": 10,
+     "pts_off_tov": 12,
+     "pts_bench": 10,
      "biggest_lead": 3,
      "lead_changes": 2
     },
@@ -50,48 +50,48 @@
      },
      {
       "name": "Dyson Daniels",
-      "pts": 15,
-      "reb": 6,
+      "pts": 17,
+      "reb": 8,
       "ast": 2,
-      "min": "23:42"
+      "min": "27:01"
      },
      {
       "name": "Jalen Johnson",
-      "pts": 15,
+      "pts": 17,
       "reb": 7,
       "ast": 5,
-      "min": "26:44"
+      "min": "29:23"
      }
     ]
    },
    "away": {
     "team": "PHI",
-    "score": 79,
+    "score": 82,
     "periods": [
      28,
      31,
-     20,
+     23,
      0
     ],
     "stats": {
      "fgm": 27,
-     "fga": 60,
+     "fga": 64,
      "fg3m": 8,
-     "fg3a": 20,
-     "ftm": 16,
-     "fta": 19,
+     "fg3a": 22,
+     "ftm": 20,
+     "fta": 23,
      "oreb": 5,
-     "dreb": 16,
-     "tov": 7,
-     "pf": 9,
+     "dreb": 19,
+     "tov": 8,
+     "pf": 10,
      "ast": 21,
      "stl": 10,
-     "blk": 2,
+     "blk": 4,
      "pts_paint": 36,
      "pts_second_chance": 8,
      "pts_fast_break": 17,
      "pts_off_tov": 18,
-     "pts_bench": 6,
+     "pts_bench": 8,
      "biggest_lead": 13,
      "lead_changes": 2
     },
@@ -99,23 +99,23 @@
      {
       "name": "LeBron James",
       "pts": 23,
-      "reb": 3,
+      "reb": 4,
       "ast": 3,
-      "min": "22:57"
+      "min": "24:20"
      },
      {
       "name": "Joel Embiid",
-      "pts": 15,
+      "pts": 17,
       "reb": 5,
       "ast": 9,
-      "min": "26:33"
+      "min": "29:12"
      },
      {
       "name": "VJ Edgecombe",
       "pts": 15,
       "reb": 2,
       "ast": 4,
-      "min": "23:56"
+      "min": "24:36"
      }
     ]
    },
@@ -159,6 +159,10 @@
     {
      "t": 33.4,
      "m": -8
+    },
+    {
+     "t": 36.7,
+     "m": -5
     }
    ]
   },
