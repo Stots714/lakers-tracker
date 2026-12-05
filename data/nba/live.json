@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:50:17+00:00",
+ "updated": "2026-12-05T04:00:24+00:00",
  "board_date": "2026-12-04",
  "games": [
   {
@@ -186,33 +186,33 @@
    "game_id": "0022601203",
    "tip_utc": "2026-12-05T02:30:00Z",
    "status": 2,
-   "status_text": "Q2 :38.5",
+   "status_text": "Half",
    "period": 2,
-   "clock": "0:38",
+   "clock": "0:00",
    "home": {
     "team": "DAL",
-    "score": 46,
+    "score": 48,
     "periods": [
      33,
-     13,
+     15,
      0,
      0
     ],
     "stats": {
-     "fgm": 18,
-     "fga": 46,
+     "fgm": 19,
+     "fga": 48,
      "fg3m": 5,
-     "fg3a": 20,
+     "fg3a": 21,
      "ftm": 5,
      "fta": 6,
      "oreb": 6,
-     "dreb": 14,
+     "dreb": 15,
      "tov": 7,
      "pf": 12,
      "ast": 11,
      "stl": 2,
      "blk": 0,
-     "pts_paint": 24,
+     "pts_paint": 26,
      "pts_second_chance": 3,
      "pts_fast_break": 6,
      "pts_off_tov": 4,
@@ -223,10 +223,10 @@
     "leaders": [
      {
       "name": "Cooper Flagg",
-      "pts": 19,
+      "pts": 21,
       "reb": 4,
       "ast": 0,
-      "min": "18:21"
+      "min": "19:00"
      },
      {
       "name": "Daniel Gafford",
@@ -240,22 +240,22 @@
       "pts": 7,
       "reb": 2,
       "ast": 5,
-      "min": "17:38"
+      "min": "18:18"
      }
     ]
    },
    "away": {
     "team": "SAS",
-    "score": 61,
+    "score": 63,
     "periods": [
      34,
-     27,
+     29,
      0,
      0
     ],
     "stats": {
-     "fgm": 24,
-     "fga": 45,
+     "fgm": 25,
+     "fga": 47,
      "fg3m": 4,
      "fg3a": 16,
      "ftm": 9,
@@ -264,38 +264,38 @@
      "dreb": 18,
      "tov": 4,
      "pf": 8,
-     "ast": 11,
+     "ast": 12,
      "stl": 5,
      "blk": 4,
-     "pts_paint": 28,
+     "pts_paint": 30,
      "pts_second_chance": 12,
      "pts_fast_break": 2,
      "pts_off_tov": 9,
      "pts_bench": 13,
-     "biggest_lead": 15,
+     "biggest_lead": 17,
      "lead_changes": 2
     },
     "leaders": [
      {
       "name": "Victor Wembanyama",
-      "pts": 15,
+      "pts": 17,
       "reb": 4,
       "ast": 1,
-      "min": "17:36"
+      "min": "18:15"
      },
      {
       "name": "De'Aaron Fox",
       "pts": 13,
       "reb": 4,
-      "ast": 3,
-      "min": "14:37"
+      "ast": 4,
+      "min": "15:16"
      },
      {
       "name": "Dylan Harper",
       "pts": 10,
       "reb": 2,
       "ast": 1,
-      "min": "15:15"
+      "min": "15:55"
      }
     ]
    },
@@ -326,6 +326,10 @@
     },
     {
      "t": 23.4,
+     "m": -15
+    },
+    {
+     "t": 24.0,
      "m": -15
     }
    ]
