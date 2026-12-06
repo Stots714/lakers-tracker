@@ -1,96 +1,96 @@
 {
- "updated": "2026-12-06T22:30:25+00:00",
+ "updated": "2026-12-06T22:40:19+00:00",
  "board_date": "2026-12-06",
  "games": [
   {
    "game_id": "0022601205",
    "tip_utc": "2026-12-06T20:30:00Z",
    "status": 2,
-   "status_text": "Q4 8:41",
+   "status_text": "Q4 3:24",
    "period": 4,
-   "clock": "8:41",
+   "clock": "3:24",
    "home": {
     "team": "HOU",
-    "score": 105,
+    "score": 116,
     "periods": [
      31,
      41,
      22,
-     11
+     22
     ],
     "stats": {
-     "fgm": 39,
-     "fga": 69,
-     "fg3m": 7,
-     "fg3a": 22,
+     "fgm": 44,
+     "fga": 79,
+     "fg3m": 8,
+     "fg3a": 24,
      "ftm": 20,
      "fta": 24,
-     "oreb": 10,
-     "dreb": 27,
-     "tov": 11,
-     "pf": 16,
-     "ast": 27,
-     "stl": 7,
+     "oreb": 11,
+     "dreb": 28,
+     "tov": 13,
+     "pf": 18,
+     "ast": 30,
+     "stl": 10,
      "blk": 2,
-     "pts_paint": 50,
+     "pts_paint": 58,
      "pts_second_chance": 14,
-     "pts_fast_break": 11,
-     "pts_off_tov": 11,
-     "pts_bench": 28,
-     "biggest_lead": 24,
+     "pts_fast_break": 14,
+     "pts_off_tov": 16,
+     "pts_bench": 31,
+     "biggest_lead": 25,
      "lead_changes": 8
     },
     "leaders": [
      {
       "name": "Alperen Sengun",
-      "pts": 27,
+      "pts": 33,
       "reb": 12,
-      "ast": 7,
-      "min": "30:11"
+      "ast": 8,
+      "min": "35:28"
+     },
+     {
+      "name": "Reed Sheppard",
+      "pts": 18,
+      "reb": 2,
+      "ast": 3,
+      "min": "20:11"
      },
      {
       "name": "Jabari Smith Jr.",
       "pts": 17,
-      "reb": 3,
+      "reb": 4,
       "ast": 3,
-      "min": "27:17"
-     },
-     {
-      "name": "Kevin Durant",
-      "pts": 15,
-      "reb": 1,
-      "ast": 3,
-      "min": "29:50"
+      "min": "32:34"
      }
     ]
    },
    "away": {
     "team": "PHX",
-    "score": 83,
+    "score": 98,
     "periods": [
      25,
      26,
      26,
-     6
+     21
     ],
     "stats": {
-     "fgm": 30,
-     "fga": 70,
-     "fg3m": 8,
-     "fg3a": 23,
-     "ftm": 15,
-     "fta": 16,
-     "oreb": 7,
-     "dreb": 19,
-     "tov": 10,
-     "pf": 21,
-     "ast": 18,
-     "stl": 6,
+     "fgm": 35,
+     "fga": 78,
+     "fg3m": 9,
+     "fg3a": 26,
+     "ftm": 19,
+     "fta": 21,
+     "oreb": 9,
+     "dreb": 22,
+     "tov": 13,
+     "pf": 22,
+     "ast": 20,
+     "stl": 8,
      "blk": 0,
-     "pts_paint": 34,
-     "pts_second_chance": 12,
-     "pts_fast_break": 9,
-     "pts_off_tov": 6,
+     "pts_paint": 40,
+     "pts_second_chance": 15,
+     "pts_fast_break": 11,
+     "pts_off_tov": 8,
      "pts_bench": 6,
      "biggest_lead": 2,
      "lead_changes": 8
@@ -98,24 +98,24 @@
     "leaders": [
      {
       "name": "Devin Booker",
-      "pts": 26,
+      "pts": 30,
       "reb": 0,
-      "ast": 4,
-      "min": "29:55"
+      "ast": 5,
+      "min": "33:23"
      },
      {
       "name": "Dillon Brooks",
-      "pts": 25,
-      "reb": 1,
+      "pts": 27,
+      "reb": 2,
       "ast": 0,
-      "min": "28:51"
+      "min": "34:08"
      },
      {
       "name": "Miles Bridges",
-      "pts": 9,
-      "reb": 6,
+      "pts": 13,
+      "reb": 7,
       "ast": 2,
-      "min": "21:56"
+      "min": "25:24"
      }
     ]
    },
@@ -163,6 +163,10 @@
     {
      "t": 39.3,
      "m": 22
+    },
+    {
+     "t": 44.6,
+     "m": 18
     }
    ]
   },
@@ -170,59 +174,59 @@
    "game_id": "0022601206",
    "tip_utc": "2026-12-06T22:00:00Z",
    "status": 2,
-   "status_text": "Q1 3:04",
+   "status_text": "END Q1",
    "period": 1,
-   "clock": "3:04",
+   "clock": "0:00",
    "home": {
     "team": "UTA",
-    "score": 21,
+    "score": 30,
     "periods": [
-     21,
+     30,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 8,
-     "fga": 15,
+     "fgm": 12,
+     "fga": 24,
      "fg3m": 3,
-     "fg3a": 6,
-     "ftm": 2,
-     "fta": 2,
-     "oreb": 2,
-     "dreb": 7,
+     "fg3a": 8,
+     "ftm": 3,
+     "fta": 5,
+     "oreb": 4,
+     "dreb": 9,
      "tov": 6,
-     "pf": 5,
-     "ast": 5,
+     "pf": 6,
+     "ast": 9,
      "stl": 3,
-     "blk": 0,
-     "pts_paint": 8,
-     "pts_second_chance": 4,
-     "pts_fast_break": 2,
-     "pts_off_tov": 2,
-     "pts_bench": 2,
+     "blk": 1,
+     "pts_paint": 16,
+     "pts_second_chance": 7,
+     "pts_fast_break": 4,
+     "pts_off_tov": 4,
+     "pts_bench": 7,
      "biggest_lead": 4,
      "lead_changes": 4
     },
     "leaders": [
      {
       "name": "Brice Sensabaugh",
-      "pts": 7,
+      "pts": 9,
       "reb": 3,
       "ast": 0,
-      "min": "8:56"
+      "min": "9:43"
+     },
+     {
+      "name": "Keyonte George",
+      "pts": 7,
+      "reb": 1,
+      "ast": 2,
+      "min": "9:53"
      },
      {
       "name": "Darryn Peterson",
       "pts": 5,
       "reb": 0,
-      "ast": 2,
-      "min": "6:49"
-     },
-     {
-      "name": "Keyonte George",
-      "pts": 5,
-      "reb": 1,
       "ast": 2,
       "min": "8:56"
      }
@@ -230,49 +234,49 @@
    },
    "away": {
     "team": "MIL",
-    "score": 25,
+    "score": 32,
     "periods": [
-     25,
+     32,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 9,
-     "fga": 19,
+     "fgm": 11,
+     "fga": 23,
      "fg3m": 6,
      "fg3a": 12,
-     "ftm": 1,
-     "fta": 2,
+     "ftm": 4,
+     "fta": 6,
      "oreb": 4,
-     "dreb": 4,
-     "tov": 3,
-     "pf": 1,
-     "ast": 8,
+     "dreb": 9,
+     "tov": 5,
+     "pf": 5,
+     "ast": 9,
      "stl": 3,
-     "blk": 0,
-     "pts_paint": 6,
+     "blk": 1,
+     "pts_paint": 10,
      "pts_second_chance": 3,
-     "pts_fast_break": 0,
-     "pts_off_tov": 5,
-     "pts_bench": 2,
+     "pts_fast_break": 5,
+     "pts_off_tov": 9,
+     "pts_bench": 5,
      "biggest_lead": 6,
      "lead_changes": 4
     },
     "leaders": [
      {
       "name": "Tyler Herro",
-      "pts": 12,
+      "pts": 14,
       "reb": 3,
       "ast": 2,
-      "min": "8:56"
+      "min": "10:15"
      },
      {
       "name": "Ryan Rollins",
-      "pts": 8,
-      "reb": 1,
+      "pts": 10,
+      "reb": 2,
       "ast": 1,
-      "min": "8:56"
+      "min": "9:53"
      },
      {
       "name": "Jaime Jaquez Jr.",
@@ -291,6 +295,10 @@
     {
      "t": 8.9,
      "m": -4
+    },
+    {
+     "t": 12.0,
+     "m": -2
     }
    ]
   },
