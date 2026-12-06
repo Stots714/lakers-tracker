@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-06T02:50:18+00:00",
+ "updated": "2026-12-06T03:00:27+00:00",
  "board_date": "2026-12-05",
  "games": [
   {
    "game_id": "0022601201",
    "tip_utc": "2026-12-06T00:30:00Z",
    "status": 2,
-   "status_text": "Q4 3:33",
+   "status_text": "Q4 2:01",
    "period": 4,
-   "clock": "3:33",
+   "clock": "2:01",
    "home": {
     "team": "DET",
-    "score": 100,
+    "score": 103,
     "periods": [
      28,
      31,
      23,
-     18
+     21
     ],
     "stats": {
-     "fgm": 39,
-     "fga": 82,
-     "fg3m": 12,
-     "fg3a": 29,
+     "fgm": 40,
+     "fga": 85,
+     "fg3m": 13,
+     "fg3a": 31,
      "ftm": 10,
      "fta": 14,
      "oreb": 8,
-     "dreb": 22,
+     "dreb": 23,
      "tov": 9,
-     "pf": 20,
+     "pf": 22,
      "ast": 23,
      "stl": 12,
      "blk": 5,
@@ -46,47 +46,47 @@
       "pts": 22,
       "reb": 2,
       "ast": 3,
-      "min": "33:35"
+      "min": "35:03"
+     },
+     {
+      "name": "Isaiah Joe",
+      "pts": 21,
+      "reb": 1,
+      "ast": 0,
+      "min": "30:34"
      },
      {
       "name": "Ausar Thompson",
       "pts": 18,
-      "reb": 12,
+      "reb": 13,
       "ast": 9,
-      "min": "32:24"
-     },
-     {
-      "name": "Isaiah Joe",
-      "pts": 18,
-      "reb": 1,
-      "ast": 0,
-      "min": "29:06"
+      "min": "33:52"
      }
     ]
    },
    "away": {
     "team": "BOS",
-    "score": 109,
+    "score": 113,
     "periods": [
      25,
      26,
      38,
-     20
+     24
     ],
     "stats": {
      "fgm": 45,
-     "fga": 81,
+     "fga": 83,
      "fg3m": 11,
      "fg3a": 28,
-     "ftm": 8,
-     "fta": 13,
-     "oreb": 10,
-     "dreb": 31,
+     "ftm": 12,
+     "fta": 17,
+     "oreb": 11,
+     "dreb": 33,
      "tov": 16,
      "pf": 14,
      "ast": 28,
      "stl": 5,
-     "blk": 5,
+     "blk": 6,
      "pts_paint": 50,
      "pts_second_chance": 14,
      "pts_fast_break": 12,
@@ -98,17 +98,17 @@
     "leaders": [
      {
       "name": "Jayson Tatum",
-      "pts": 25,
-      "reb": 6,
+      "pts": 27,
+      "reb": 7,
       "ast": 6,
-      "min": "33:33"
+      "min": "35:01"
      },
      {
       "name": "Payton Pritchard",
       "pts": 23,
       "reb": 1,
       "ast": 5,
-      "min": "29:52"
+      "min": "31:20"
      },
      {
       "name": "Jordan Walsh",
@@ -171,6 +171,10 @@
     {
      "t": 44.5,
      "m": -9
+    },
+    {
+     "t": 46.0,
+     "m": -10
     }
    ]
   },
@@ -178,9 +182,9 @@
    "game_id": "0022601204",
    "tip_utc": "2026-12-06T03:00:00Z",
    "status": 1,
-   "status_text": "10:00 pm ET",
+   "status_text": "pregame",
    "period": 0,
-   "clock": "",
+   "clock": "0:00",
    "home": {
     "team": "POR",
     "score": 0,
@@ -189,7 +193,30 @@
      0,
      0,
      0
-    ]
+    ],
+    "stats": {
+     "fgm": 0,
+     "fga": 0,
+     "fg3m": 0,
+     "fg3a": 0,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 0,
+     "tov": 0,
+     "pf": 0,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 0,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 0,
+     "lead_changes": 0
+    },
+    "leaders": []
    },
    "away": {
     "team": "MEM",
@@ -199,7 +226,30 @@
      0,
      0,
      0
-    ]
+    ],
+    "stats": {
+     "fgm": 0,
+     "fga": 0,
+     "fg3m": 0,
+     "fg3a": 0,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 0,
+     "tov": 0,
+     "pf": 0,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 0,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 0,
+     "lead_changes": 0
+    },
+    "leaders": []
    },
    "history": []
   }
