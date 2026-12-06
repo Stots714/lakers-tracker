@@ -1,44 +1,44 @@
 {
- "updated": "2026-12-06T20:55:18+00:00",
+ "updated": "2026-12-06T21:05:17+00:00",
  "board_date": "2026-12-06",
  "games": [
   {
    "game_id": "0022601205",
    "tip_utc": "2026-12-06T20:30:00Z",
    "status": 2,
-   "status_text": "Q1 4:19",
+   "status_text": "Q1 :19.3",
    "period": 1,
-   "clock": "4:19",
+   "clock": "0:19",
    "home": {
     "team": "HOU",
-    "score": 19,
+    "score": 31,
     "periods": [
-     19,
+     31,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 8,
-     "fga": 15,
+     "fgm": 12,
+     "fga": 21,
      "fg3m": 1,
      "fg3a": 6,
-     "ftm": 2,
-     "fta": 2,
-     "oreb": 1,
-     "dreb": 5,
-     "tov": 0,
-     "pf": 2,
-     "ast": 5,
+     "ftm": 6,
+     "fta": 6,
+     "oreb": 2,
+     "dreb": 8,
+     "tov": 2,
+     "pf": 3,
+     "ast": 8,
      "stl": 2,
-     "blk": 0,
-     "pts_paint": 10,
-     "pts_second_chance": 2,
-     "pts_fast_break": 0,
+     "blk": 1,
+     "pts_paint": 18,
+     "pts_second_chance": 4,
+     "pts_fast_break": 4,
      "pts_off_tov": 2,
-     "pts_bench": 0,
-     "biggest_lead": 5,
-     "lead_changes": 5
+     "pts_bench": 8,
+     "biggest_lead": 6,
+     "lead_changes": 8
     },
     "leaders": [
      {
@@ -46,54 +46,54 @@
       "pts": 11,
       "reb": 2,
       "ast": 0,
-      "min": "7:36"
+      "min": "7:50"
      },
      {
       "name": "Kevin Durant",
-      "pts": 4,
+      "pts": 6,
       "reb": 1,
       "ast": 0,
-      "min": "7:36"
+      "min": "11:41"
      },
      {
-      "name": "Jabari Smith Jr.",
-      "pts": 2,
-      "reb": 2,
-      "ast": 1,
-      "min": "6:38"
+      "name": "Reed Sheppard",
+      "pts": 4,
+      "reb": 1,
+      "ast": 2,
+      "min": "3:19"
      }
     ]
    },
    "away": {
     "team": "PHX",
-    "score": 20,
+    "score": 25,
     "periods": [
-     20,
+     25,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 8,
-     "fga": 15,
-     "fg3m": 4,
-     "fg3a": 5,
+     "fgm": 10,
+     "fga": 21,
+     "fg3m": 5,
+     "fg3a": 8,
      "ftm": 0,
      "fta": 0,
      "oreb": 1,
-     "dreb": 6,
-     "tov": 2,
-     "pf": 4,
-     "ast": 3,
-     "stl": 0,
+     "dreb": 7,
+     "tov": 3,
+     "pf": 7,
+     "ast": 5,
+     "stl": 1,
      "blk": 0,
-     "pts_paint": 4,
+     "pts_paint": 6,
      "pts_second_chance": 3,
-     "pts_fast_break": 4,
-     "pts_off_tov": 0,
-     "pts_bench": 0,
+     "pts_fast_break": 6,
+     "pts_off_tov": 2,
+     "pts_bench": 2,
      "biggest_lead": 2,
-     "lead_changes": 5
+     "lead_changes": 8
     },
     "leaders": [
      {
@@ -101,7 +101,14 @@
       "pts": 8,
       "reb": 3,
       "ast": 1,
-      "min": "7:36"
+      "min": "8:22"
+     },
+     {
+      "name": "Devin Booker",
+      "pts": 7,
+      "reb": 0,
+      "ast": 1,
+      "min": "11:41"
      },
      {
       "name": "Dillon Brooks",
@@ -109,13 +116,6 @@
       "reb": 0,
       "ast": 0,
       "min": "7:15"
-     },
-     {
-      "name": "Devin Booker",
-      "pts": 4,
-      "reb": 0,
-      "ast": 0,
-      "min": "7:36"
      }
     ]
    },
@@ -127,6 +127,10 @@
     {
      "t": 7.7,
      "m": -1
+    },
+    {
+     "t": 11.7,
+     "m": 6
     }
    ]
   },
