@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T05:00:24+00:00",
+ "updated": "2026-12-06T05:10:19+00:00",
  "board_date": "2026-12-05",
  "games": [
   {
@@ -186,34 +186,34 @@
    "game_id": "0022601204",
    "tip_utc": "2026-12-06T03:00:00Z",
    "status": 2,
-   "status_text": "Q4 9:08",
+   "status_text": "Q4 5:38",
    "period": 4,
-   "clock": "9:08",
+   "clock": "5:38",
    "home": {
     "team": "POR",
-    "score": 68,
+    "score": 75,
     "periods": [
      23,
      19,
      18,
-     8
+     15
     ],
     "stats": {
-     "fgm": 26,
-     "fga": 75,
-     "fg3m": 11,
-     "fg3a": 36,
+     "fgm": 29,
+     "fga": 82,
+     "fg3m": 12,
+     "fg3a": 39,
      "ftm": 5,
-     "fta": 12,
-     "oreb": 11,
-     "dreb": 27,
+     "fta": 14,
+     "oreb": 12,
+     "dreb": 29,
      "tov": 10,
-     "pf": 10,
-     "ast": 17,
+     "pf": 12,
+     "ast": 18,
      "stl": 3,
      "blk": 2,
-     "pts_paint": 28,
-     "pts_second_chance": 8,
+     "pts_paint": 32,
+     "pts_second_chance": 10,
      "pts_fast_break": 6,
      "pts_off_tov": 9,
      "pts_bench": 15,
@@ -222,80 +222,80 @@
     },
     "leaders": [
      {
+      "name": "Ja Morant",
+      "pts": 21,
+      "reb": 3,
+      "ast": 1,
+      "min": "30:02"
+     },
+     {
       "name": "Deni Avdija",
       "pts": 20,
       "reb": 8,
-      "ast": 4,
-      "min": "32:48"
-     },
-     {
-      "name": "Ja Morant",
-      "pts": 18,
-      "reb": 2,
-      "ast": 1,
-      "min": "26:32"
+      "ast": 5,
+      "min": "36:18"
      },
      {
       "name": "Scoot Henderson",
       "pts": 15,
-      "reb": 1,
+      "reb": 2,
       "ast": 2,
-      "min": "27:33"
+      "min": "31:03"
      }
     ]
    },
    "away": {
     "team": "MEM",
-    "score": 83,
+    "score": 89,
     "periods": [
      19,
      32,
      23,
-     9
+     15
     ],
     "stats": {
-     "fgm": 32,
-     "fga": 72,
-     "fg3m": 9,
-     "fg3a": 24,
+     "fgm": 34,
+     "fga": 77,
+     "fg3m": 11,
+     "fg3a": 28,
      "ftm": 10,
      "fta": 12,
      "oreb": 9,
-     "dreb": 38,
-     "tov": 9,
-     "pf": 16,
-     "ast": 18,
+     "dreb": 42,
+     "tov": 10,
+     "pf": 18,
+     "ast": 19,
      "stl": 5,
-     "blk": 4,
+     "blk": 5,
      "pts_paint": 34,
      "pts_second_chance": 9,
      "pts_fast_break": 12,
      "pts_off_tov": 12,
-     "pts_bench": 38,
-     "biggest_lead": 15,
+     "pts_bench": 41,
+     "biggest_lead": 19,
      "lead_changes": 2
     },
     "leaders": [
      {
       "name": "Cam Spencer",
-      "pts": 19,
+      "pts": 22,
       "reb": 4,
-      "ast": 5,
-      "min": "24:13"
+      "ast": 6,
+      "min": "27:43"
      },
      {
       "name": "Ty Jerome",
       "pts": 15,
       "reb": 3,
       "ast": 3,
-      "min": "25:14"
+      "min": "26:48"
      },
      {
       "name": "Zach Edey",
       "pts": 9,
-      "reb": 5,
+      "reb": 7,
       "ast": 1,
-      "min": "20:37"
+      "min": "22:11"
      }
     ]
    },
@@ -339,6 +339,10 @@
     {
      "t": 38.9,
      "m": -15
+    },
+    {
+     "t": 42.4,
+     "m": -14
     }
    ]
   }
