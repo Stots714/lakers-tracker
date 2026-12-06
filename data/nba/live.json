@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:55:16+00:00",
+ "updated": "2026-12-06T23:05:22+00:00",
  "board_date": "2026-12-06",
  "games": [
   {
@@ -182,116 +182,116 @@
    "game_id": "0022601206",
    "tip_utc": "2026-12-06T22:00:00Z",
    "status": 2,
-   "status_text": "Q2 6:32",
+   "status_text": "Q2 1:32",
    "period": 2,
-   "clock": "6:32",
+   "clock": "1:32",
    "home": {
     "team": "UTA",
-    "score": 44,
+    "score": 58,
     "periods": [
      30,
-     14,
+     28,
      0,
      0
     ],
     "stats": {
-     "fgm": 17,
-     "fga": 34,
-     "fg3m": 3,
-     "fg3a": 11,
-     "ftm": 7,
-     "fta": 10,
-     "oreb": 6,
-     "dreb": 13,
+     "fgm": 23,
+     "fga": 45,
+     "fg3m": 4,
+     "fg3a": 15,
+     "ftm": 8,
+     "fta": 12,
+     "oreb": 8,
+     "dreb": 19,
      "tov": 7,
-     "pf": 10,
-     "ast": 13,
+     "pf": 12,
+     "ast": 18,
      "stl": 5,
-     "blk": 4,
-     "pts_paint": 24,
-     "pts_second_chance": 10,
-     "pts_fast_break": 6,
-     "pts_off_tov": 6,
-     "pts_bench": 10,
-     "biggest_lead": 4,
-     "lead_changes": 4
+     "blk": 5,
+     "pts_paint": 34,
+     "pts_second_chance": 14,
+     "pts_fast_break": 13,
+     "pts_off_tov": 8,
+     "pts_bench": 17,
+     "biggest_lead": 7,
+     "lead_changes": 5
     },
     "leaders": [
      {
-      "name": "Keyonte George",
-      "pts": 11,
-      "reb": 2,
-      "ast": 2,
-      "min": "12:54"
-     },
-     {
       "name": "Brice Sensabaugh",
-      "pts": 9,
+      "pts": 12,
       "reb": 3,
       "ast": 0,
-      "min": "9:43"
+      "min": "14:43"
      },
      {
-      "name": "Darryn Peterson",
-      "pts": 7,
-      "reb": 0,
+      "name": "Keyonte George",
+      "pts": 11,
+      "reb": 3,
       "ast": 2,
-      "min": "11:23"
+      "min": "15:38"
+     },
+     {
+      "name": "Jaxson Hayes",
+      "pts": 10,
+      "reb": 8,
+      "ast": 1,
+      "min": "14:26"
      }
     ]
    },
    "away": {
     "team": "MIL",
-    "score": 47,
+    "score": 56,
     "periods": [
      32,
-     15,
+     24,
      0,
      0
     ],
     "stats": {
-     "fgm": 16,
-     "fga": 34,
-     "fg3m": 9,
-     "fg3a": 20,
-     "ftm": 6,
-     "fta": 8,
-     "oreb": 5,
-     "dreb": 11,
-     "tov": 7,
-     "pf": 10,
-     "ast": 10,
+     "fgm": 19,
+     "fga": 45,
+     "fg3m": 10,
+     "fg3a": 23,
+     "ftm": 8,
+     "fta": 10,
+     "oreb": 7,
+     "dreb": 14,
+     "tov": 8,
+     "pf": 12,
+     "ast": 12,
      "stl": 4,
      "blk": 0,
-     "pts_paint": 12,
-     "pts_second_chance": 5,
+     "pts_paint": 14,
+     "pts_second_chance": 7,
      "pts_fast_break": 11,
      "pts_off_tov": 9,
      "pts_bench": 18,
      "biggest_lead": 8,
-     "lead_changes": 4
+     "lead_changes": 5
     },
     "leaders": [
      {
       "name": "Tyler Herro",
       "pts": 14,
-      "reb": 2,
-      "ast": 2,
-      "min": "10:15"
+      "reb": 3,
+      "ast": 3,
+      "min": "15:15"
+     },
+     {
+      "name": "Jaime Jaquez Jr.",
+      "pts": 10,
+      "reb": 5,
+      "ast": 1,
+      "min": "13:44"
      },
      {
       "name": "Ryan Rollins",
       "pts": 10,
       "reb": 2,
-      "ast": 1,
-      "min": "10:42"
-     },
-     {
-      "name": "AJ Green",
-      "pts": 7,
-      "reb": 0,
-      "ast": 0,
-      "min": "7:35"
+      "ast": 2,
+      "min": "15:42"
      }
     ]
    },
@@ -315,6 +315,10 @@
     {
      "t": 17.5,
      "m": -3
+    },
+    {
+     "t": 22.5,
+     "m": 2
     }
    ]
   },
