@@ -1,94 +1,94 @@
 {
- "updated": "2026-12-06T21:05:17+00:00",
+ "updated": "2026-12-06T21:15:21+00:00",
  "board_date": "2026-12-06",
  "games": [
   {
    "game_id": "0022601205",
    "tip_utc": "2026-12-06T20:30:00Z",
    "status": 2,
-   "status_text": "Q1 :19.3",
-   "period": 1,
-   "clock": "0:19",
+   "status_text": "Q2 8:19",
+   "period": 2,
+   "clock": "8:19",
    "home": {
     "team": "HOU",
-    "score": 31,
+    "score": 39,
     "periods": [
      31,
-     0,
+     8,
      0,
      0
     ],
     "stats": {
-     "fgm": 12,
-     "fga": 21,
-     "fg3m": 1,
-     "fg3a": 6,
-     "ftm": 6,
-     "fta": 6,
-     "oreb": 2,
-     "dreb": 8,
-     "tov": 2,
-     "pf": 3,
-     "ast": 8,
-     "stl": 2,
-     "blk": 1,
-     "pts_paint": 18,
-     "pts_second_chance": 4,
-     "pts_fast_break": 4,
-     "pts_off_tov": 2,
-     "pts_bench": 8,
-     "biggest_lead": 6,
+     "fgm": 15,
+     "fga": 27,
+     "fg3m": 2,
+     "fg3a": 8,
+     "ftm": 7,
+     "fta": 8,
+     "oreb": 3,
+     "dreb": 13,
+     "tov": 4,
+     "pf": 5,
+     "ast": 9,
+     "stl": 4,
+     "blk": 2,
+     "pts_paint": 22,
+     "pts_second_chance": 5,
+     "pts_fast_break": 6,
+     "pts_off_tov": 4,
+     "pts_bench": 14,
+     "biggest_lead": 12,
      "lead_changes": 8
     },
     "leaders": [
      {
       "name": "Alperen Sengun",
-      "pts": 11,
+      "pts": 13,
+      "reb": 5,
+      "ast": 1,
+      "min": "11:31"
+     },
+     {
+      "name": "Reed Sheppard",
+      "pts": 9,
       "reb": 2,
-      "ast": 0,
-      "min": "7:50"
+      "ast": 2,
+      "min": "7:00"
      },
      {
       "name": "Kevin Durant",
       "pts": 6,
       "reb": 1,
       "ast": 0,
-      "min": "11:41"
-     },
-     {
-      "name": "Reed Sheppard",
-      "pts": 4,
-      "reb": 1,
-      "ast": 2,
-      "min": "3:19"
+      "min": "12:00"
      }
     ]
    },
    "away": {
     "team": "PHX",
-    "score": 25,
+    "score": 27,
     "periods": [
      25,
-     0,
+     2,
      0,
      0
     ],
     "stats": {
-     "fgm": 10,
-     "fga": 21,
+     "fgm": 11,
+     "fga": 31,
      "fg3m": 5,
-     "fg3a": 8,
+     "fg3a": 11,
      "ftm": 0,
      "fta": 0,
-     "oreb": 1,
-     "dreb": 7,
-     "tov": 3,
-     "pf": 7,
-     "ast": 5,
-     "stl": 1,
+     "oreb": 3,
+     "dreb": 9,
+     "tov": 5,
+     "pf": 9,
+     "ast": 6,
+     "stl": 3,
      "blk": 0,
-     "pts_paint": 6,
-     "pts_second_chance": 3,
+     "pts_paint": 8,
+     "pts_second_chance": 5,
      "pts_fast_break": 6,
      "pts_off_tov": 2,
      "pts_bench": 2,
@@ -100,22 +100,22 @@
       "name": "Collin Gillespie",
       "pts": 8,
       "reb": 3,
-      "ast": 1,
-      "min": "8:22"
+      "ast": 2,
+      "min": "12:22"
      },
      {
       "name": "Devin Booker",
       "pts": 7,
       "reb": 0,
       "ast": 1,
-      "min": "11:41"
+      "min": "12:00"
      },
      {
       "name": "Dillon Brooks",
       "pts": 5,
       "reb": 0,
       "ast": 0,
-      "min": "7:15"
+      "min": "7:45"
      }
     ]
    },
@@ -131,6 +131,10 @@
     {
      "t": 11.7,
      "m": 6
+    },
+    {
+     "t": 15.7,
+     "m": 12
     }
    ]
   },
