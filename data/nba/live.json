@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T05:20:19+00:00",
+ "updated": "2026-12-06T05:25:16+00:00",
  "board_date": "2026-12-05",
  "games": [
   {
@@ -185,22 +185,22 @@
   {
    "game_id": "0022601204",
    "tip_utc": "2026-12-06T03:00:00Z",
-   "status": 2,
-   "status_text": "Q4 :30.7",
+   "status": 3,
+   "status_text": "Final",
    "period": 4,
-   "clock": "0:31",
+   "clock": "0:00",
    "home": {
     "team": "POR",
-    "score": 86,
+    "score": 88,
     "periods": [
      23,
      19,
      18,
-     26
+     28
     ],
     "stats": {
-     "fgm": 33,
-     "fga": 93,
+     "fgm": 34,
+     "fga": 94,
      "fg3m": 15,
      "fg3a": 47,
      "ftm": 5,
@@ -212,11 +212,11 @@
      "ast": 19,
      "stl": 4,
      "blk": 2,
-     "pts_paint": 32,
+     "pts_paint": 34,
      "pts_second_chance": 10,
      "pts_fast_break": 6,
-     "pts_off_tov": 12,
-     "pts_bench": 18,
+     "pts_off_tov": 14,
+     "pts_bench": 20,
      "biggest_lead": 8,
      "lead_changes": 2
     },
@@ -262,7 +262,7 @@
      "fta": 16,
      "oreb": 11,
      "dreb": 48,
-     "tov": 12,
+     "tov": 13,
      "pf": 19,
      "ast": 21,
      "stl": 5,
@@ -347,6 +347,10 @@
     {
      "t": 47.5,
      "m": -16
+    },
+    {
+     "t": 48.0,
+     "m": -14
     }
    ]
   }
