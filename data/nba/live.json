@@ -1,42 +1,42 @@
 {
- "updated": "2026-12-06T02:30:20+00:00",
+ "updated": "2026-12-06T02:40:20+00:00",
  "board_date": "2026-12-05",
  "games": [
   {
    "game_id": "0022601201",
    "tip_utc": "2026-12-06T00:30:00Z",
    "status": 2,
-   "status_text": "Q4 10:40",
+   "status_text": "Q4 6:23",
    "period": 4,
-   "clock": "10:40",
+   "clock": "6:23",
    "home": {
     "team": "DET",
-    "score": 84,
+    "score": 93,
     "periods": [
      28,
      31,
      23,
-     2
+     11
     ],
     "stats": {
-     "fgm": 33,
-     "fga": 68,
-     "fg3m": 11,
-     "fg3a": 23,
-     "ftm": 7,
-     "fta": 10,
+     "fgm": 36,
+     "fga": 74,
+     "fg3m": 12,
+     "fg3a": 27,
+     "ftm": 9,
+     "fta": 12,
      "oreb": 5,
-     "dreb": 16,
-     "tov": 7,
-     "pf": 14,
-     "ast": 19,
+     "dreb": 19,
+     "tov": 8,
+     "pf": 18,
+     "ast": 22,
      "stl": 11,
      "blk": 5,
-     "pts_paint": 36,
+     "pts_paint": 40,
      "pts_second_chance": 9,
      "pts_fast_break": 17,
      "pts_off_tov": 18,
-     "pts_bench": 15,
+     "pts_bench": 18,
      "biggest_lead": 10,
      "lead_changes": 4
     },
@@ -46,69 +46,69 @@
       "pts": 22,
       "reb": 2,
       "ast": 3,
-      "min": "26:20"
+      "min": "30:44"
      },
      {
       "name": "Isaiah Joe",
       "pts": 18,
-      "reb": 0,
+      "reb": 1,
       "ast": 0,
-      "min": "25:45"
+      "min": "28:42"
      },
      {
-      "name": "John Collins",
-      "pts": 11,
-      "reb": 3,
-      "ast": 0,
-      "min": "22:46"
+      "name": "Ausar Thompson",
+      "pts": 14,
+      "reb": 8,
+      "ast": 9,
+      "min": "29:33"
      }
     ]
    },
    "away": {
     "team": "BOS",
-    "score": 91,
+    "score": 104,
     "periods": [
      25,
      26,
      38,
-     2
+     15
     ],
     "stats": {
-     "fgm": 39,
-     "fga": 66,
-     "fg3m": 9,
-     "fg3a": 21,
-     "ftm": 4,
-     "fta": 6,
-     "oreb": 6,
-     "dreb": 27,
+     "fgm": 43,
+     "fga": 75,
+     "fg3m": 10,
+     "fg3a": 25,
+     "ftm": 8,
+     "fta": 11,
+     "oreb": 8,
+     "dreb": 30,
      "tov": 15,
-     "pf": 12,
-     "ast": 25,
+     "pf": 13,
+     "ast": 27,
      "stl": 5,
      "blk": 5,
-     "pts_paint": 42,
+     "pts_paint": 48,
      "pts_second_chance": 9,
-     "pts_fast_break": 10,
-     "pts_off_tov": 6,
-     "pts_bench": 26,
-     "biggest_lead": 8,
+     "pts_fast_break": 12,
+     "pts_off_tov": 9,
+     "pts_bench": 30,
+     "biggest_lead": 16,
      "lead_changes": 4
     },
     "leaders": [
      {
       "name": "Jayson Tatum",
-      "pts": 23,
+      "pts": 25,
       "reb": 6,
       "ast": 6,
-      "min": "29:15"
+      "min": "30:42"
      },
      {
       "name": "Payton Pritchard",
-      "pts": 18,
-      "reb": 0,
-      "ast": 4,
-      "min": "22:37"
+      "pts": 20,
+      "reb": 1,
+      "ast": 5,
+      "min": "27:01"
      },
      {
       "name": "Jordan Walsh",
@@ -163,6 +163,10 @@
     {
      "t": 37.3,
      "m": -7
+    },
+    {
+     "t": 41.6,
+     "m": -11
     }
    ]
   },
