@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-05T17:00:29+00:00",
+ "updated": "2026-12-06T00:45:23+00:00",
  "board_date": "2026-12-05",
  "games": [
   {
    "game_id": "0022601201",
    "tip_utc": "2026-12-06T00:30:00Z",
-   "status": 1,
-   "status_text": "7:30 pm ET",
-   "period": 0,
-   "clock": "",
+   "status": 2,
+   "status_text": "Q1 10:28",
+   "period": 1,
+   "clock": "10:28",
    "home": {
     "team": "DET",
     "score": 0,
@@ -17,19 +17,114 @@
      0,
      0,
      0
+    ],
+    "stats": {
+     "fgm": 0,
+     "fga": 3,
+     "fg3m": 0,
+     "fg3a": 1,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 0,
+     "tov": 0,
+     "pf": 1,
+     "ast": 0,
+     "stl": 1,
+     "blk": 0,
+     "pts_paint": 0,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 0,
+     "lead_changes": 0
+    },
+    "leaders": [
+     {
+      "name": "Ausar Thompson",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "1:32"
+     },
+     {
+      "name": "Isaiah Joe",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "1:32"
+     },
+     {
+      "name": "John Collins",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "1:32"
+     }
     ]
    },
    "away": {
     "team": "BOS",
-    "score": 0,
+    "score": 2,
     "periods": [
-     0,
+     2,
      0,
      0,
      0
+    ],
+    "stats": {
+     "fgm": 1,
+     "fga": 1,
+     "fg3m": 0,
+     "fg3a": 0,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 2,
+     "tov": 1,
+     "pf": 0,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 0,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 2,
+     "lead_changes": 0
+    },
+    "leaders": [
+     {
+      "name": "Paul George",
+      "pts": 2,
+      "reb": 0,
+      "ast": 0,
+      "min": "1:32"
+     },
+     {
+      "name": "Jayson Tatum",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "1:32"
+     },
+     {
+      "name": "Neemias Queta",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "1:32"
+     }
     ]
    },
-   "history": []
+   "history": [
+    {
+     "t": 1.5,
+     "m": -2
+    }
+   ]
   },
   {
    "game_id": "0022601204",
