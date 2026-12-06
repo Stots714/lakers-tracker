@@ -1,52 +1,52 @@
 {
- "updated": "2026-12-06T21:25:16+00:00",
+ "updated": "2026-12-06T21:35:17+00:00",
  "board_date": "2026-12-06",
  "games": [
   {
    "game_id": "0022601205",
    "tip_utc": "2026-12-06T20:30:00Z",
    "status": 2,
-   "status_text": "Q2 5:55",
+   "status_text": "Q2 2:57",
    "period": 2,
-   "clock": "5:55",
+   "clock": "2:57",
    "home": {
     "team": "HOU",
-    "score": 49,
+    "score": 61,
     "periods": [
      31,
-     18,
+     30,
      0,
      0
     ],
     "stats": {
-     "fgm": 17,
-     "fga": 31,
-     "fg3m": 2,
-     "fg3a": 8,
-     "ftm": 13,
-     "fta": 16,
+     "fgm": 21,
+     "fga": 36,
+     "fg3m": 3,
+     "fg3a": 10,
+     "ftm": 16,
+     "fta": 19,
      "oreb": 5,
-     "dreb": 15,
-     "tov": 4,
-     "pf": 8,
-     "ast": 12,
+     "dreb": 16,
+     "tov": 5,
+     "pf": 11,
+     "ast": 14,
      "stl": 4,
      "blk": 2,
-     "pts_paint": 22,
+     "pts_paint": 26,
      "pts_second_chance": 9,
      "pts_fast_break": 6,
-     "pts_off_tov": 4,
-     "pts_bench": 14,
-     "biggest_lead": 16,
+     "pts_off_tov": 6,
+     "pts_bench": 17,
+     "biggest_lead": 18,
      "lead_changes": 8
     },
     "leaders": [
      {
       "name": "Alperen Sengun",
-      "pts": 13,
+      "pts": 21,
       "reb": 8,
       "ast": 3,
-      "min": "13:54"
+      "min": "16:53"
      },
      {
       "name": "Reed Sheppard",
@@ -60,34 +60,34 @@
       "pts": 8,
       "reb": 2,
       "ast": 1,
-      "min": "13:01"
+      "min": "13:22"
      }
     ]
    },
    "away": {
     "team": "PHX",
-    "score": 34,
+    "score": 43,
     "periods": [
      25,
-     9,
+     18,
      0,
      0
     ],
     "stats": {
-     "fgm": 12,
-     "fga": 35,
+     "fgm": 14,
+     "fga": 38,
      "fg3m": 5,
      "fg3a": 13,
-     "ftm": 5,
-     "fta": 5,
+     "ftm": 10,
+     "fta": 10,
      "oreb": 4,
-     "dreb": 10,
-     "tov": 5,
-     "pf": 12,
+     "dreb": 11,
+     "tov": 6,
+     "pf": 15,
      "ast": 8,
      "stl": 3,
      "blk": 0,
-     "pts_paint": 8,
+     "pts_paint": 12,
      "pts_second_chance": 7,
      "pts_fast_break": 6,
      "pts_off_tov": 2,
@@ -98,24 +98,24 @@
     "leaders": [
      {
       "name": "Devin Booker",
-      "pts": 11,
+      "pts": 16,
       "reb": 0,
       "ast": 1,
-      "min": "13:48"
+      "min": "16:47"
      },
      {
       "name": "Dillon Brooks",
-      "pts": 8,
+      "pts": 12,
       "reb": 1,
       "ast": 0,
-      "min": "10:08"
+      "min": "13:07"
      },
      {
       "name": "Collin Gillespie",
       "pts": 8,
       "reb": 3,
       "ast": 3,
-      "min": "14:45"
+      "min": "17:29"
      }
     ]
    },
@@ -139,6 +139,10 @@
     {
      "t": 18.1,
      "m": 15
+    },
+    {
+     "t": 21.1,
+     "m": 18
     }
    ]
   },
