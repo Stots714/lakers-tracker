@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T03:30:23+00:00",
+ "updated": "2026-12-06T03:40:20+00:00",
  "board_date": "2026-12-05",
  "games": [
   {
@@ -186,11 +186,66 @@
    "game_id": "0022601204",
    "tip_utc": "2026-12-06T03:00:00Z",
    "status": 2,
-   "status_text": "Q1 1:14",
-   "period": 1,
-   "clock": "1:14",
+   "status_text": "Q2 :00.0",
+   "period": 2,
+   "clock": "0:00",
    "home": {
     "team": "POR",
+    "score": 23,
+    "periods": [
+     23,
+     0,
+     0,
+     0
+    ],
+    "stats": {
+     "fgm": 9,
+     "fga": 24,
+     "fg3m": 3,
+     "fg3a": 10,
+     "ftm": 2,
+     "fta": 3,
+     "oreb": 3,
+     "dreb": 12,
+     "tov": 2,
+     "pf": 2,
+     "ast": 7,
+     "stl": 1,
+     "blk": 1,
+     "pts_paint": 12,
+     "pts_second_chance": 5,
+     "pts_fast_break": 4,
+     "pts_off_tov": 4,
+     "pts_bench": 7,
+     "biggest_lead": 8,
+     "lead_changes": 1
+    },
+    "leaders": [
+     {
+      "name": "Deni Avdija",
+      "pts": 7,
+      "reb": 4,
+      "ast": 2,
+      "min": "11:03"
+     },
+     {
+      "name": "Scoot Henderson",
+      "pts": 7,
+      "reb": 0,
+      "ast": 0,
+      "min": "6:47"
+     },
+     {
+      "name": "Ja Morant",
+      "pts": 5,
+      "reb": 0,
+      "ast": 0,
+      "min": "7:30"
+     }
+    ]
+   },
+   "away": {
+    "team": "MEM",
     "score": 19,
     "periods": [
      19,
@@ -201,72 +256,17 @@
     "stats": {
      "fgm": 8,
      "fga": 22,
-     "fg3m": 3,
-     "fg3a": 10,
-     "ftm": 0,
-     "fta": 0,
-     "oreb": 3,
-     "dreb": 11,
-     "tov": 2,
-     "pf": 1,
-     "ast": 7,
-     "stl": 1,
-     "blk": 2,
-     "pts_paint": 10,
-     "pts_second_chance": 5,
-     "pts_fast_break": 4,
-     "pts_off_tov": 4,
-     "pts_bench": 5,
-     "biggest_lead": 8,
-     "lead_changes": 1
-    },
-    "leaders": [
-     {
-      "name": "Deni Avdija",
-      "pts": 7,
-      "reb": 4,
-      "ast": 2,
-      "min": "10:46"
-     },
-     {
-      "name": "Scoot Henderson",
-      "pts": 5,
-      "reb": 0,
-      "ast": 0,
-      "min": "5:33"
-     },
-     {
-      "name": "Ja Morant",
-      "pts": 3,
-      "reb": 0,
-      "ast": 0,
-      "min": "6:16"
-     }
-    ]
-   },
-   "away": {
-    "team": "MEM",
-    "score": 17,
-    "periods": [
-     17,
-     0,
-     0,
-     0
-    ],
-    "stats": {
-     "fgm": 8,
-     "fga": 21,
      "fg3m": 1,
      "fg3a": 5,
-     "ftm": 0,
-     "fta": 0,
+     "ftm": 2,
+     "fta": 2,
      "oreb": 1,
-     "dreb": 11,
+     "dreb": 12,
      "tov": 3,
-     "pf": 4,
+     "pf": 5,
      "ast": 7,
      "stl": 2,
-     "blk": 0,
+     "blk": 1,
      "pts_paint": 12,
      "pts_second_chance": 0,
      "pts_fast_break": 2,
@@ -281,7 +281,7 @@
       "pts": 5,
       "reb": 2,
       "ast": 2,
-      "min": "6:23"
+      "min": "7:20"
      },
      {
       "name": "Cedric Coward",
@@ -307,6 +307,10 @@
     {
      "t": 10.8,
      "m": 2
+    },
+    {
+     "t": 24.0,
+     "m": 4
     }
    ]
   }
