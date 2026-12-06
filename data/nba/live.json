@@ -1,44 +1,44 @@
 {
- "updated": "2026-12-06T02:10:19+00:00",
+ "updated": "2026-12-06T02:20:25+00:00",
  "board_date": "2026-12-05",
  "games": [
   {
    "game_id": "0022601201",
    "tip_utc": "2026-12-06T00:30:00Z",
    "status": 2,
-   "status_text": "Q3 5:05",
+   "status_text": "Q3 2:01",
    "period": 3,
-   "clock": "5:05",
+   "clock": "2:01",
    "home": {
     "team": "DET",
-    "score": 74,
+    "score": 79,
     "periods": [
      28,
      31,
-     15,
+     20,
      0
     ],
     "stats": {
-     "fgm": 29,
-     "fga": 56,
+     "fgm": 31,
+     "fga": 62,
      "fg3m": 10,
-     "fg3a": 19,
-     "ftm": 6,
-     "fta": 8,
-     "oreb": 2,
+     "fg3a": 21,
+     "ftm": 7,
+     "fta": 10,
+     "oreb": 4,
      "dreb": 16,
      "tov": 5,
-     "pf": 10,
+     "pf": 12,
      "ast": 19,
-     "stl": 9,
+     "stl": 10,
      "blk": 5,
-     "pts_paint": 30,
-     "pts_second_chance": 6,
+     "pts_paint": 34,
+     "pts_second_chance": 9,
      "pts_fast_break": 15,
-     "pts_off_tov": 14,
-     "pts_bench": 10,
+     "pts_off_tov": 16,
+     "pts_bench": 15,
      "biggest_lead": 10,
-     "lead_changes": 1
+     "lead_changes": 4
     },
     "leaders": [
      {
@@ -53,69 +53,69 @@
       "pts": 16,
       "reb": 0,
       "ast": 0,
-      "min": "22:32"
+      "min": "23:57"
      },
      {
       "name": "John Collins",
       "pts": 11,
       "reb": 3,
       "ast": 0,
-      "min": "18:56"
+      "min": "20:58"
      }
     ]
    },
    "away": {
     "team": "BOS",
-    "score": 69,
+    "score": 80,
     "periods": [
      25,
      26,
-     18,
+     29,
      0
     ],
     "stats": {
-     "fgm": 31,
-     "fga": 55,
-     "fg3m": 7,
-     "fg3a": 19,
-     "ftm": 0,
-     "fta": 1,
-     "oreb": 3,
-     "dreb": 22,
-     "tov": 13,
-     "pf": 9,
-     "ast": 18,
+     "fgm": 34,
+     "fga": 59,
+     "fg3m": 9,
+     "fg3a": 21,
+     "ftm": 3,
+     "fta": 4,
+     "oreb": 4,
+     "dreb": 24,
+     "tov": 14,
+     "pf": 11,
+     "ast": 22,
      "stl": 4,
      "blk": 5,
-     "pts_paint": 34,
-     "pts_second_chance": 5,
+     "pts_paint": 36,
+     "pts_second_chance": 8,
      "pts_fast_break": 8,
      "pts_off_tov": 4,
      "pts_bench": 18,
      "biggest_lead": 5,
-     "lead_changes": 1
+     "lead_changes": 4
     },
     "leaders": [
      {
       "name": "Jayson Tatum",
-      "pts": 19,
-      "reb": 3,
-      "ast": 5,
-      "min": "24:10"
+      "pts": 22,
+      "reb": 4,
+      "ast": 6,
+      "min": "27:14"
      },
      {
       "name": "Jordan Walsh",
       "pts": 15,
-      "reb": 3,
+      "reb": 4,
       "ast": 0,
       "min": "17:59"
      },
      {
-      "name": "Payton Pritchard",
-      "pts": 10,
-      "reb": 0,
-      "ast": 3,
-      "min": "18:44"
+      "name": "Derrick White",
+      "pts": 12,
+      "reb": 3,
+      "ast": 7,
+      "min": "22:00"
      }
     ]
    },
@@ -155,6 +155,10 @@
     {
      "t": 30.9,
      "m": 5
+    },
+    {
+     "t": 34.0,
+     "m": -1
     }
    ]
   },
