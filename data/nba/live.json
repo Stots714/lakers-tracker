@@ -1,97 +1,97 @@
 {
- "updated": "2026-12-06T22:20:19+00:00",
+ "updated": "2026-12-06T22:30:25+00:00",
  "board_date": "2026-12-06",
  "games": [
   {
    "game_id": "0022601205",
    "tip_utc": "2026-12-06T20:30:00Z",
    "status": 2,
-   "status_text": "Q3 1:03",
-   "period": 3,
-   "clock": "1:03",
+   "status_text": "Q4 8:41",
+   "period": 4,
+   "clock": "8:41",
    "home": {
     "team": "HOU",
-    "score": 94,
+    "score": 105,
     "periods": [
      31,
      41,
      22,
-     0
+     11
     ],
     "stats": {
-     "fgm": 34,
-     "fga": 62,
-     "fg3m": 6,
-     "fg3a": 19,
+     "fgm": 39,
+     "fga": 69,
+     "fg3m": 7,
+     "fg3a": 22,
      "ftm": 20,
      "fta": 24,
-     "oreb": 9,
-     "dreb": 24,
-     "tov": 8,
+     "oreb": 10,
+     "dreb": 27,
+     "tov": 11,
      "pf": 16,
-     "ast": 23,
+     "ast": 27,
      "stl": 7,
      "blk": 2,
-     "pts_paint": 44,
+     "pts_paint": 50,
      "pts_second_chance": 14,
      "pts_fast_break": 11,
      "pts_off_tov": 11,
-     "pts_bench": 23,
+     "pts_bench": 28,
      "biggest_lead": 24,
      "lead_changes": 8
     },
     "leaders": [
      {
       "name": "Alperen Sengun",
-      "pts": 25,
-      "reb": 11,
-      "ast": 5,
-      "min": "25:52"
+      "pts": 27,
+      "reb": 12,
+      "ast": 7,
+      "min": "30:11"
+     },
+     {
+      "name": "Jabari Smith Jr.",
+      "pts": 17,
+      "reb": 3,
+      "ast": 3,
+      "min": "27:17"
      },
      {
       "name": "Kevin Durant",
       "pts": 15,
       "reb": 1,
       "ast": 3,
-      "min": "28:44"
-     },
-     {
-      "name": "Jabari Smith Jr.",
-      "pts": 13,
-      "reb": 2,
-      "ast": 2,
-      "min": "23:58"
+      "min": "29:50"
      }
     ]
    },
    "away": {
     "team": "PHX",
-    "score": 75,
+    "score": 83,
     "periods": [
      25,
      26,
-     24,
-     0
+     26,
+     6
     ],
     "stats": {
-     "fgm": 26,
-     "fga": 61,
+     "fgm": 30,
+     "fga": 70,
      "fg3m": 8,
-     "fg3a": 22,
+     "fg3a": 23,
      "ftm": 15,
      "fta": 16,
-     "oreb": 5,
+     "oreb": 7,
      "dreb": 19,
      "tov": 10,
      "pf": 21,
-     "ast": 17,
-     "stl": 5,
+     "ast": 18,
+     "stl": 6,
      "blk": 0,
-     "pts_paint": 28,
-     "pts_second_chance": 10,
+     "pts_paint": 34,
+     "pts_second_chance": 12,
      "pts_fast_break": 9,
-     "pts_off_tov": 2,
-     "pts_bench": 4,
+     "pts_off_tov": 6,
+     "pts_bench": 6,
      "biggest_lead": 2,
      "lead_changes": 8
     },
@@ -105,10 +105,10 @@
      },
      {
       "name": "Dillon Brooks",
-      "pts": 19,
+      "pts": 25,
       "reb": 1,
       "ast": 0,
-      "min": "24:26"
+      "min": "28:51"
      },
      {
       "name": "Miles Bridges",
@@ -159,6 +159,10 @@
     {
      "t": 35.0,
      "m": 19
+    },
+    {
+     "t": 39.3,
+     "m": 22
     }
    ]
   },
@@ -166,116 +170,116 @@
    "game_id": "0022601206",
    "tip_utc": "2026-12-06T22:00:00Z",
    "status": 2,
-   "status_text": "Q1 7:55",
+   "status_text": "Q1 3:04",
    "period": 1,
-   "clock": "7:55",
+   "clock": "3:04",
    "home": {
     "team": "UTA",
-    "score": 12,
+    "score": 21,
     "periods": [
-     12,
+     21,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 5,
-     "fga": 8,
-     "fg3m": 2,
-     "fg3a": 4,
-     "ftm": 0,
-     "fta": 0,
-     "oreb": 1,
-     "dreb": 4,
-     "tov": 2,
-     "pf": 4,
-     "ast": 4,
-     "stl": 1,
-     "blk": 1,
-     "pts_paint": 6,
-     "pts_second_chance": 2,
+     "fgm": 8,
+     "fga": 15,
+     "fg3m": 3,
+     "fg3a": 6,
+     "ftm": 2,
+     "fta": 2,
+     "oreb": 2,
+     "dreb": 7,
+     "tov": 6,
+     "pf": 5,
+     "ast": 5,
+     "stl": 3,
+     "blk": 0,
+     "pts_paint": 8,
+     "pts_second_chance": 4,
      "pts_fast_break": 2,
      "pts_off_tov": 2,
-     "pts_bench": 0,
+     "pts_bench": 2,
      "biggest_lead": 4,
-     "lead_changes": 3
+     "lead_changes": 4
     },
     "leaders": [
+     {
+      "name": "Brice Sensabaugh",
+      "pts": 7,
+      "reb": 3,
+      "ast": 0,
+      "min": "8:56"
+     },
      {
       "name": "Darryn Peterson",
       "pts": 5,
       "reb": 0,
-      "ast": 1,
-      "min": "4:05"
+      "ast": 2,
+      "min": "6:49"
      },
      {
       "name": "Keyonte George",
-      "pts": 3,
+      "pts": 5,
       "reb": 1,
       "ast": 2,
-      "min": "4:05"
-     },
-     {
-      "name": "Brice Sensabaugh",
-      "pts": 2,
-      "reb": 1,
-      "ast": 0,
-      "min": "4:05"
+      "min": "8:56"
      }
     ]
    },
    "away": {
     "team": "MIL",
-    "score": 8,
+    "score": 25,
     "periods": [
-     8,
+     25,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 3,
-     "fga": 8,
-     "fg3m": 2,
-     "fg3a": 5,
-     "ftm": 0,
-     "fta": 0,
-     "oreb": 1,
-     "dreb": 1,
-     "tov": 1,
-     "pf": 0,
-     "ast": 2,
-     "stl": 1,
+     "fgm": 9,
+     "fga": 19,
+     "fg3m": 6,
+     "fg3a": 12,
+     "ftm": 1,
+     "fta": 2,
+     "oreb": 4,
+     "dreb": 4,
+     "tov": 3,
+     "pf": 1,
+     "ast": 8,
+     "stl": 3,
      "blk": 0,
-     "pts_paint": 2,
-     "pts_second_chance": 0,
+     "pts_paint": 6,
+     "pts_second_chance": 3,
      "pts_fast_break": 0,
-     "pts_off_tov": 0,
-     "pts_bench": 0,
-     "biggest_lead": 3,
-     "lead_changes": 3
+     "pts_off_tov": 5,
+     "pts_bench": 2,
+     "biggest_lead": 6,
+     "lead_changes": 4
     },
     "leaders": [
      {
       "name": "Tyler Herro",
-      "pts": 6,
-      "reb": 0,
+      "pts": 12,
+      "reb": 3,
+      "ast": 2,
+      "min": "8:56"
+     },
+     {
+      "name": "Ryan Rollins",
+      "pts": 8,
+      "reb": 1,
       "ast": 1,
-      "min": "4:05"
+      "min": "8:56"
      },
      {
       "name": "Jaime Jaquez Jr.",
-      "pts": 2,
-      "reb": 1,
-      "ast": 0,
-      "min": "4:05"
-     },
-     {
-      "name": "Kyle Kuzma",
-      "pts": 0,
-      "reb": 0,
-      "ast": 0,
-      "min": "4:05"
+      "pts": 3,
+      "reb": 2,
+      "ast": 1,
+      "min": "6:49"
      }
     ]
    },
@@ -283,6 +287,10 @@
     {
      "t": 4.1,
      "m": 4
+    },
+    {
+     "t": 8.9,
+     "m": -4
     }
    ]
   },
