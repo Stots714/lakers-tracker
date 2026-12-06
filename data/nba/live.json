@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-06T21:45:23+00:00",
+ "updated": "2026-12-06T22:00:27+00:00",
  "board_date": "2026-12-06",
  "games": [
   {
    "game_id": "0022601205",
    "tip_utc": "2026-12-06T20:30:00Z",
    "status": 2,
-   "status_text": "Half",
-   "period": 2,
-   "clock": "0:00",
+   "status_text": "Q3 10:03",
+   "period": 3,
+   "clock": "10:03",
    "home": {
     "team": "HOU",
-    "score": 72,
+    "score": 75,
     "periods": [
      31,
      41,
-     0,
+     3,
      0
     ],
     "stats": {
-     "fgm": 26,
-     "fga": 41,
-     "fg3m": 4,
-     "fg3a": 11,
+     "fgm": 27,
+     "fga": 44,
+     "fg3m": 5,
+     "fg3a": 12,
      "ftm": 16,
      "fta": 19,
-     "oreb": 5,
-     "dreb": 17,
-     "tov": 5,
-     "pf": 12,
-     "ast": 17,
-     "stl": 4,
+     "oreb": 6,
+     "dreb": 18,
+     "tov": 6,
+     "pf": 13,
+     "ast": 18,
+     "stl": 5,
      "blk": 2,
      "pts_paint": 32,
-     "pts_second_chance": 9,
+     "pts_second_chance": 12,
      "pts_fast_break": 6,
-     "pts_off_tov": 6,
+     "pts_off_tov": 9,
      "pts_bench": 17,
-     "biggest_lead": 21,
+     "biggest_lead": 24,
      "lead_changes": 8
     },
     "leaders": [
@@ -45,49 +45,49 @@
       "name": "Alperen Sengun",
       "pts": 23,
       "reb": 9,
-      "ast": 4,
-      "min": "19:50"
+      "ast": 5,
+      "min": "21:30"
      },
      {
       "name": "Kevin Durant",
       "pts": 13,
       "reb": 1,
       "ast": 2,
-      "min": "17:50"
+      "min": "19:30"
      },
      {
-      "name": "Fred VanVleet",
-      "pts": 9,
-      "reb": 1,
-      "ast": 6,
-      "min": "15:37"
+      "name": "Jabari Smith Jr.",
+      "pts": 11,
+      "reb": 2,
+      "ast": 1,
+      "min": "17:59"
      }
     ]
    },
    "away": {
     "team": "PHX",
-    "score": 51,
+    "score": 53,
     "periods": [
      25,
      26,
-     0,
+     2,
      0
     ],
     "stats": {
-     "fgm": 16,
-     "fga": 43,
+     "fgm": 17,
+     "fga": 45,
      "fg3m": 6,
      "fg3a": 15,
      "ftm": 13,
      "fta": 14,
      "oreb": 5,
      "dreb": 11,
-     "tov": 6,
-     "pf": 15,
-     "ast": 9,
+     "tov": 7,
+     "pf": 16,
+     "ast": 10,
      "stl": 3,
      "blk": 0,
-     "pts_paint": 14,
+     "pts_paint": 16,
      "pts_second_chance": 10,
      "pts_fast_break": 6,
      "pts_off_tov": 2,
@@ -101,21 +101,21 @@
       "pts": 21,
       "reb": 0,
       "ast": 2,
-      "min": "19:44"
+      "min": "21:24"
      },
      {
       "name": "Dillon Brooks",
       "pts": 12,
       "reb": 1,
       "ast": 0,
-      "min": "16:04"
+      "min": "17:44"
      },
      {
       "name": "Collin Gillespie",
       "pts": 8,
       "reb": 3,
-      "ast": 2,
-      "min": "17:29"
+      "ast": 3,
+      "min": "19:09"
      }
     ]
    },
@@ -147,6 +147,10 @@
     {
      "t": 24.0,
      "m": 21
+    },
+    {
+     "t": 25.9,
+     "m": 22
     }
    ]
   },
@@ -154,9 +158,9 @@
    "game_id": "0022601206",
    "tip_utc": "2026-12-06T22:00:00Z",
    "status": 1,
-   "status_text": "5:00 pm ET",
+   "status_text": "pregame",
    "period": 0,
-   "clock": "",
+   "clock": "0:00",
    "home": {
     "team": "UTA",
     "score": 0,
@@ -165,7 +169,30 @@
      0,
      0,
      0
-    ]
+    ],
+    "stats": {
+     "fgm": 0,
+     "fga": 0,
+     "fg3m": 0,
+     "fg3a": 0,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 0,
+     "tov": 0,
+     "pf": 0,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 0,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 0,
+     "lead_changes": 0
+    },
+    "leaders": []
    },
    "away": {
     "team": "MIL",
@@ -175,7 +202,30 @@
      0,
      0,
      0
-    ]
+    ],
+    "stats": {
+     "fgm": 0,
+     "fga": 0,
+     "fg3m": 0,
+     "fg3a": 0,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 0,
+     "tov": 0,
+     "pf": 0,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 0,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 0,
+     "lead_changes": 0
+    },
+    "leaders": []
    },
    "history": []
   },
