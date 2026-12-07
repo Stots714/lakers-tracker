@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T04:10:19+00:00",
+ "updated": "2026-12-07T04:20:19+00:00",
  "board_date": "2026-12-06",
  "games": [
   {
@@ -1089,55 +1089,55 @@
   {
    "game_id": "0022601211",
    "tip_utc": "2026-12-07T02:00:00Z",
-   "status": 2,
-   "status_text": "Q4 2:01",
+   "status": 3,
+   "status_text": "Final",
    "period": 4,
-   "clock": "2:01",
+   "clock": "0:00",
    "home": {
     "team": "DEN",
-    "score": 110,
+    "score": 115,
     "periods": [
      34,
      24,
      27,
-     25
+     30
     ],
     "stats": {
-     "fgm": 46,
-     "fga": 90,
-     "fg3m": 10,
-     "fg3a": 36,
-     "ftm": 8,
-     "fta": 11,
+     "fgm": 47,
+     "fga": 91,
+     "fg3m": 11,
+     "fg3a": 37,
+     "ftm": 10,
+     "fta": 13,
      "oreb": 10,
-     "dreb": 35,
+     "dreb": 36,
      "tov": 9,
-     "pf": 16,
-     "ast": 30,
+     "pf": 19,
+     "ast": 31,
      "stl": 7,
-     "blk": 7,
+     "blk": 8,
      "pts_paint": 60,
      "pts_second_chance": 20,
      "pts_fast_break": 8,
      "pts_off_tov": 8,
-     "pts_bench": 46,
+     "pts_bench": 51,
      "biggest_lead": 20,
      "lead_changes": 0
     },
     "leaders": [
      {
       "name": "Nikola Jokić",
-      "pts": 28,
+      "pts": 30,
       "reb": 13,
       "ast": 10,
-      "min": "33:08"
+      "min": "35:09"
      },
      {
       "name": "DeMar DeRozan",
-      "pts": 17,
+      "pts": 19,
       "reb": 5,
       "ast": 2,
-      "min": "27:55"
+      "min": "29:56"
      },
      {
       "name": "Jamal Murray",
@@ -1150,28 +1150,28 @@
    },
    "away": {
     "team": "SAC",
-    "score": 95,
+    "score": 102,
     "periods": [
      21,
      17,
      35,
-     22
+     29
     ],
     "stats": {
-     "fgm": 37,
-     "fga": 85,
+     "fgm": 39,
+     "fga": 89,
      "fg3m": 12,
-     "fg3a": 29,
-     "ftm": 9,
-     "fta": 13,
-     "oreb": 10,
-     "dreb": 33,
+     "fg3a": 30,
+     "ftm": 12,
+     "fta": 17,
+     "oreb": 11,
+     "dreb": 32,
      "tov": 13,
-     "pf": 14,
-     "ast": 26,
+     "pf": 15,
+     "ast": 27,
      "stl": 5,
      "blk": 5,
-     "pts_paint": 38,
+     "pts_paint": 42,
      "pts_second_chance": 11,
      "pts_fast_break": 8,
      "pts_off_tov": 12,
@@ -1182,24 +1182,24 @@
     "leaders": [
      {
       "name": "De'Andre Hunter",
-      "pts": 24,
+      "pts": 26,
       "reb": 10,
       "ast": 4,
-      "min": "35:15"
+      "min": "37:16"
      },
      {
       "name": "Darius Acuff Jr.",
       "pts": 22,
-      "reb": 4,
+      "reb": 3,
       "ast": 5,
-      "min": "35:23"
+      "min": "37:00"
      },
      {
       "name": "Keegan Murray",
       "pts": 17,
       "reb": 6,
-      "ast": 1,
-      "min": "34:20"
+      "ast": 2,
+      "min": "35:57"
      }
     ]
    },
@@ -1255,6 +1255,10 @@
     {
      "t": 46.0,
      "m": 15
+    },
+    {
+     "t": 48.0,
+     "m": 13
     }
    ]
   }
