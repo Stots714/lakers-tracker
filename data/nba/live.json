@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:35:24+00:00",
+ "updated": "2026-12-07T02:40:19+00:00",
  "board_date": "2026-12-06",
  "games": [
   {
@@ -721,22 +721,22 @@
   {
    "game_id": "0022601209",
    "tip_utc": "2026-12-07T00:00:00Z",
-   "status": 2,
-   "status_text": "Q4 :17.1",
+   "status": 3,
+   "status_text": "Final",
    "period": 4,
-   "clock": "0:17",
+   "clock": "0:00",
    "home": {
     "team": "MIN",
-    "score": 103,
+    "score": 105,
     "periods": [
      25,
      25,
      30,
-     23
+     25
     ],
     "stats": {
-     "fgm": 37,
-     "fga": 82,
+     "fgm": 38,
+     "fga": 83,
      "fg3m": 11,
      "fg3a": 28,
      "ftm": 18,
@@ -745,24 +745,24 @@
      "dreb": 25,
      "tov": 19,
      "pf": 22,
-     "ast": 18,
+     "ast": 19,
      "stl": 7,
      "blk": 2,
-     "pts_paint": 48,
+     "pts_paint": 50,
      "pts_second_chance": 17,
      "pts_fast_break": 18,
-     "pts_off_tov": 29,
+     "pts_off_tov": 31,
      "pts_bench": 30,
      "biggest_lead": 13,
-     "lead_changes": 12
+     "lead_changes": 13
     },
     "leaders": [
      {
       "name": "Jonathan Kuminga",
-      "pts": 19,
+      "pts": 21,
       "reb": 5,
       "ast": 3,
-      "min": "37:35"
+      "min": "37:52"
      },
      {
       "name": "Terrence Shannon Jr",
@@ -776,7 +776,7 @@
       "pts": 17,
       "reb": 10,
       "ast": 0,
-      "min": "36:09"
+      "min": "36:26"
      }
     ]
    },
@@ -791,9 +791,9 @@
     ],
     "stats": {
      "fgm": 37,
-     "fga": 71,
+     "fga": 72,
      "fg3m": 6,
-     "fg3a": 18,
+     "fg3a": 19,
      "ftm": 24,
      "fta": 27,
      "oreb": 7,
@@ -809,7 +809,7 @@
      "pts_off_tov": 15,
      "pts_bench": 36,
      "biggest_lead": 4,
-     "lead_changes": 12
+     "lead_changes": 13
     },
     "leaders": [
      {
@@ -817,21 +817,21 @@
       "pts": 35,
       "reb": 4,
       "ast": 4,
-      "min": "36:25"
+      "min": "36:42"
      },
      {
       "name": "Darius Garland",
       "pts": 16,
       "reb": 2,
       "ast": 7,
-      "min": "31:53"
+      "min": "32:10"
      },
      {
       "name": "Max Strus",
       "pts": 10,
       "reb": 4,
       "ast": 5,
-      "min": "23:55"
+      "min": "24:12"
      }
     ]
    },
@@ -899,6 +899,10 @@
     {
      "t": 47.7,
      "m": -1
+    },
+    {
+     "t": 48.0,
+     "m": 1
     }
    ]
   },
@@ -1086,38 +1090,38 @@
    "game_id": "0022601211",
    "tip_utc": "2026-12-07T02:00:00Z",
    "status": 2,
-   "status_text": "END Q1",
-   "period": 1,
-   "clock": "0:00",
+   "status_text": "Q2 10:25",
+   "period": 2,
+   "clock": "10:25",
    "home": {
     "team": "DEN",
-    "score": 34,
+    "score": 39,
     "periods": [
      34,
-     0,
+     5,
      0,
      0
     ],
     "stats": {
-     "fgm": 12,
-     "fga": 20,
-     "fg3m": 4,
-     "fg3a": 10,
+     "fgm": 14,
+     "fga": 24,
+     "fg3m": 5,
+     "fg3a": 12,
      "ftm": 6,
      "fta": 6,
-     "oreb": 1,
-     "dreb": 9,
+     "oreb": 2,
+     "dreb": 10,
      "tov": 2,
      "pf": 3,
-     "ast": 11,
-     "stl": 3,
+     "ast": 12,
+     "stl": 4,
      "blk": 2,
-     "pts_paint": 14,
-     "pts_second_chance": 3,
+     "pts_paint": 16,
+     "pts_second_chance": 5,
      "pts_fast_break": 2,
-     "pts_off_tov": 4,
-     "pts_bench": 7,
-     "biggest_lead": 13,
+     "pts_off_tov": 6,
+     "pts_bench": 12,
+     "biggest_lead": 15,
      "lead_changes": 0
     },
     "leaders": [
@@ -1146,25 +1150,25 @@
    },
    "away": {
     "team": "SAC",
-    "score": 21,
+    "score": 24,
     "periods": [
      21,
-     0,
+     3,
      0,
      0
     ],
     "stats": {
-     "fgm": 9,
-     "fga": 20,
-     "fg3m": 3,
-     "fg3a": 5,
+     "fgm": 10,
+     "fga": 22,
+     "fg3m": 4,
+     "fg3a": 6,
      "ftm": 0,
      "fta": 0,
      "oreb": 1,
-     "dreb": 6,
-     "tov": 4,
+     "dreb": 7,
+     "tov": 5,
      "pf": 5,
-     "ast": 4,
+     "ast": 6,
      "stl": 0,
      "blk": 1,
      "pts_paint": 8,
@@ -1188,14 +1192,14 @@
       "pts": 6,
       "reb": 3,
       "ast": 0,
-      "min": "7:48"
+      "min": "9:17"
      },
      {
-      "name": "De'Andre Hunter",
-      "pts": 3,
-      "reb": 0,
+      "name": "Keegan Murray",
+      "pts": 6,
+      "reb": 3,
       "ast": 0,
-      "min": "9:20"
+      "min": "8:25"
      }
     ]
    },
@@ -1211,6 +1215,10 @@
     {
      "t": 12.0,
      "m": 13
+    },
+    {
+     "t": 13.6,
+     "m": 15
     }
    ]
   }
