@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:40:19+00:00",
+ "updated": "2026-12-08T03:50:25+00:00",
  "board_date": "2026-12-07",
  "games": [
   {
@@ -541,32 +541,32 @@
   {
    "game_id": "0022601215",
    "tip_utc": "2026-12-08T01:00:00Z",
-   "status": 2,
-   "status_text": "Q4 :38.6",
+   "status": 3,
+   "status_text": "Final",
    "period": 4,
-   "clock": "0:39",
+   "clock": "0:00",
    "home": {
     "team": "NOP",
-    "score": 118,
+    "score": 119,
     "periods": [
      20,
      34,
      33,
-     31
+     32
     ],
     "stats": {
      "fgm": 39,
-     "fga": 87,
+     "fga": 88,
      "fg3m": 16,
-     "fg3a": 38,
-     "ftm": 24,
-     "fta": 30,
+     "fg3a": 39,
+     "ftm": 25,
+     "fta": 31,
      "oreb": 5,
      "dreb": 34,
      "tov": 10,
      "pf": 30,
      "ast": 21,
-     "stl": 9,
+     "stl": 10,
      "blk": 7,
      "pts_paint": 42,
      "pts_second_chance": 4,
@@ -574,22 +574,22 @@
      "pts_off_tov": 18,
      "pts_bench": 59,
      "biggest_lead": 7,
-     "lead_changes": 8
+     "lead_changes": 10
     },
     "leaders": [
      {
       "name": "Zion Williamson",
-      "pts": 28,
+      "pts": 29,
       "reb": 9,
       "ast": 3,
-      "min": "31:30"
+      "min": "32:09"
      },
      {
       "name": "Jalen Green",
       "pts": 19,
       "reb": 2,
       "ast": 1,
-      "min": "27:05"
+      "min": "27:43"
      },
      {
       "name": "Jeremiah Fears",
@@ -602,42 +602,49 @@
    },
    "away": {
     "team": "GSW",
-    "score": 118,
+    "score": 120,
     "periods": [
      23,
      33,
      35,
-     27
+     29
     ],
     "stats": {
-     "fgm": 39,
-     "fga": 97,
+     "fgm": 40,
+     "fga": 98,
      "fg3m": 14,
      "fg3a": 35,
      "ftm": 26,
      "fta": 37,
      "oreb": 21,
      "dreb": 42,
-     "tov": 14,
+     "tov": 15,
      "pf": 23,
-     "ast": 25,
+     "ast": 26,
      "stl": 5,
      "blk": 5,
-     "pts_paint": 48,
+     "pts_paint": 50,
      "pts_second_chance": 22,
      "pts_fast_break": 8,
      "pts_off_tov": 19,
-     "pts_bench": 33,
+     "pts_bench": 35,
      "biggest_lead": 12,
-     "lead_changes": 8
+     "lead_changes": 10
     },
     "leaders": [
      {
       "name": "Stephen Curry",
       "pts": 47,
       "reb": 2,
-      "ast": 2,
-      "min": "30:00"
+      "ast": 3,
+      "min": "30:39"
+     },
+     {
+      "name": "Charles Bassey",
+      "pts": 14,
+      "reb": 10,
+      "ast": 1,
+      "min": "17:32"
      },
      {
       "name": "Gui Santos",
@@ -645,13 +652,6 @@
       "reb": 8,
       "ast": 1,
       "min": "22:06"
-     },
-     {
-      "name": "Brandon Williams",
-      "pts": 13,
-      "reb": 1,
-      "ast": 1,
-      "min": "15:24"
      }
     ]
    },
@@ -719,6 +719,10 @@
     {
      "t": 47.4,
      "m": 0
+    },
+    {
+     "t": 48.0,
+     "m": -1
     }
    ]
   }
