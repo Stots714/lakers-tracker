@@ -1,46 +1,53 @@
 {
- "updated": "2026-12-08T00:35:17+00:00",
+ "updated": "2026-12-08T00:45:21+00:00",
  "board_date": "2026-12-07",
  "games": [
   {
    "game_id": "0022601212",
    "tip_utc": "2026-12-08T00:00:00Z",
    "status": 2,
-   "status_text": "END Q1",
-   "period": 1,
-   "clock": "0:00",
+   "status_text": "Q2 8:10",
+   "period": 2,
+   "clock": "8:10",
    "home": {
     "team": "IND",
-    "score": 32,
+    "score": 47,
     "periods": [
-     32,
-     0,
+     33,
+     14,
      0,
      0
     ],
     "stats": {
-     "fgm": 12,
-     "fga": 24,
-     "fg3m": 5,
-     "fg3a": 10,
-     "ftm": 3,
-     "fta": 3,
-     "oreb": 2,
-     "dreb": 8,
-     "tov": 4,
+     "fgm": 17,
+     "fga": 33,
+     "fg3m": 8,
+     "fg3a": 16,
+     "ftm": 5,
+     "fta": 5,
+     "oreb": 6,
+     "dreb": 9,
+     "tov": 5,
      "pf": 3,
-     "ast": 8,
-     "stl": 2,
-     "blk": 2,
-     "pts_paint": 10,
-     "pts_second_chance": 7,
+     "ast": 9,
+     "stl": 3,
+     "blk": 1,
+     "pts_paint": 14,
+     "pts_second_chance": 6,
      "pts_fast_break": 5,
-     "pts_off_tov": 2,
-     "pts_bench": 13,
+     "pts_off_tov": 4,
+     "pts_bench": 14,
      "biggest_lead": 4,
-     "lead_changes": 7
+     "lead_changes": 10
     },
     "leaders": [
+     {
+      "name": "Tyrese Haliburton",
+      "pts": 15,
+      "reb": 1,
+      "ast": 0,
+      "min": "8:57"
+     },
      {
       "name": "Aaron Nesmith",
       "pts": 8,
@@ -49,53 +56,53 @@
       "min": "8:18"
      },
      {
-      "name": "Kelly Oubre Jr.",
+      "name": "Ivica Zubac",
       "pts": 6,
-      "reb": 1,
+      "reb": 4,
       "ast": 0,
-      "min": "6:54"
-     },
-     {
-      "name": "Tyrese Haliburton",
-      "pts": 5,
-      "reb": 0,
-      "ast": 0,
-      "min": "5:07"
+      "min": "8:17"
      }
     ]
    },
    "away": {
     "team": "MIA",
-    "score": 34,
+    "score": 43,
     "periods": [
      34,
-     0,
+     9,
      0,
      0
     ],
     "stats": {
-     "fgm": 14,
-     "fga": 30,
-     "fg3m": 5,
-     "fg3a": 12,
+     "fgm": 18,
+     "fga": 35,
+     "fg3m": 6,
+     "fg3a": 14,
      "ftm": 1,
      "fta": 1,
      "oreb": 6,
-     "dreb": 7,
-     "tov": 3,
-     "pf": 2,
-     "ast": 10,
-     "stl": 2,
-     "blk": 4,
-     "pts_paint": 14,
+     "dreb": 8,
+     "tov": 5,
+     "pf": 3,
+     "ast": 13,
+     "stl": 3,
+     "blk": 3,
+     "pts_paint": 20,
      "pts_second_chance": 15,
      "pts_fast_break": 2,
      "pts_off_tov": 4,
-     "pts_bench": 11,
+     "pts_bench": 13,
      "biggest_lead": 7,
-     "lead_changes": 7
+     "lead_changes": 10
     },
     "leaders": [
+     {
+      "name": "Bam Adebayo",
+      "pts": 14,
+      "reb": 1,
+      "ast": 0,
+      "min": "13:55"
+     },
      {
       "name": "Bobby Portis Jr.",
       "pts": 9,
@@ -104,16 +111,9 @@
       "min": "7:28"
      },
      {
-      "name": "Bam Adebayo",
-      "pts": 7,
-      "reb": 1,
-      "ast": 0,
-      "min": "10:05"
-     },
-     {
       "name": "Klay Thompson",
       "pts": 4,
-      "reb": 2,
+      "reb": 1,
       "ast": 3,
       "min": "9:23"
      }
@@ -131,83 +131,136 @@
     {
      "t": 12.0,
      "m": -2
+    },
+    {
+     "t": 15.8,
+     "m": 4
     }
    ]
   },
   {
    "game_id": "0022601213",
    "tip_utc": "2026-12-08T00:30:00Z",
-   "status": 1,
-   "status_text": "pregame",
-   "period": 0,
-   "clock": "0:00",
+   "status": 2,
+   "status_text": "Q1 9:42",
+   "period": 1,
+   "clock": "9:42",
    "home": {
     "team": "TOR",
-    "score": 0,
+    "score": 4,
     "periods": [
-     0,
+     4,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 0,
-     "fga": 0,
+     "fgm": 2,
+     "fga": 4,
      "fg3m": 0,
      "fg3a": 0,
      "ftm": 0,
      "fta": 0,
      "oreb": 0,
-     "dreb": 0,
-     "tov": 0,
-     "pf": 0,
-     "ast": 0,
-     "stl": 0,
+     "dreb": 2,
+     "tov": 1,
+     "pf": 2,
+     "ast": 2,
+     "stl": 1,
      "blk": 0,
      "pts_paint": 0,
      "pts_second_chance": 0,
-     "pts_fast_break": 0,
-     "pts_off_tov": 0,
+     "pts_fast_break": 2,
+     "pts_off_tov": 2,
      "pts_bench": 0,
-     "biggest_lead": 0,
+     "biggest_lead": 4,
      "lead_changes": 0
     },
-    "leaders": []
+    "leaders": [
+     {
+      "name": "Scottie Barnes",
+      "pts": 4,
+      "reb": 0,
+      "ast": 0,
+      "min": "2:18"
+     },
+     {
+      "name": "Allen Graves",
+      "pts": 0,
+      "reb": 1,
+      "ast": 0,
+      "min": "2:18"
+     },
+     {
+      "name": "Jakob Poeltl",
+      "pts": 0,
+      "reb": 1,
+      "ast": 0,
+      "min": "2:18"
+     }
+    ]
    },
    "away": {
     "team": "CHA",
-    "score": 0,
+    "score": 2,
     "periods": [
-     0,
+     2,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 0,
-     "fga": 0,
+     "fgm": 1,
+     "fga": 3,
      "fg3m": 0,
-     "fg3a": 0,
+     "fg3a": 1,
      "ftm": 0,
      "fta": 0,
      "oreb": 0,
-     "dreb": 0,
-     "tov": 0,
+     "dreb": 2,
+     "tov": 1,
      "pf": 0,
      "ast": 0,
-     "stl": 0,
+     "stl": 1,
      "blk": 0,
-     "pts_paint": 0,
+     "pts_paint": 2,
      "pts_second_chance": 0,
      "pts_fast_break": 0,
-     "pts_off_tov": 0,
+     "pts_off_tov": 2,
      "pts_bench": 0,
      "biggest_lead": 0,
      "lead_changes": 0
     },
-    "leaders": []
+    "leaders": [
+     {
+      "name": "Coby White",
+      "pts": 2,
+      "reb": 0,
+      "ast": 0,
+      "min": "2:18"
+     },
+     {
+      "name": "Grayson Allen",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "2:18"
+     },
+     {
+      "name": "Naz Reid",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "2:18"
+     }
+    ]
    },
-   "history": []
+   "history": [
+    {
+     "t": 2.3,
+     "m": 2
+    }
+   ]
   },
   {
    "game_id": "0022601214",
