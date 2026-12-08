@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:05:19+00:00",
+ "updated": "2026-12-08T03:15:17+00:00",
  "board_date": "2026-12-07",
  "games": [
   {
@@ -185,55 +185,55 @@
   {
    "game_id": "0022601213",
    "tip_utc": "2026-12-08T00:30:00Z",
-   "status": 2,
-   "status_text": "Q4 1:35",
+   "status": 3,
+   "status_text": "Final",
    "period": 4,
-   "clock": "1:35",
+   "clock": "0:00",
    "home": {
     "team": "TOR",
-    "score": 110,
+    "score": 117,
     "periods": [
      26,
      35,
      22,
-     27
+     34
     ],
     "stats": {
-     "fgm": 43,
-     "fga": 83,
+     "fgm": 45,
+     "fga": 87,
      "fg3m": 7,
-     "fg3a": 22,
-     "ftm": 17,
-     "fta": 23,
-     "oreb": 14,
-     "dreb": 23,
+     "fg3a": 23,
+     "ftm": 20,
+     "fta": 27,
+     "oreb": 16,
+     "dreb": 26,
      "tov": 18,
      "pf": 27,
-     "ast": 31,
+     "ast": 33,
      "stl": 9,
-     "blk": 6,
-     "pts_paint": 62,
-     "pts_second_chance": 23,
+     "blk": 5,
+     "pts_paint": 66,
+     "pts_second_chance": 25,
      "pts_fast_break": 10,
      "pts_off_tov": 25,
      "pts_bench": 32,
      "biggest_lead": 11,
-     "lead_changes": 11
+     "lead_changes": 12
     },
     "leaders": [
      {
       "name": "Scottie Barnes",
-      "pts": 51,
-      "reb": 6,
-      "ast": 6,
-      "min": "37:33"
+      "pts": 54,
+      "reb": 7,
+      "ast": 7,
+      "min": "39:07"
      },
      {
       "name": "Jakob Poeltl",
       "pts": 18,
-      "reb": 8,
+      "reb": 10,
       "ast": 2,
-      "min": "32:49"
+      "min": "34:23"
      },
      {
       "name": "Jamison Battle",
@@ -255,15 +255,15 @@
     ],
     "stats": {
      "fgm": 34,
-     "fga": 84,
+     "fga": 88,
      "fg3m": 13,
-     "fg3a": 30,
+     "fg3a": 32,
      "ftm": 30,
      "fta": 38,
-     "oreb": 23,
+     "oreb": 24,
      "dreb": 23,
      "tov": 18,
-     "pf": 22,
+     "pf": 24,
      "ast": 15,
      "stl": 10,
      "blk": 4,
@@ -273,7 +273,7 @@
      "pts_off_tov": 20,
      "pts_bench": 17,
      "biggest_lead": 8,
-     "lead_changes": 11
+     "lead_changes": 12
     },
     "leaders": [
      {
@@ -281,21 +281,21 @@
       "pts": 24,
       "reb": 14,
       "ast": 1,
-      "min": "38:34"
+      "min": "40:08"
      },
      {
       "name": "Coby White",
       "pts": 20,
       "reb": 2,
       "ast": 3,
-      "min": "29:48"
+      "min": "31:22"
      },
      {
       "name": "Moussa Diabaté",
       "pts": 19,
       "reb": 11,
       "ast": 2,
-      "min": "30:03"
+      "min": "31:18"
      }
     ]
    },
@@ -355,6 +355,10 @@
     {
      "t": 46.4,
      "m": -1
+    },
+    {
+     "t": 48.0,
+     "m": 6
     }
    ]
   },
@@ -362,37 +366,37 @@
    "game_id": "0022601214",
    "tip_utc": "2026-12-08T01:00:00Z",
    "status": 2,
-   "status_text": "Q4 5:08",
+   "status_text": "Q4 :51.9",
    "period": 4,
-   "clock": "5:08",
+   "clock": "0:52",
    "home": {
     "team": "CHI",
-    "score": 82,
+    "score": 91,
     "periods": [
      27,
      26,
      14,
-     15
+     24
     ],
     "stats": {
-     "fgm": 30,
-     "fga": 74,
-     "fg3m": 13,
-     "fg3a": 33,
-     "ftm": 9,
-     "fta": 10,
+     "fgm": 33,
+     "fga": 80,
+     "fg3m": 14,
+     "fg3a": 36,
+     "ftm": 11,
+     "fta": 12,
      "oreb": 9,
-     "dreb": 21,
-     "tov": 16,
-     "pf": 22,
-     "ast": 23,
-     "stl": 8,
-     "blk": 3,
-     "pts_paint": 32,
+     "dreb": 23,
+     "tov": 18,
+     "pf": 23,
+     "ast": 24,
+     "stl": 9,
+     "blk": 4,
+     "pts_paint": 36,
      "pts_second_chance": 8,
      "pts_fast_break": 14,
-     "pts_off_tov": 25,
-     "pts_bench": 50,
+     "pts_off_tov": 28,
+     "pts_bench": 59,
      "biggest_lead": 1,
      "lead_changes": 6
     },
@@ -402,7 +406,14 @@
       "pts": 13,
       "reb": 0,
       "ast": 3,
-      "min": "21:10"
+      "min": "25:26"
+     },
+     {
+      "name": "Dailyn Swain",
+      "pts": 12,
+      "reb": 2,
+      "ast": 3,
+      "min": "23:31"
      },
      {
       "name": "Buddy Hield",
@@ -410,44 +421,37 @@
       "reb": 1,
       "ast": 0,
       "min": "16:24"
-     },
-     {
-      "name": "Nic Claxton",
-      "pts": 11,
-      "reb": 3,
-      "ast": 0,
-      "min": "17:42"
      }
     ]
    },
    "away": {
     "team": "BKN",
-    "score": 107,
+    "score": 116,
     "periods": [
      38,
      25,
      35,
-     9
+     18
     ],
     "stats": {
-     "fgm": 34,
-     "fga": 72,
-     "fg3m": 16,
-     "fg3a": 34,
+     "fgm": 38,
+     "fga": 81,
+     "fg3m": 17,
+     "fg3a": 38,
      "ftm": 23,
      "fta": 25,
-     "oreb": 8,
-     "dreb": 32,
-     "tov": 15,
-     "pf": 14,
-     "ast": 23,
-     "stl": 10,
-     "blk": 2,
-     "pts_paint": 34,
-     "pts_second_chance": 10,
+     "oreb": 11,
+     "dreb": 35,
+     "tov": 17,
+     "pf": 15,
+     "ast": 25,
+     "stl": 11,
+     "blk": 3,
+     "pts_paint": 40,
+     "pts_second_chance": 12,
      "pts_fast_break": 12,
-     "pts_off_tov": 19,
-     "pts_bench": 24,
+     "pts_off_tov": 21,
+     "pts_bench": 33,
      "biggest_lead": 37,
      "lead_changes": 6
     },
@@ -523,6 +527,10 @@
     {
      "t": 42.9,
      "m": -25
+    },
+    {
+     "t": 47.1,
+     "m": -25
     }
    ]
   },
@@ -530,37 +538,37 @@
    "game_id": "0022601215",
    "tip_utc": "2026-12-08T01:00:00Z",
    "status": 2,
-   "status_text": "Q3 :12.5",
-   "period": 3,
-   "clock": "0:12",
+   "status_text": "Q4 9:27",
+   "period": 4,
+   "clock": "9:27",
    "home": {
     "team": "NOP",
-    "score": 87,
+    "score": 95,
     "periods": [
      20,
      34,
      33,
-     0
+     8
     ],
     "stats": {
-     "fgm": 27,
-     "fga": 67,
-     "fg3m": 11,
-     "fg3a": 28,
+     "fgm": 30,
+     "fga": 72,
+     "fg3m": 13,
+     "fg3a": 32,
      "ftm": 22,
      "fta": 26,
-     "oreb": 6,
-     "dreb": 26,
+     "oreb": 5,
+     "dreb": 27,
      "tov": 9,
-     "pf": 24,
-     "ast": 14,
-     "stl": 8,
+     "pf": 26,
+     "ast": 18,
+     "stl": 9,
      "blk": 7,
-     "pts_paint": 28,
-     "pts_second_chance": 7,
-     "pts_fast_break": 13,
-     "pts_off_tov": 13,
-     "pts_bench": 41,
+     "pts_paint": 30,
+     "pts_second_chance": 4,
+     "pts_fast_break": 16,
+     "pts_off_tov": 16,
+     "pts_bench": 49,
      "biggest_lead": 4,
      "lead_changes": 4
     },
@@ -570,7 +578,7 @@
       "pts": 17,
       "reb": 2,
       "ast": 1,
-      "min": "15:29"
+      "min": "18:16"
      },
      {
       "name": "Zion Williamson",
@@ -583,63 +591,63 @@
       "name": "Jeremiah Fears",
       "pts": 14,
       "reb": 4,
-      "ast": 2,
+      "ast": 3,
       "min": "24:58"
      }
     ]
    },
    "away": {
     "team": "GSW",
-    "score": 88,
+    "score": 96,
     "periods": [
      23,
      33,
-     32,
-     0
+     35,
+     5
     ],
     "stats": {
-     "fgm": 30,
-     "fga": 75,
-     "fg3m": 11,
-     "fg3a": 27,
-     "ftm": 17,
-     "fta": 27,
-     "oreb": 17,
-     "dreb": 31,
-     "tov": 11,
+     "fgm": 33,
+     "fga": 80,
+     "fg3m": 12,
+     "fg3a": 28,
+     "ftm": 18,
+     "fta": 28,
+     "oreb": 18,
+     "dreb": 34,
+     "tov": 13,
      "pf": 20,
-     "ast": 20,
+     "ast": 21,
      "stl": 4,
      "blk": 5,
-     "pts_paint": 36,
-     "pts_second_chance": 17,
+     "pts_paint": 40,
+     "pts_second_chance": 19,
      "pts_fast_break": 8,
      "pts_off_tov": 16,
-     "pts_bench": 30,
+     "pts_bench": 32,
      "biggest_lead": 12,
      "lead_changes": 4
     },
     "leaders": [
      {
       "name": "Stephen Curry",
-      "pts": 34,
+      "pts": 37,
       "reb": 0,
       "ast": 2,
-      "min": "21:02"
+      "min": "23:49"
+     },
+     {
+      "name": "Brandin Podziemski",
+      "pts": 12,
+      "reb": 8,
+      "ast": 1,
+      "min": "27:06"
      },
      {
       "name": "Brandon Williams",
       "pts": 12,
       "reb": 1,
       "ast": 0,
-      "min": "12:33"
-     },
-     {
-      "name": "Gui Santos",
-      "pts": 10,
-      "reb": 7,
-      "ast": 1,
-      "min": "18:28"
+      "min": "12:47"
      }
     ]
    },
@@ -690,6 +698,10 @@
     },
     {
      "t": 35.8,
+     "m": -1
+    },
+    {
+     "t": 38.5,
      "m": -1
     }
    ]
