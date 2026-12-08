@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:15:17+00:00",
+ "updated": "2026-12-08T03:20:20+00:00",
  "board_date": "2026-12-07",
  "games": [
   {
@@ -365,10 +365,10 @@
   {
    "game_id": "0022601214",
    "tip_utc": "2026-12-08T01:00:00Z",
-   "status": 2,
-   "status_text": "Q4 :51.9",
+   "status": 3,
+   "status_text": "Final",
    "period": 4,
-   "clock": "0:52",
+   "clock": "0:00",
    "home": {
     "team": "CHI",
     "score": 91,
@@ -380,7 +380,7 @@
     ],
     "stats": {
      "fgm": 33,
-     "fga": 80,
+     "fga": 81,
      "fg3m": 14,
      "fg3a": 36,
      "ftm": 11,
@@ -406,14 +406,14 @@
       "pts": 13,
       "reb": 0,
       "ast": 3,
-      "min": "25:26"
+      "min": "26:18"
      },
      {
       "name": "Dailyn Swain",
       "pts": 12,
       "reb": 2,
       "ast": 3,
-      "min": "23:31"
+      "min": "24:23"
      },
      {
       "name": "Buddy Hield",
@@ -426,32 +426,32 @@
    },
    "away": {
     "team": "BKN",
-    "score": 116,
+    "score": 118,
     "periods": [
      38,
      25,
      35,
-     18
+     20
     ],
     "stats": {
-     "fgm": 38,
-     "fga": 81,
+     "fgm": 39,
+     "fga": 82,
      "fg3m": 17,
      "fg3a": 38,
      "ftm": 23,
      "fta": 25,
      "oreb": 11,
-     "dreb": 35,
-     "tov": 17,
+     "dreb": 36,
+     "tov": 18,
      "pf": 15,
      "ast": 25,
      "stl": 11,
-     "blk": 3,
-     "pts_paint": 40,
+     "blk": 2,
+     "pts_paint": 42,
      "pts_second_chance": 12,
      "pts_fast_break": 12,
-     "pts_off_tov": 21,
-     "pts_bench": 33,
+     "pts_off_tov": 23,
+     "pts_bench": 35,
      "biggest_lead": 37,
      "lead_changes": 6
     },
@@ -531,6 +531,10 @@
     {
      "t": 47.1,
      "m": -25
+    },
+    {
+     "t": 48.0,
+     "m": -27
     }
    ]
   },
@@ -538,54 +542,54 @@
    "game_id": "0022601215",
    "tip_utc": "2026-12-08T01:00:00Z",
    "status": 2,
-   "status_text": "Q4 9:27",
+   "status_text": "Q4 7:01",
    "period": 4,
-   "clock": "9:27",
+   "clock": "7:01",
    "home": {
     "team": "NOP",
-    "score": 95,
+    "score": 102,
     "periods": [
      20,
      34,
      33,
-     8
+     15
     ],
     "stats": {
-     "fgm": 30,
-     "fga": 72,
-     "fg3m": 13,
-     "fg3a": 32,
+     "fgm": 33,
+     "fga": 76,
+     "fg3m": 14,
+     "fg3a": 34,
      "ftm": 22,
      "fta": 26,
      "oreb": 5,
-     "dreb": 27,
-     "tov": 9,
-     "pf": 26,
-     "ast": 18,
+     "dreb": 31,
+     "tov": 10,
+     "pf": 28,
+     "ast": 19,
      "stl": 9,
      "blk": 7,
-     "pts_paint": 30,
+     "pts_paint": 34,
      "pts_second_chance": 4,
-     "pts_fast_break": 16,
+     "pts_fast_break": 13,
      "pts_off_tov": 16,
-     "pts_bench": 49,
+     "pts_bench": 54,
      "biggest_lead": 4,
-     "lead_changes": 4
+     "lead_changes": 7
     },
     "leaders": [
+     {
+      "name": "Zion Williamson",
+      "pts": 17,
+      "reb": 9,
+      "ast": 2,
+      "min": "25:08"
+     },
      {
       "name": "Jalen Green",
       "pts": 17,
       "reb": 2,
       "ast": 1,
-      "min": "18:16"
-     },
-     {
-      "name": "Zion Williamson",
-      "pts": 15,
-      "reb": 7,
-      "ast": 2,
-      "min": "22:42"
+      "min": "20:42"
      },
      {
       "name": "Jeremiah Fears",
@@ -598,56 +602,56 @@
    },
    "away": {
     "team": "GSW",
-    "score": 96,
+    "score": 100,
     "periods": [
      23,
      33,
      35,
-     5
+     9
     ],
     "stats": {
      "fgm": 33,
-     "fga": 80,
+     "fga": 86,
      "fg3m": 12,
-     "fg3a": 28,
-     "ftm": 18,
-     "fta": 28,
-     "oreb": 18,
-     "dreb": 34,
+     "fg3a": 30,
+     "ftm": 22,
+     "fta": 32,
+     "oreb": 20,
+     "dreb": 35,
      "tov": 13,
      "pf": 20,
      "ast": 21,
-     "stl": 4,
+     "stl": 5,
      "blk": 5,
      "pts_paint": 40,
-     "pts_second_chance": 19,
+     "pts_second_chance": 20,
      "pts_fast_break": 8,
-     "pts_off_tov": 16,
-     "pts_bench": 32,
+     "pts_off_tov": 19,
+     "pts_bench": 33,
      "biggest_lead": 12,
-     "lead_changes": 4
+     "lead_changes": 7
     },
     "leaders": [
      {
       "name": "Stephen Curry",
-      "pts": 37,
+      "pts": 40,
       "reb": 0,
       "ast": 2,
-      "min": "23:49"
+      "min": "25:38"
+     },
+     {
+      "name": "Brandon Williams",
+      "pts": 13,
+      "reb": 1,
+      "ast": 0,
+      "min": "13:24"
      },
      {
       "name": "Brandin Podziemski",
       "pts": 12,
-      "reb": 8,
+      "reb": 10,
       "ast": 1,
-      "min": "27:06"
-     },
-     {
-      "name": "Brandon Williams",
-      "pts": 12,
-      "reb": 1,
-      "ast": 0,
-      "min": "12:47"
+      "min": "29:32"
      }
     ]
    },
@@ -703,6 +707,10 @@
     {
      "t": 38.5,
      "m": -1
+    },
+    {
+     "t": 41.0,
+     "m": 2
     }
    ]
   }
