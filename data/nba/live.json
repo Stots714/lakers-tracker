@@ -1,97 +1,97 @@
 {
- "updated": "2026-12-09T02:25:19+00:00",
+ "updated": "2026-12-09T02:30:25+00:00",
  "board_date": "2026-12-08",
  "games": [
   {
    "game_id": "0022601229",
    "tip_utc": "2026-12-09T00:00:00Z",
-   "status": 2,
-   "status_text": "Q4 2:34",
+   "status": 3,
+   "status_text": "Final",
    "period": 4,
-   "clock": "2:34",
+   "clock": "0:00",
    "home": {
     "team": "ATL",
-    "score": 92,
+    "score": 97,
     "periods": [
      23,
      22,
      38,
-     9
+     14
     ],
     "stats": {
-     "fgm": 31,
-     "fga": 84,
-     "fg3m": 12,
-     "fg3a": 44,
-     "ftm": 18,
-     "fta": 20,
+     "fgm": 32,
+     "fga": 88,
+     "fg3m": 13,
+     "fg3a": 47,
+     "ftm": 20,
+     "fta": 22,
      "oreb": 14,
      "dreb": 32,
      "tov": 17,
      "pf": 19,
-     "ast": 24,
-     "stl": 3,
-     "blk": 0,
+     "ast": 25,
+     "stl": 4,
+     "blk": 1,
      "pts_paint": 32,
      "pts_second_chance": 19,
      "pts_fast_break": 15,
-     "pts_off_tov": 14,
+     "pts_off_tov": 17,
      "pts_bench": 28,
      "biggest_lead": 2,
      "lead_changes": 1
     },
     "leaders": [
      {
+      "name": "Nickeil Alexander-Walker",
+      "pts": 20,
+      "reb": 6,
+      "ast": 4,
+      "min": "35:32"
+     },
+     {
       "name": "Onyeka Okongwu",
       "pts": 19,
       "reb": 14,
-      "ast": 7,
-      "min": "34:26"
+      "ast": 8,
+      "min": "37:19"
      },
      {
       "name": "Aaron Wiggins",
       "pts": 16,
       "reb": 0,
       "ast": 2,
-      "min": "31:36"
-     },
-     {
-      "name": "Nickeil Alexander-Walker",
-      "pts": 15,
-      "reb": 6,
-      "ast": 4,
-      "min": "32:39"
+      "min": "34:29"
      }
     ]
    },
    "away": {
     "team": "BOS",
-    "score": 107,
+    "score": 111,
     "periods": [
      32,
      30,
      27,
-     18
+     22
     ],
     "stats": {
-     "fgm": 36,
-     "fga": 78,
+     "fgm": 38,
+     "fga": 81,
      "fg3m": 16,
-     "fg3a": 40,
+     "fg3a": 41,
      "ftm": 19,
      "fta": 25,
-     "oreb": 5,
-     "dreb": 35,
-     "tov": 10,
-     "pf": 21,
-     "ast": 20,
+     "oreb": 6,
+     "dreb": 37,
+     "tov": 14,
+     "pf": 22,
+     "ast": 22,
      "stl": 12,
      "blk": 4,
      "pts_paint": 38,
      "pts_second_chance": 14,
      "pts_fast_break": 6,
      "pts_off_tov": 17,
-     "pts_bench": 41,
+     "pts_bench": 43,
      "biggest_lead": 22,
      "lead_changes": 1
     },
@@ -99,23 +99,23 @@
      {
       "name": "Jayson Tatum",
       "pts": 33,
-      "reb": 9,
-      "ast": 2,
-      "min": "34:35"
+      "reb": 10,
+      "ast": 3,
+      "min": "36:49"
      },
      {
       "name": "Payton Pritchard",
-      "pts": 18,
-      "reb": 1,
+      "pts": 20,
+      "reb": 2,
       "ast": 5,
-      "min": "29:52"
+      "min": "32:45"
      },
      {
       "name": "Derrick White",
       "pts": 16,
       "reb": 1,
-      "ast": 4,
-      "min": "29:20"
+      "ast": 5,
+      "min": "32:13"
      }
     ]
    },
@@ -147,6 +147,10 @@
     {
      "t": 45.4,
      "m": -15
+    },
+    {
+     "t": 48.0,
+     "m": -14
     }
    ]
   },
