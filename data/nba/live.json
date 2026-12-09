@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:30:21+00:00",
+ "updated": "2026-12-09T04:40:21+00:00",
  "board_date": "2026-12-08",
  "games": [
   {
@@ -158,37 +158,37 @@
    "game_id": "0022601230",
    "tip_utc": "2026-12-09T02:30:00Z",
    "status": 2,
-   "status_text": "Q3 5:33",
+   "status_text": "Q3 2:44",
    "period": 3,
-   "clock": "5:33",
+   "clock": "2:44",
    "home": {
     "team": "MEM",
-    "score": 59,
+    "score": 65,
     "periods": [
      19,
      30,
-     10,
+     16,
      0
     ],
     "stats": {
-     "fgm": 23,
-     "fga": 53,
+     "fgm": 25,
+     "fga": 58,
      "fg3m": 6,
-     "fg3a": 22,
-     "ftm": 7,
-     "fta": 11,
-     "oreb": 6,
-     "dreb": 19,
-     "tov": 10,
-     "pf": 16,
-     "ast": 13,
+     "fg3a": 25,
+     "ftm": 9,
+     "fta": 13,
+     "oreb": 7,
+     "dreb": 22,
+     "tov": 11,
+     "pf": 18,
+     "ast": 15,
      "stl": 2,
      "blk": 1,
-     "pts_paint": 30,
+     "pts_paint": 34,
      "pts_second_chance": 10,
      "pts_fast_break": 10,
-     "pts_off_tov": 7,
-     "pts_bench": 24,
+     "pts_off_tov": 9,
+     "pts_bench": 30,
      "biggest_lead": 0,
      "lead_changes": 0
     },
@@ -205,41 +205,41 @@
       "pts": 9,
       "reb": 5,
       "ast": 4,
-      "min": "22:04"
+      "min": "22:48"
      },
      {
-      "name": "Scotty Pippen Jr.",
+      "name": "Isaiah Stewart",
       "pts": 8,
-      "reb": 0,
+      "reb": 6,
       "ast": 0,
-      "min": "12:01"
+      "min": "14:41"
      }
     ]
    },
    "away": {
     "team": "SAS",
-    "score": 77,
+    "score": 81,
     "periods": [
      28,
      34,
-     15,
+     19,
      0
     ],
     "stats": {
-     "fgm": 26,
-     "fga": 59,
+     "fgm": 27,
+     "fga": 64,
      "fg3m": 12,
-     "fg3a": 28,
-     "ftm": 13,
-     "fta": 15,
-     "oreb": 7,
-     "dreb": 22,
-     "tov": 6,
-     "pf": 14,
+     "fg3a": 31,
+     "ftm": 15,
+     "fta": 18,
+     "oreb": 9,
+     "dreb": 24,
+     "tov": 8,
+     "pf": 16,
      "ast": 17,
-     "stl": 3,
+     "stl": 4,
      "blk": 2,
-     "pts_paint": 28,
+     "pts_paint": 30,
      "pts_second_chance": 8,
      "pts_fast_break": 8,
      "pts_off_tov": 12,
@@ -253,21 +253,21 @@
       "pts": 28,
       "reb": 10,
       "ast": 1,
-      "min": "22:35"
+      "min": "23:19"
+     },
+     {
+      "name": "Stephon Castle",
+      "pts": 14,
+      "reb": 4,
+      "ast": 4,
+      "min": "25:59"
      },
      {
       "name": "Devin Vassell",
       "pts": 13,
       "reb": 2,
       "ast": 3,
-      "min": "23:37"
-     },
-     {
-      "name": "De'Aaron Fox",
-      "pts": 11,
-      "reb": 2,
-      "ast": 4,
-      "min": "21:07"
+      "min": "24:05"
      }
     ]
    },
@@ -311,6 +311,10 @@
     {
      "t": 30.4,
      "m": -18
+    },
+    {
+     "t": 33.3,
+     "m": -16
     }
    ]
   }
