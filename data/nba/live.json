@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:20:29+00:00",
+ "updated": "2026-12-09T05:25:16+00:00",
  "board_date": "2026-12-08",
  "games": [
   {
@@ -157,10 +157,10 @@
   {
    "game_id": "0022601230",
    "tip_utc": "2026-12-09T02:30:00Z",
-   "status": 2,
-   "status_text": "Q4 1:18",
+   "status": 3,
+   "status_text": "Final",
    "period": 4,
-   "clock": "1:18",
+   "clock": "0:00",
    "home": {
     "team": "MEM",
     "score": 91,
@@ -172,17 +172,17 @@
     ],
     "stats": {
      "fgm": 34,
-     "fga": 87,
+     "fga": 91,
      "fg3m": 10,
-     "fg3a": 38,
+     "fg3a": 40,
      "ftm": 13,
      "fta": 17,
-     "oreb": 14,
-     "dreb": 35,
-     "tov": 16,
+     "oreb": 15,
+     "dreb": 36,
+     "tov": 15,
      "pf": 27,
      "ast": 21,
-     "stl": 5,
+     "stl": 4,
      "blk": 3,
      "pts_paint": 44,
      "pts_second_chance": 16,
@@ -227,13 +227,13 @@
     ],
     "stats": {
      "fgm": 34,
-     "fga": 85,
+     "fga": 87,
      "fg3m": 15,
      "fg3a": 43,
      "ftm": 26,
      "fta": 32,
-     "oreb": 12,
-     "dreb": 34,
+     "oreb": 13,
+     "dreb": 35,
      "tov": 12,
      "pf": 19,
      "ast": 24,
@@ -330,6 +330,10 @@
     },
     {
      "t": 46.7,
+     "m": -18
+    },
+    {
+     "t": 48.0,
      "m": -18
     }
    ]
