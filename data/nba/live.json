@@ -1,42 +1,42 @@
 {
- "updated": "2026-12-09T02:15:20+00:00",
+ "updated": "2026-12-09T02:25:19+00:00",
  "board_date": "2026-12-08",
  "games": [
   {
    "game_id": "0022601229",
    "tip_utc": "2026-12-09T00:00:00Z",
    "status": 2,
-   "status_text": "Q4 6:11",
+   "status_text": "Q4 2:34",
    "period": 4,
-   "clock": "6:11",
+   "clock": "2:34",
    "home": {
     "team": "ATL",
-    "score": 87,
+    "score": 92,
     "periods": [
      23,
      22,
      38,
-     4
+     9
     ],
     "stats": {
-     "fgm": 30,
-     "fga": 78,
+     "fgm": 31,
+     "fga": 84,
      "fg3m": 12,
-     "fg3a": 41,
-     "ftm": 15,
-     "fta": 17,
-     "oreb": 13,
-     "dreb": 28,
-     "tov": 16,
-     "pf": 16,
-     "ast": 23,
+     "fg3a": 44,
+     "ftm": 18,
+     "fta": 20,
+     "oreb": 14,
+     "dreb": 32,
+     "tov": 17,
+     "pf": 19,
+     "ast": 24,
      "stl": 3,
      "blk": 0,
-     "pts_paint": 30,
+     "pts_paint": 32,
      "pts_second_chance": 19,
-     "pts_fast_break": 12,
+     "pts_fast_break": 15,
      "pts_off_tov": 14,
-     "pts_bench": 27,
+     "pts_bench": 28,
      "biggest_lead": 2,
      "lead_changes": 1
     },
@@ -44,54 +44,54 @@
      {
       "name": "Onyeka Okongwu",
       "pts": 19,
-      "reb": 12,
+      "reb": 14,
       "ast": 7,
-      "min": "31:08"
+      "min": "34:26"
      },
      {
       "name": "Aaron Wiggins",
       "pts": 16,
       "reb": 0,
       "ast": 2,
-      "min": "28:32"
+      "min": "31:36"
      },
      {
       "name": "Nickeil Alexander-Walker",
       "pts": 15,
       "reb": 6,
       "ast": 4,
-      "min": "29:21"
+      "min": "32:39"
      }
     ]
    },
    "away": {
     "team": "BOS",
-    "score": 102,
+    "score": 107,
     "periods": [
      32,
      30,
      27,
-     13
+     18
     ],
     "stats": {
-     "fgm": 34,
-     "fga": 70,
-     "fg3m": 15,
-     "fg3a": 36,
+     "fgm": 36,
+     "fga": 78,
+     "fg3m": 16,
+     "fg3a": 40,
      "ftm": 19,
      "fta": 25,
-     "oreb": 4,
-     "dreb": 31,
+     "oreb": 5,
+     "dreb": 35,
      "tov": 10,
-     "pf": 20,
-     "ast": 19,
+     "pf": 21,
+     "ast": 20,
      "stl": 12,
-     "blk": 3,
-     "pts_paint": 36,
-     "pts_second_chance": 9,
+     "blk": 4,
+     "pts_paint": 38,
+     "pts_second_chance": 14,
      "pts_fast_break": 6,
      "pts_off_tov": 17,
-     "pts_bench": 38,
+     "pts_bench": 41,
      "biggest_lead": 22,
      "lead_changes": 1
     },
@@ -99,23 +99,23 @@
      {
       "name": "Jayson Tatum",
       "pts": 33,
-      "reb": 7,
+      "reb": 9,
       "ast": 2,
-      "min": "31:17"
+      "min": "34:35"
      },
      {
       "name": "Payton Pritchard",
-      "pts": 15,
+      "pts": 18,
       "reb": 1,
       "ast": 5,
-      "min": "26:34"
+      "min": "29:52"
      },
      {
       "name": "Derrick White",
-      "pts": 14,
+      "pts": 16,
       "reb": 1,
-      "ast": 3,
-      "min": "26:02"
+      "ast": 4,
+      "min": "29:20"
      }
     ]
    },
@@ -143,6 +143,10 @@
     {
      "t": 41.8,
      "m": -15
+    },
+    {
+     "t": 45.4,
+     "m": -15
     }
    ]
   },
@@ -150,9 +154,9 @@
    "game_id": "0022601230",
    "tip_utc": "2026-12-09T02:30:00Z",
    "status": 1,
-   "status_text": "9:30 pm ET",
+   "status_text": "pregame",
    "period": 0,
-   "clock": "",
+   "clock": "0:00",
    "home": {
     "team": "MEM",
     "score": 0,
@@ -161,7 +165,30 @@
      0,
      0,
      0
-    ]
+    ],
+    "stats": {
+     "fgm": 0,
+     "fga": 0,
+     "fg3m": 0,
+     "fg3a": 0,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 0,
+     "tov": 0,
+     "pf": 0,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 0,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 0,
+     "lead_changes": 0
+    },
+    "leaders": []
    },
    "away": {
     "team": "SAS",
@@ -171,7 +198,30 @@
      0,
      0,
      0
-    ]
+    ],
+    "stats": {
+     "fgm": 0,
+     "fga": 0,
+     "fg3m": 0,
+     "fg3a": 0,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 0,
+     "tov": 0,
+     "pf": 0,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 0,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 0,
+     "lead_changes": 0
+    },
+    "leaders": []
    },
    "history": []
   }
