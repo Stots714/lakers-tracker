@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T03:45:19+00:00",
+ "updated": "2026-12-09T03:55:19+00:00",
  "board_date": "2026-12-08",
  "games": [
   {
@@ -158,116 +158,116 @@
    "game_id": "0022601230",
    "tip_utc": "2026-12-09T02:30:00Z",
    "status": 2,
-   "status_text": "Q2 7:37",
+   "status_text": "Q2 3:06",
    "period": 2,
-   "clock": "7:37",
+   "clock": "3:06",
    "home": {
     "team": "MEM",
-    "score": 29,
+    "score": 42,
     "periods": [
      19,
-     10,
+     23,
      0,
      0
     ],
     "stats": {
-     "fgm": 11,
-     "fga": 25,
-     "fg3m": 2,
-     "fg3a": 9,
-     "ftm": 5,
-     "fta": 8,
+     "fgm": 16,
+     "fga": 35,
+     "fg3m": 4,
+     "fg3a": 12,
+     "ftm": 6,
+     "fta": 9,
      "oreb": 4,
-     "dreb": 12,
-     "tov": 7,
-     "pf": 9,
-     "ast": 7,
+     "dreb": 15,
+     "tov": 8,
+     "pf": 11,
+     "ast": 8,
      "stl": 0,
      "blk": 0,
-     "pts_paint": 16,
-     "pts_second_chance": 5,
-     "pts_fast_break": 2,
+     "pts_paint": 22,
+     "pts_second_chance": 7,
+     "pts_fast_break": 5,
      "pts_off_tov": 2,
-     "pts_bench": 15,
+     "pts_bench": 21,
      "biggest_lead": 0,
      "lead_changes": 0
     },
     "leaders": [
      {
+      "name": "Cam Spencer",
+      "pts": 9,
+      "reb": 3,
+      "ast": 2,
+      "min": "14:24"
+     },
+     {
+      "name": "Scotty Pippen Jr.",
+      "pts": 6,
+      "reb": 0,
+      "ast": 0,
+      "min": "7:27"
+     },
+     {
       "name": "Isaiah Stewart",
       "pts": 5,
       "reb": 3,
       "ast": 0,
-      "min": "8:41"
-     },
-     {
-      "name": "Olivier-Maxence Prosper",
-      "pts": 5,
-      "reb": 0,
-      "ast": 0,
-      "min": "4:46"
-     },
-     {
-      "name": "Cam Spencer",
-      "pts": 4,
-      "reb": 2,
-      "ast": 2,
-      "min": "12:09"
+      "min": "10:30"
      }
     ]
    },
    "away": {
     "team": "SAS",
-    "score": 41,
+    "score": 55,
     "periods": [
      28,
-     13,
+     27,
      0,
      0
     ],
     "stats": {
-     "fgm": 14,
-     "fga": 35,
-     "fg3m": 7,
-     "fg3a": 16,
-     "ftm": 6,
-     "fta": 8,
+     "fgm": 18,
+     "fga": 42,
+     "fg3m": 8,
+     "fg3a": 19,
+     "ftm": 11,
+     "fta": 13,
      "oreb": 5,
-     "dreb": 10,
+     "dreb": 14,
      "tov": 2,
-     "pf": 8,
-     "ast": 9,
-     "stl": 2,
-     "blk": 1,
-     "pts_paint": 14,
+     "pf": 10,
+     "ast": 12,
+     "stl": 3,
+     "blk": 2,
+     "pts_paint": 20,
      "pts_second_chance": 5,
-     "pts_fast_break": 0,
-     "pts_off_tov": 10,
-     "pts_bench": 6,
-     "biggest_lead": 14,
+     "pts_fast_break": 4,
+     "pts_off_tov": 12,
+     "pts_bench": 10,
+     "biggest_lead": 16,
      "lead_changes": 0
     },
     "leaders": [
      {
       "name": "Victor Wembanyama",
       "pts": 24,
-      "reb": 6,
+      "reb": 7,
       "ast": 0,
-      "min": "13:10"
-     },
-     {
-      "name": "Dylan Harper",
-      "pts": 5,
-      "reb": 1,
-      "ast": 0,
-      "min": "7:36"
+      "min": "14:16"
      },
      {
       "name": "Devin Vassell",
-      "pts": 3,
+      "pts": 8,
       "reb": 1,
-      "ast": 0,
-      "min": "9:59"
+      "ast": 2,
+      "min": "14:27"
+     },
+     {
+      "name": "Stephon Castle",
+      "pts": 7,
+      "reb": 2,
+      "ast": 3,
+      "min": "13:29"
      }
     ]
    },
@@ -295,6 +295,10 @@
     {
      "t": 16.4,
      "m": -12
+    },
+    {
+     "t": 20.9,
+     "m": -13
     }
    ]
   }
