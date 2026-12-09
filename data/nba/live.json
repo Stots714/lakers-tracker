@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:50:19+00:00",
+ "updated": "2026-12-09T05:00:29+00:00",
  "board_date": "2026-12-08",
  "games": [
   {
@@ -158,54 +158,54 @@
    "game_id": "0022601230",
    "tip_utc": "2026-12-09T02:30:00Z",
    "status": 2,
-   "status_text": "Q4 12:00",
+   "status_text": "Q4 7:41",
    "period": 4,
-   "clock": "12:00",
+   "clock": "7:41",
    "home": {
     "team": "MEM",
-    "score": 70,
+    "score": 80,
     "periods": [
      19,
      30,
      21,
-     0
+     10
     ],
     "stats": {
-     "fgm": 26,
-     "fga": 62,
-     "fg3m": 7,
-     "fg3a": 28,
+     "fgm": 30,
+     "fga": 73,
+     "fg3m": 9,
+     "fg3a": 32,
      "ftm": 11,
      "fta": 15,
-     "oreb": 7,
-     "dreb": 25,
-     "tov": 12,
-     "pf": 20,
-     "ast": 16,
+     "oreb": 13,
+     "dreb": 28,
+     "tov": 13,
+     "pf": 22,
+     "ast": 18,
      "stl": 2,
      "blk": 2,
-     "pts_paint": 34,
-     "pts_second_chance": 10,
+     "pts_paint": 38,
+     "pts_second_chance": 17,
      "pts_fast_break": 10,
      "pts_off_tov": 9,
-     "pts_bench": 33,
+     "pts_bench": 35,
      "biggest_lead": 0,
      "lead_changes": 0
     },
     "leaders": [
      {
-      "name": "Cam Spencer",
-      "pts": 15,
-      "reb": 3,
+      "name": "Cedric Coward",
+      "pts": 17,
+      "reb": 7,
       "ast": 4,
-      "min": "26:35"
+      "min": "29:29"
      },
      {
-      "name": "Cedric Coward",
-      "pts": 9,
-      "reb": 5,
-      "ast": 4,
-      "min": "25:10"
+      "name": "Cam Spencer",
+      "pts": 15,
+      "reb": 4,
+      "ast": 5,
+      "min": "30:54"
      },
      {
       "name": "Isaiah Stewart",
@@ -218,42 +218,42 @@
    },
    "away": {
     "team": "SAS",
-    "score": 88,
+    "score": 93,
     "periods": [
      28,
      34,
      26,
-     0
+     5
     ],
     "stats": {
-     "fgm": 29,
-     "fga": 69,
-     "fg3m": 12,
-     "fg3a": 33,
+     "fgm": 31,
+     "fga": 74,
+     "fg3m": 13,
+     "fg3a": 35,
      "ftm": 18,
      "fta": 23,
      "oreb": 11,
-     "dreb": 26,
-     "tov": 8,
-     "pf": 17,
-     "ast": 19,
-     "stl": 5,
+     "dreb": 27,
+     "tov": 9,
+     "pf": 18,
+     "ast": 21,
+     "stl": 6,
      "blk": 2,
-     "pts_paint": 34,
+     "pts_paint": 36,
      "pts_second_chance": 8,
      "pts_fast_break": 10,
-     "pts_off_tov": 14,
-     "pts_bench": 12,
-     "biggest_lead": 19,
+     "pts_off_tov": 16,
+     "pts_bench": 15,
+     "biggest_lead": 20,
      "lead_changes": 0
     },
     "leaders": [
      {
       "name": "Victor Wembanyama",
       "pts": 32,
-      "reb": 11,
+      "reb": 12,
       "ast": 1,
-      "min": "26:03"
+      "min": "30:22"
      },
      {
       "name": "Stephon Castle",
@@ -264,10 +264,10 @@
      },
      {
       "name": "Devin Vassell",
-      "pts": 13,
+      "pts": 15,
       "reb": 2,
-      "ast": 3,
-      "min": "24:05"
+      "ast": 4,
+      "min": "28:24"
      }
     ]
    },
@@ -319,6 +319,10 @@
     {
      "t": 36.0,
      "m": -18
+    },
+    {
+     "t": 40.3,
+     "m": -13
     }
    ]
   }
