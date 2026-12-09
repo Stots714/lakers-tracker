@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:05:18+00:00",
+ "updated": "2026-12-09T04:20:27+00:00",
  "board_date": "2026-12-08",
  "games": [
   {
@@ -158,34 +158,34 @@
    "game_id": "0022601230",
    "tip_utc": "2026-12-09T02:30:00Z",
    "status": 2,
-   "status_text": "Q3 12:00",
+   "status_text": "Q3 9:23",
    "period": 3,
-   "clock": "12:00",
+   "clock": "9:23",
    "home": {
     "team": "MEM",
-    "score": 49,
+    "score": 51,
     "periods": [
      19,
      30,
-     0,
+     2,
      0
     ],
     "stats": {
-     "fgm": 19,
-     "fga": 41,
+     "fgm": 20,
+     "fga": 47,
      "fg3m": 5,
-     "fg3a": 16,
+     "fg3a": 18,
      "ftm": 6,
      "fta": 9,
-     "oreb": 4,
-     "dreb": 16,
+     "oreb": 5,
+     "dreb": 17,
      "tov": 9,
-     "pf": 12,
+     "pf": 13,
      "ast": 12,
      "stl": 2,
-     "blk": 0,
-     "pts_paint": 26,
-     "pts_second_chance": 7,
+     "blk": 1,
+     "pts_paint": 28,
+     "pts_second_chance": 9,
      "pts_fast_break": 10,
      "pts_off_tov": 7,
      "pts_bench": 23,
@@ -198,7 +198,7 @@
       "pts": 9,
       "reb": 3,
       "ast": 3,
-      "min": "17:38"
+      "min": "20:15"
      },
      {
       "name": "Scotty Pippen Jr.",
@@ -210,37 +210,37 @@
      {
       "name": "Jaylen Wells",
       "pts": 7,
-      "reb": 1,
+      "reb": 2,
       "ast": 1,
-      "min": "12:01"
+      "min": "14:38"
      }
     ]
    },
    "away": {
     "team": "SAS",
-    "score": 62,
+    "score": 65,
     "periods": [
      28,
      34,
-     0,
+     3,
      0
     ],
     "stats": {
-     "fgm": 21,
-     "fga": 47,
-     "fg3m": 9,
-     "fg3a": 21,
+     "fgm": 22,
+     "fga": 51,
+     "fg3m": 10,
+     "fg3a": 23,
      "ftm": 11,
      "fta": 13,
-     "oreb": 5,
-     "dreb": 17,
-     "tov": 5,
-     "pf": 10,
+     "oreb": 6,
+     "dreb": 21,
+     "tov": 6,
+     "pf": 12,
      "ast": 14,
      "stl": 3,
      "blk": 2,
      "pts_paint": 24,
-     "pts_second_chance": 5,
+     "pts_second_chance": 8,
      "pts_fast_break": 6,
      "pts_off_tov": 12,
      "pts_bench": 10,
@@ -251,23 +251,23 @@
      {
       "name": "Victor Wembanyama",
       "pts": 24,
-      "reb": 7,
+      "reb": 9,
       "ast": 0,
-      "min": "17:30"
+      "min": "20:07"
      },
      {
       "name": "Devin Vassell",
       "pts": 10,
       "reb": 1,
       "ast": 2,
-      "min": "17:12"
+      "min": "19:49"
      },
      {
-      "name": "Stephon Castle",
-      "pts": 7,
-      "reb": 3,
-      "ast": 4,
-      "min": "16:43"
+      "name": "De'Aaron Fox",
+      "pts": 9,
+      "reb": 2,
+      "ast": 3,
+      "min": "17:19"
      }
     ]
    },
@@ -303,6 +303,10 @@
     {
      "t": 24.0,
      "m": -13
+    },
+    {
+     "t": 26.6,
+     "m": -14
     }
    ]
   }
