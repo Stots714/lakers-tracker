@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T02:50:18+00:00",
+ "updated": "2026-12-09T03:00:28+00:00",
  "board_date": "2026-12-08",
  "games": [
   {
@@ -158,34 +158,34 @@
    "game_id": "0022601230",
    "tip_utc": "2026-12-09T02:30:00Z",
    "status": 2,
-   "status_text": "Q1 10:13",
+   "status_text": "Q1 6:39",
    "period": 1,
-   "clock": "10:13",
+   "clock": "6:39",
    "home": {
     "team": "MEM",
-    "score": 0,
+    "score": 4,
     "periods": [
-     0,
+     4,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 0,
-     "fga": 3,
+     "fgm": 2,
+     "fga": 8,
      "fg3m": 0,
      "fg3a": 2,
      "ftm": 0,
      "fta": 0,
-     "oreb": 0,
-     "dreb": 1,
-     "tov": 0,
-     "pf": 0,
-     "ast": 0,
+     "oreb": 2,
+     "dreb": 4,
+     "tov": 4,
+     "pf": 3,
+     "ast": 1,
      "stl": 0,
      "blk": 0,
-     "pts_paint": 0,
-     "pts_second_chance": 0,
+     "pts_paint": 4,
+     "pts_second_chance": 2,
      "pts_fast_break": 0,
      "pts_off_tov": 0,
      "pts_bench": 0,
@@ -195,79 +195,79 @@
     "leaders": [
      {
       "name": "Jaylen Wells",
-      "pts": 0,
-      "reb": 0,
+      "pts": 2,
+      "reb": 1,
       "ast": 0,
-      "min": "1:47"
+      "min": "5:21"
+     },
+     {
+      "name": "Zach Edey",
+      "pts": 2,
+      "reb": 3,
+      "ast": 0,
+      "min": "2:51"
      },
      {
       "name": "Kris Murray",
       "pts": 0,
       "reb": 0,
       "ast": 0,
-      "min": "1:47"
-     },
-     {
-      "name": "Zach Edey",
-      "pts": 0,
-      "reb": 1,
-      "ast": 0,
-      "min": "1:47"
+      "min": "4:50"
      }
     ]
    },
    "away": {
     "team": "SAS",
-    "score": 5,
+    "score": 16,
     "periods": [
-     5,
+     16,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 2,
-     "fga": 3,
-     "fg3m": 1,
-     "fg3a": 2,
-     "ftm": 0,
-     "fta": 0,
+     "fgm": 5,
+     "fga": 9,
+     "fg3m": 2,
+     "fg3a": 5,
+     "ftm": 4,
+     "fta": 5,
      "oreb": 0,
-     "dreb": 1,
+     "dreb": 3,
      "tov": 0,
-     "pf": 0,
-     "ast": 1,
-     "stl": 0,
+     "pf": 1,
+     "ast": 3,
+     "stl": 1,
      "blk": 0,
-     "pts_paint": 2,
+     "pts_paint": 6,
      "pts_second_chance": 0,
      "pts_fast_break": 0,
-     "pts_off_tov": 0,
+     "pts_off_tov": 5,
      "pts_bench": 0,
-     "biggest_lead": 5,
+     "biggest_lead": 12,
      "lead_changes": 0
     },
     "leaders": [
      {
       "name": "Victor Wembanyama",
-      "pts": 3,
-      "reb": 0,
+      "pts": 12,
+      "reb": 1,
       "ast": 0,
-      "min": "1:47"
+      "min": "5:21"
      },
      {
       "name": "Stephon Castle",
       "pts": 2,
       "reb": 0,
-      "ast": 0,
-      "min": "1:47"
+      "ast": 2,
+      "min": "5:21"
      },
      {
-      "name": "Devin Vassell",
-      "pts": 0,
+      "name": "Dylan Harper",
+      "pts": 2,
       "reb": 0,
       "ast": 0,
-      "min": "1:47"
+      "min": "5:21"
      }
     ]
    },
@@ -275,6 +275,10 @@
     {
      "t": 1.8,
      "m": -5
+    },
+    {
+     "t": 5.3,
+     "m": -12
     }
    ]
   }
