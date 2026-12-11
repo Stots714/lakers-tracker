@@ -1,6 +1,7 @@
 {
  "rows": [
   {
+   "window": "season",
    "player": "Grimes",
    "short": "Grimes",
    "lineups": 64,
@@ -12,6 +13,7 @@
    "verdict": "model underrates him"
   },
   {
+   "window": "season",
    "player": "Dončić",
    "short": "Doncic",
    "lineups": 70,
@@ -23,6 +25,7 @@
    "verdict": "within noise"
   },
   {
+   "window": "season",
    "player": "Mamukelashvili",
    "short": "Mamukelashvili",
    "lineups": 61,
@@ -34,6 +37,7 @@
    "verdict": "within noise"
   },
   {
+   "window": "season",
    "player": "Reaves",
    "short": "Reaves",
    "lineups": 64,
@@ -45,6 +49,7 @@
    "verdict": "within noise"
   },
   {
+   "window": "season",
    "player": "Kessler",
    "short": "Kessler",
    "lineups": 55,
@@ -56,6 +61,7 @@
    "verdict": "within noise"
   },
   {
+   "window": "season",
    "player": "LaRavia",
    "short": "LaRavia",
    "lineups": 61,
@@ -67,6 +73,7 @@
    "verdict": "within noise"
   },
   {
+   "window": "season",
    "player": "Vanderbilt",
    "short": "Vanderbilt",
    "lineups": 29,
@@ -78,6 +85,7 @@
    "verdict": "within noise"
   },
   {
+   "window": "season",
    "player": "Thybulle",
    "short": "Thybulle",
    "lineups": 53,
@@ -89,6 +97,7 @@
    "verdict": "within noise"
   },
   {
+   "window": "season",
    "player": "Williams",
    "short": "Williams",
    "lineups": 64,
@@ -100,6 +109,7 @@
    "verdict": "within noise"
   },
   {
+   "window": "season",
    "player": "Sexton",
    "short": "Sexton",
    "lineups": 59,
@@ -109,18 +119,222 @@
    "diff": -15.6,
    "diff_se": 7.5,
    "verdict": "model overrates him"
+  },
+  {
+   "window": "before",
+   "player": "Grimes",
+   "short": "Grimes",
+   "lineups": 62,
+   "poss": 1126,
+   "on_error": 10.8,
+   "off_error": -6.6,
+   "diff": 17.5,
+   "diff_se": 7.1,
+   "verdict": "model underrates him"
+  },
+  {
+   "window": "before",
+   "player": "Dončić",
+   "short": "Doncic",
+   "lineups": 70,
+   "poss": 1477,
+   "on_error": 6.8,
+   "off_error": -6.9,
+   "diff": 13.6,
+   "diff_se": 7.9,
+   "verdict": "within noise"
+  },
+  {
+   "window": "before",
+   "player": "Mamukelashvili",
+   "short": "Mamukelashvili",
+   "lineups": 60,
+   "poss": 866,
+   "on_error": 6.4,
+   "off_error": 0.5,
+   "diff": 5.8,
+   "diff_se": 7.2,
+   "verdict": "within noise"
+  },
+  {
+   "window": "before",
+   "player": "Reaves",
+   "short": "Reaves",
+   "lineups": 62,
+   "poss": 1277,
+   "on_error": 4.0,
+   "off_error": 1.3,
+   "diff": 2.7,
+   "diff_se": 7.3,
+   "verdict": "within noise"
+  },
+  {
+   "window": "before",
+   "player": "Kessler",
+   "short": "Kessler",
+   "lineups": 54,
+   "poss": 1396,
+   "on_error": 2.3,
+   "off_error": 4.5,
+   "diff": -2.2,
+   "diff_se": 7.6,
+   "verdict": "within noise"
+  },
+  {
+   "window": "before",
+   "player": "Vanderbilt",
+   "short": "Vanderbilt",
+   "lineups": 29,
+   "poss": 355,
+   "on_error": -0.6,
+   "off_error": 3.7,
+   "diff": -4.3,
+   "diff_se": 9.3,
+   "verdict": "within noise"
+  },
+  {
+   "window": "before",
+   "player": "LaRavia",
+   "short": "LaRavia",
+   "lineups": 60,
+   "poss": 1094,
+   "on_error": 0.2,
+   "off_error": 6.2,
+   "diff": -5.9,
+   "diff_se": 7.1,
+   "verdict": "within noise"
+  },
+  {
+   "window": "before",
+   "player": "Thybulle",
+   "short": "Thybulle",
+   "lineups": 52,
+   "poss": 1079,
+   "on_error": -0.4,
+   "off_error": 6.8,
+   "diff": -7.2,
+   "diff_se": 7.1,
+   "verdict": "within noise"
+  },
+  {
+   "window": "before",
+   "player": "Williams",
+   "short": "Williams",
+   "lineups": 63,
+   "poss": 863,
+   "on_error": -1.2,
+   "off_error": 6.1,
+   "diff": -7.4,
+   "diff_se": 7.2,
+   "verdict": "within noise"
+  },
+  {
+   "window": "before",
+   "player": "Sexton",
+   "short": "Sexton",
+   "lineups": 58,
+   "poss": 672,
+   "on_error": -5.9,
+   "off_error": 7.4,
+   "diff": -13.3,
+   "diff_se": 7.5,
+   "verdict": "within noise"
+  },
+  {
+   "window": "after",
+   "player": "Kessler",
+   "short": "Kessler",
+   "lineups": 6,
+   "poss": 64,
+   "on_error": 12.8,
+   "off_error": -195.9,
+   "diff": 208.7,
+   "diff_se": 161.2,
+   "verdict": "within noise"
+  },
+  {
+   "window": "after",
+   "player": "Grimes",
+   "short": "Grimes",
+   "lineups": 5,
+   "poss": 59,
+   "on_error": 25.3,
+   "off_error": -145.2,
+   "diff": 170.4,
+   "diff_se": 68.6,
+   "verdict": "model underrates him"
+  },
+  {
+   "window": "after",
+   "player": "LaRavia",
+   "short": "LaRavia",
+   "lineups": 5,
+   "poss": 51,
+   "on_error": 37.2,
+   "off_error": -91.0,
+   "diff": 128.2,
+   "diff_se": 48.3,
+   "verdict": "model underrates him"
+  },
+  {
+   "window": "after",
+   "player": "Thybulle",
+   "short": "Thybulle",
+   "lineups": 3,
+   "poss": 35,
+   "on_error": 33.0,
+   "off_error": -17.8,
+   "diff": 50.8,
+   "diff_se": 39.8,
+   "verdict": "within noise"
+  },
+  {
+   "window": "after",
+   "player": "Mamukelashvili",
+   "short": "Mamukelashvili",
+   "lineups": 3,
+   "poss": 22,
+   "on_error": -20.8,
+   "off_error": 25.1,
+   "diff": -45.9,
+   "diff_se": 41.9,
+   "verdict": "within noise"
+  },
+  {
+   "window": "after",
+   "player": "Williams",
+   "short": "Williams",
+   "lineups": 3,
+   "poss": 22,
+   "on_error": -61.4,
+   "off_error": 45.8,
+   "diff": -107.2,
+   "diff_se": 41.9,
+   "verdict": "model overrates him"
+  },
+  {
+   "window": "after",
+   "player": "Sexton",
+   "short": "Sexton",
+   "lineups": 3,
+   "poss": 7,
+   "on_error": -152.4,
+   "off_error": 29.1,
+   "diff": -181.5,
+   "diff_se": 64.0,
+   "verdict": "model overrates him"
   }
  ],
  "meta": [
   {
    "label": "compare_lineups.py",
-   "value": "\"\"\"Compare the model's lineup projections with actual lineup results (pandas-free).\n\nInputs : out/projections.csv (from lineup_fit.py) and data/actual_lineups_<season>.csv\n         (from pull_lineups.py).\nOutputs: out/comparison.csv, a printed summary, and the dashboard datasets\n         out/actuals.json, out/actuals_summary.json and out/rules.json.\n\nHow to read it\n- A lineup's actual net rating is noisy. Its rough margin of error (1 standard error) is\n  about 160 / sqrt(possessions): +-16 at 100 possessions, +-11 at 200, +-7 at 500.\n- z = (actual - projected) / standard error. |z| > 2 is a real surprise; smaller gaps are\n  within noise.\n- The by-rule table compares lineups that break a fit rule with those that keep it. If the\n  rule-breakers beat their projections by more than the rest do, that penalty is too big,\n  and vice versa. The by-player table does the same for lineups with and without each player.\n\nUsage: python compare_lineups.py [projections.csv] [actual.csv] [min_poss]\n\"\"\"\nimport csv\nimport json\nimport math\nimport os\nimport random\nimport sys\n\nSE_CONST = 160.0  # per-100 net rating standard error ~ 160 / sqrt(possessions)\nRUNS, SEED = 4000, 714\n\n\ndef num(x):\n    try:\n        return float(x)\n    except (TypeError, ValueError):\n        return None\n\n\ndef wcorr(xs, ys, ws):\n    sw = sum(ws)\n    mx = sum(w * x for x, w in zip(xs, ws)) / sw\n    my = sum(w * y for y, w in zip(ys, ws)) / sw\n    cov = sum(w * (x - mx) * (y - my) for x, y, w in zip(xs, ys, ws)) / sw\n    vx = sum(w * (x - mx) ** 2 for x, w in zip(xs, ws)) / sw\n    vy = sum(w * (y - my) ** 2 for y, w in zip(ys, ws)) / sw\n    return cov / math.sqrt(vx * vy) if vx > 0 and vy > 0 else float(\"nan\"), cov / vx if vx > 0 else float(\"nan\")\n\n\ndef main():\n    here = os.path.dirname(os.path.abspath(__file__))\n    proj_csv = sys.argv[1] if len(sys.argv) > 1 else os.path.join(here, \"out\", \"projections.csv\")\n    act_csv = sys.argv[2] if len(sys.argv) > 2 else os.path.join(here, \"data\", \"actual_lineups_2026-27.csv\")\n    min_poss = float(sys.argv[3]) if len(sys.argv) > 3 else 25.0\n\n    proj = {r[\"lineup\"]: r for r in csv.DictReader(open(proj_csv, newline=\"\", encoding=\"utf-8\"))}\n    matched, unmodeled_poss, total_poss = [], 0.0, 0.0\n    for a in csv.DictReader(open(act_csv, newline=\"\", encoding=\"utf-8\")):\n        poss, net = num(a[\"poss\"]), num(a[\"net_rating\"])\n        if poss is None or net is None or poss <= 0:  # zero-possession stints carry no information\n            continue\n        total_poss += poss\n        p = proj.get(a[\"lineup\"])\n        if not p:\n            unmodeled_poss += poss\n            continue\n        se = SE_CONST / math.sqrt(poss)\n        pr = float(p[\"projection\"])\n        matched.append({**{k: p[k] for k in (\"lineup\", \"display\", \"rank\", \"projection\", \"talent\", \"fit\", \"jobs_covered\", \"missing\")},\n                        \"min\": a[\"min\"], \"poss\": poss, \"actual_net\": net, \"error\": round(net - pr, 1),\n                        \"se\": round(se, 1), \"z\": round((net - pr) / se, 2),\n                        **{k: p[k] for k in p if k.startswith(\"fit_\")}})\n\n    out = os.path.join(here, \"out\", \"comparison.csv\")\n    os.makedirs(os.path.dirname(out), exist_ok=True)\n    if matched:\n        with open(out, \"w\", newline=\"\", encoding=\"utf-8\") as fh:\n            w = csv.DictWriter(fh, fieldnames=list(matched[0].keys()))\n            w.writeheader()\n            w.writerows(sorted(matched, key=lambda r: -r[\"poss\"]))\n\n    use = [m for m in matched if m[\"poss\"] >= min_poss]\n    print(f\"Possessions covered by modeled lineups: {total_poss - unmodeled_poss:.0f} of {total_poss:.0f}\")\n    print(f\"Lineups matched: {len(matched)}; with >= {min_poss:.0f} possessions: {len(use)}\")\n    if len(use) < 5:\n        print(\"Too few lineups with enough possessions to judge the model yet.\")\n        return\n    xs = [float(m[\"projection\"]) for m in use]\n    ys = [m[\"actual_net\"] for m in use]\n    ws = [m[\"poss\"] for m in use]\n    r, slope = wcorr(xs, ys, ws)\n    bias = sum(w * (y - x) for x, y, w in zip(xs, ys, ws)) / sum(ws)\n\n    # Noise-only error bars (they ignore real lineup-to-lineup differences the model misses,\n    # so they are the smallest the uncertainty could be).\n    mx = sum(w * x for x, w in zip(xs, ws)) / sum(ws)\n    sxx = sum(w * (x - mx) ** 2 for x, w in zip(xs, ws))\n    slope_se = SE_CONST * math.sqrt(sxx) / sxx\n    bias_se = SE_CONST / math.sqrt(sum(ws))\n\n    # Same lineups, same possessions: what correlation would a perfect model, and a model with\n    # no skill at all, produce from chance alone?\n    rng = random.Random(SEED)\n    ses = [SE_CONST / math.sqrt(w) for w in ws]\n    my = sum(w * y for y, w in zip(ys, ws)) / sum(ws)\n    perfect, noskill = [], []\n    for _ in range(RUNS):\n        perfect.append(wcorr(xs, [x + bias + rng.gauss(0, se) for x, se in zip(xs, ses)], ws)[0])\n        noskill.append(wcorr(xs, [my + rng.gauss(0, se) for se in ses], ws)[0])\n    perfect.sort()\n    p_noskill = sum(1 for v in noskill if v >= r) / RUNS\n    p_perfect = sum(1 for v in perfect if v <= r) / RUNS\n\n    print(f\"Possession-weighted correlation (projected vs actual): {r:.2f}\")\n    print(f\"  a perfect model would show {perfect[RUNS // 2]:.2f} (80% of runs {perfect[RUNS // 10]:.2f} to \"\n          f\"{perfect[RUNS * 9 // 10]:.2f}); a no-skill model reaches {r:.2f} by chance in {100 * p_noskill:.0f}% of runs\")\n    print(f\"Slope of actual on projected: {slope:.2f} (+-{slope_se:.2f}; 1.0 = projections spread about right)\")\n    print(f\"Average error (actual - projected, possession-weighted): {bias:+.1f} (+-{bias_se:.1f}) per 100\")\n\n    def pooled(group):\n        sw = sum(m[\"poss\"] for m in group)\n        return (sum(m[\"poss\"] * m[\"error\"] for m in group) / sw, SE_CONST / math.sqrt(sw), sw) if sw else (None, None, 0)\n\n    # Pooled checks use every matched lineup (weighting by possessions discounts tiny ones) and\n    # compare each group with the rest, so the overall offset (bias) cancels out.\n    rules = []\n    print(\"\\nBy fit rule: lineups that break it vs lineups that keep it (actual - projected):\")\n    for rule in [k for k in matched[0] if k.startswith(\"fit_\")]:\n        broke = [m for m in matched if float(m[rule]) < 0]\n        kept = [m for m in matched if float(m[rule]) >= 0]\n        (eb, sb, pb), (ek, sk, _) = pooled(broke), pooled(kept)\n        if eb is None or ek is None:\n            continue\n        diff, dse = eb - ek, math.hypot(sb, sk)\n        verdict = (\"within noise, keep\" if abs(diff) < 2 * dse\n                   else \"penalty too big\" if diff > 0 else \"penalty too small\")\n        rules.append({\"rule\": rule[4:], \"lineups\": len(broke), \"poss\": round(pb), \"avg_error\": round(eb, 1),\n                      \"rest_error\": round(ek, 1), \"diff\": round(diff, 1), \"diff_se\": round(dse, 1), \"verdict\": verdict})\n        print(f\"  {rule[4:]:9s} {len(broke):3d} lineups, {pb:5.0f} poss: {eb:+.1f} vs {ek:+.1f} for the rest,\"\n              f\" gap {diff:+.1f} (+-{dse:.1f}) -> {verdict}\")\n\n    players_out = []\n    for name in sorted({x for m in matched for x in m[\"lineup\"].split(\"|\")}):\n        on = [m for m in matched if name in m[\"lineup\"].split(\"|\")]\n        off = [m for m in matched if name not in m[\"lineup\"].split(\"|\")]\n        (eo, so, po), (ef, sf, _) = pooled(on), pooled(off)\n        if eo is None or ef is None:\n            continue\n        diff, dse = eo - ef, math.hypot(so, sf)\n        verdict = (\"within noise\" if abs(diff) < 2 * dse\n                   else \"model underrates him\" if diff > 0 else \"model overrates him\")\n        players_out.append({\"player\": \"Dončić\" if name == \"Doncic\" else name, \"short\": name, \"lineups\": len(on),\n                            \"poss\": round(po), \"on_error\": round(eo, 1), \"off_error\": round(ef, 1),\n                            \"diff\": round(diff, 1), \"diff_se\": round(dse, 1), \"verdict\": verdict})\n    players_out.sort(key=lambda r: -r[\"diff\"])\n    print(\"\\nBy player: lineups with him vs without him (lineups overlap and 10 players are tested,\"\n          \" so treat a flag as a lead, not proof):\")\n    for pr in players_out:\n        print(f\"  {pr['short']:15s} {pr['poss']:5d} poss: {pr['on_error']:+.1f} vs {pr['off_error']:+.1f},\"\n              f\" gap {pr['diff']:+.1f} (+-{pr['diff_se']:.1f}) -> {pr['verdict']}\")\n    print(\"\\nBiggest surprises (|z| > 2):\")\n    for m in sorted(use, key=lambda m: -abs(m[\"z\"])):\n        if abs(m[\"z\"]) >= 1.995:\n            print(f\"  {m['lineup']}: projected {m['projection']}, actual {m['actual_net']:+.1f}\"\n                  f\" over {m['poss']:.0f} poss (z {m['z']:+.1f})\")\n    print(f\"\\nDetails -> {out}\")\n\n    code = open(os.path.abspath(__file__), encoding=\"utf-8\").read()\n    meta = [{\"label\": \"compare_lineups.py\", \"value\": code, \"type\": \"code\", \"lang\": \"python\"},\n            {\"label\": \"Input\", \"value\": f\"{os.path.basename(proj_csv)} (lineup_fit.py) and {os.path.basename(act_csv)} \"\n             \"(pull_lineups.py: NBA.com TeamDashLineups, Lakers, 5-man, Advanced, Totals, Regular Season)\"}]\n    summary = {\"lineups_matched\": len(matched), \"matched_poss\": round(total_poss - unmodeled_poss),\n               \"total_poss\": round(total_poss), \"min_poss\": round(min_poss), \"n_used\": len(use),\n               \"r\": round(r, 2), \"r_perfect_median\": round(perfect[RUNS // 2], 2),\n               \"r_perfect_low\": round(perfect[RUNS // 10], 2), \"r_perfect_high\": round(perfect[RUNS * 9 // 10], 2),\n               \"p_noskill\": round(100 * p_noskill), \"p_perfect\": round(100 * p_perfect),\n               \"slope\": round(slope, 2), \"slope_se\": round(slope_se, 2), \"bias\": round(bias, 1), \"bias_se\": round(bias_se, 1)}\n    rows = [{k: m[k] for k in (\"lineup\", \"display\", \"rank\", \"missing\", \"min\", \"poss\", \"actual_net\", \"error\", \"se\", \"z\")}\n            | {\"projection\": float(m[\"projection\"]), \"rank\": int(m[\"rank\"]), \"min\": float(m[\"min\"])}\n            for m in sorted(matched, key=lambda m: -m[\"poss\"])]\n    for name, data in ((\"actuals\", rows), (\"actuals_summary\", [summary]), (\"rules\", rules),\n                       (\"player_errors\", players_out)):\n        json.dump({\"rows\": data, \"meta\": meta}, open(os.path.join(here, \"out\", f\"{name}.json\"), \"w\", encoding=\"utf-8\"),\n                  ensure_ascii=False, indent=1)\n\n\nif __name__ == \"__main__\":\n    main()\n",
+   "value": "\"\"\"Compare the model's lineup projections with actual lineup results (pandas-free).\n\nInputs : out/projections.csv (from lineup_fit.py) and the CSVs pull_lineups.py writes to data/:\n           actual_lineups_<season>.csv                 season so far\n           actual_lineups_<season>_through-<date>.csv  games behind the projections (in-sample)\n           actual_lineups_<season>_from-<date>.csv     games the projections never saw (out-of-sample)\n         Each file found is scored as its own window.\nOutputs: out/comparison.csv, a printed summary per window, and the dashboard datasets\n         out/actuals.json, out/actuals_summary.json, out/rules.json and out/player_errors.json\n         (every row carries its window).\n\nHow to read it\n- A lineup's actual net rating is noisy. Its rough margin of error (1 standard error) is\n  about 160 / sqrt(possessions): +-16 at 100 possessions, +-11 at 200, +-7 at 500.\n- z = (actual - projected) / standard error. |z| > 2 is a real surprise; smaller gaps are\n  within noise.\n- The out-of-sample window is the fair test: the player stats behind the projections stop\n  before it starts. The in-sample window grades the model on the same games it was built from.\n- The by-rule table compares lineups that break a fit rule with those that keep it. If the\n  rule-breakers beat their projections by more than the rest do, that penalty is too big,\n  and vice versa. The by-player table does the same for lineups with and without each player.\n\nUsage: python compare_lineups.py [--season 2026-27] [--min-poss 25] [--projections out/projections.csv]\n\"\"\"\nimport argparse\nimport csv\nimport datetime as dt\nimport glob\nimport json\nimport math\nimport os\nimport random\n\nSE_CONST = 160.0  # per-100 net rating standard error ~ 160 / sqrt(possessions)\nRUNS, SEED = 4000, 714\nMIN_LINEUPS = 5   # fewer lineups than this with min_poss+ possessions: too thin for correlation and slope\n\n\ndef num(x):\n    try:\n        return float(x)\n    except (TypeError, ValueError):\n        return None\n\n\ndef wcorr(xs, ys, ws):\n    sw = sum(ws)\n    mx = sum(w * x for x, w in zip(xs, ws)) / sw\n    my = sum(w * y for y, w in zip(ys, ws)) / sw\n    cov = sum(w * (x - mx) * (y - my) for x, y, w in zip(xs, ys, ws)) / sw\n    vx = sum(w * (x - mx) ** 2 for x, w in zip(xs, ws)) / sw\n    vy = sum(w * (y - my) ** 2 for y, w in zip(ys, ws)) / sw\n    return cov / math.sqrt(vx * vy) if vx > 0 and vy > 0 else float(\"nan\"), cov / vx if vx > 0 else float(\"nan\")\n\n\ndef short_date(iso):\n    d = dt.date.fromisoformat(iso)\n    return f\"{d.strftime('%b')} {d.day}\"\n\n\ndef find_windows(data_dir, season):\n    \"\"\"(key, label, csv path) for each actual-lineups file present, season first.\"\"\"\n    out = []\n    season_csv = os.path.join(data_dir, f\"actual_lineups_{season}.csv\")\n    if os.path.exists(season_csv):\n        out.append((\"season\", \"Season so far\", season_csv))\n    through = sorted(glob.glob(os.path.join(data_dir, f\"actual_lineups_{season}_through-*.csv\")))\n    if through:\n        date = os.path.basename(through[-1]).rsplit(\"_through-\", 1)[1][:-4]\n        out.append((\"before\", f\"Through {short_date(date)}: games the projections were built from\", through[-1]))\n    after = sorted(glob.glob(os.path.join(data_dir, f\"actual_lineups_{season}_from-*.csv\")))\n    if after:\n        date = os.path.basename(after[-1]).rsplit(\"_from-\", 1)[1][:-4]\n        out.append((\"after\", f\"From {short_date(date)}: games the projections never saw\", after[-1]))\n    return out\n\n\ndef pooled(group):\n    sw = sum(m[\"poss\"] for m in group)\n    return (sum(m[\"poss\"] * m[\"error\"] for m in group) / sw, SE_CONST / math.sqrt(sw), sw) if sw else (None, None, 0)\n\n\ndef score_window(key, label, act_csv, proj, min_poss):\n    matched, unmodeled_poss, total_poss = [], 0.0, 0.0\n    for a in csv.DictReader(open(act_csv, newline=\"\", encoding=\"utf-8\")):\n        poss, net = num(a[\"poss\"]), num(a[\"net_rating\"])\n        if poss is None or net is None or poss <= 0:  # zero-possession stints carry no information\n            continue\n        total_poss += poss\n        p = proj.get(a[\"lineup\"])\n        if not p:\n            unmodeled_poss += poss\n            continue\n        se = SE_CONST / math.sqrt(poss)\n        pr = float(p[\"projection\"])\n        matched.append({\"window\": key, \"lineup\": p[\"lineup\"], \"display\": p[\"display\"], \"rank\": int(p[\"rank\"]),\n                        \"missing\": p[\"missing\"], \"projection\": pr, \"min\": float(a[\"min\"] or 0), \"poss\": poss,\n                        \"actual_net\": net, \"error\": round(net - pr, 1), \"se\": round(se, 1), \"z\": round((net - pr) / se, 2),\n                        **{k: float(p[k]) for k in p if k.startswith(\"fit_\")}})\n    matched.sort(key=lambda m: -m[\"poss\"])\n\n    print(f\"\\n=== {label} ({os.path.basename(act_csv)}) ===\")\n    print(f\"Possessions covered by modeled lineups: {total_poss - unmodeled_poss:.0f} of {total_poss:.0f}\")\n    use = [m for m in matched if m[\"poss\"] >= min_poss]\n    print(f\"Lineups matched: {len(matched)}; with >= {min_poss:.0f} possessions: {len(use)}\")\n\n    summary = {\"window\": key, \"label\": label, \"lineups_matched\": len(matched),\n               \"matched_poss\": round(total_poss - unmodeled_poss), \"total_poss\": round(total_poss),\n               \"min_poss\": round(min_poss), \"n_used\": len(use), \"r\": None, \"r_perfect_median\": None,\n               \"r_perfect_low\": None, \"r_perfect_high\": None, \"p_noskill\": None, \"p_perfect\": None,\n               \"slope\": None, \"slope_se\": None, \"bias\": None, \"bias_se\": None}\n    if len(use) < MIN_LINEUPS:\n        print(f\"Too few lineups with {min_poss:.0f}+ possessions to judge correlation or slope yet.\")\n    else:\n        xs = [m[\"projection\"] for m in use]\n        ys = [m[\"actual_net\"] for m in use]\n        ws = [m[\"poss\"] for m in use]\n        r, slope = wcorr(xs, ys, ws)\n        bias = sum(w * (y - x) for x, y, w in zip(xs, ys, ws)) / sum(ws)\n        # Noise-only error bars: they ignore real lineup differences the model misses, so they\n        # are the smallest the uncertainty could be.\n        mx = sum(w * x for x, w in zip(xs, ws)) / sum(ws)\n        sxx = sum(w * (x - mx) ** 2 for x, w in zip(xs, ws))\n        slope_se = SE_CONST * math.sqrt(sxx) / sxx\n        bias_se = SE_CONST / math.sqrt(sum(ws))\n        # Same lineups, same possessions: what would a perfect model, and one with no skill,\n        # produce from chance alone?\n        rng = random.Random(SEED)\n        ses = [SE_CONST / math.sqrt(w) for w in ws]\n        my = sum(w * y for y, w in zip(ys, ws)) / sum(ws)\n        perfect, noskill = [], []\n        for _ in range(RUNS):\n            perfect.append(wcorr(xs, [x + bias + rng.gauss(0, se) for x, se in zip(xs, ses)], ws)[0])\n            noskill.append(wcorr(xs, [my + rng.gauss(0, se) for se in ses], ws)[0])\n        perfect.sort()\n        p_noskill = sum(1 for v in noskill if v >= r) / RUNS\n        p_perfect = sum(1 for v in perfect if v <= r) / RUNS\n        summary.update({\"r\": round(r, 2), \"r_perfect_median\": round(perfect[RUNS // 2], 2),\n                        \"r_perfect_low\": round(perfect[RUNS // 10], 2), \"r_perfect_high\": round(perfect[RUNS * 9 // 10], 2),\n                        \"p_noskill\": round(100 * p_noskill), \"p_perfect\": round(100 * p_perfect),\n                        \"slope\": round(slope, 2), \"slope_se\": round(slope_se, 2),\n                        \"bias\": round(bias, 1), \"bias_se\": round(bias_se, 1)})\n        print(f\"Possession-weighted correlation (projected vs actual): {r:.2f}\")\n        print(f\"  a perfect model would show {perfect[RUNS // 2]:.2f} (80% of runs {perfect[RUNS // 10]:.2f} to \"\n              f\"{perfect[RUNS * 9 // 10]:.2f}); a no-skill model reaches {r:.2f} by chance in {100 * p_noskill:.0f}% of runs\")\n        print(f\"Slope of actual on projected: {slope:.2f} (+-{slope_se:.2f}; 1.0 = projections spread about right)\")\n        print(f\"Average error (actual - projected, possession-weighted): {bias:+.1f} (+-{bias_se:.1f}) per 100\")\n\n    # Pooled checks use every matched lineup (weighting by possessions discounts tiny ones) and\n    # compare each group with the rest, so an overall offset cancels out.\n    rules = []\n    if matched:\n        print(\"\\nBy fit rule: lineups that break it vs lineups that keep it (actual - projected):\")\n    for rule in [k for k in (matched[0] if matched else {}) if k.startswith(\"fit_\")]:\n        broke = [m for m in matched if m[rule] < 0]\n        kept = [m for m in matched if m[rule] >= 0]\n        (eb, sb, pb), (ek, sk, _) = pooled(broke), pooled(kept)\n        if eb is None or ek is None:\n            continue\n        diff, dse = eb - ek, math.hypot(sb, sk)\n        verdict = (\"within noise, keep\" if abs(diff) < 2 * dse\n                   else \"penalty too big\" if diff > 0 else \"penalty too small\")\n        rules.append({\"window\": key, \"rule\": rule[4:], \"lineups\": len(broke), \"poss\": round(pb),\n                      \"avg_error\": round(eb, 1), \"rest_error\": round(ek, 1), \"diff\": round(diff, 1),\n                      \"diff_se\": round(dse, 1), \"verdict\": verdict})\n        print(f\"  {rule[4:]:9s} {len(broke):3d} lineups, {pb:5.0f} poss: {eb:+.1f} vs {ek:+.1f} for the rest,\"\n              f\" gap {diff:+.1f} (+-{dse:.1f}) -> {verdict}\")\n\n    players = []\n    for name in sorted({x for m in matched for x in m[\"lineup\"].split(\"|\")}):\n        on = [m for m in matched if name in m[\"lineup\"].split(\"|\")]\n        off = [m for m in matched if name not in m[\"lineup\"].split(\"|\")]\n        (eo, so, po), (ef, sf, _) = pooled(on), pooled(off)\n        if eo is None or ef is None:\n            continue\n        diff, dse = eo - ef, math.hypot(so, sf)\n        verdict = (\"within noise\" if abs(diff) < 2 * dse\n                   else \"model underrates him\" if diff > 0 else \"model overrates him\")\n        players.append({\"window\": key, \"player\": \"Dončić\" if name == \"Doncic\" else name, \"short\": name,\n                        \"lineups\": len(on), \"poss\": round(po), \"on_error\": round(eo, 1), \"off_error\": round(ef, 1),\n                        \"diff\": round(diff, 1), \"diff_se\": round(dse, 1), \"verdict\": verdict})\n    players.sort(key=lambda r: -r[\"diff\"])\n    if players:\n        print(\"\\nBy player: lineups with him vs without him (lineups overlap and 10 players are tested,\"\n              \" so treat a flag as a lead, not proof):\")\n    for pr in players:\n        print(f\"  {pr['short']:15s} {pr['poss']:5d} poss: {pr['on_error']:+.1f} vs {pr['off_error']:+.1f},\"\n              f\" gap {pr['diff']:+.1f} (+-{pr['diff_se']:.1f}) -> {pr['verdict']}\")\n\n    surprises = [m for m in sorted(use, key=lambda m: -abs(m[\"z\"])) if abs(m[\"z\"]) >= 1.995]\n    if surprises:\n        print(\"\\nBiggest surprises (|z| > 2):\")\n    for m in surprises:\n        print(f\"  {m['lineup']}: projected {m['projection']}, actual {m['actual_net']:+.1f}\"\n              f\" over {m['poss']:.0f} poss (z {m['z']:+.1f})\")\n    return matched, summary, rules, players\n\n\ndef main():\n    here = os.path.dirname(os.path.abspath(__file__))\n    ap = argparse.ArgumentParser(description=\"Compare lineup projections with real lineup results.\")\n    ap.add_argument(\"--season\", default=\"2026-27\")\n    ap.add_argument(\"--min-poss\", type=float, default=25.0)\n    ap.add_argument(\"--projections\", default=os.path.join(here, \"out\", \"projections.csv\"))\n    a = ap.parse_args()\n\n    windows = find_windows(os.path.join(here, \"data\"), a.season)\n    if not windows:\n        raise SystemExit(f\"No data/actual_lineups_{a.season}*.csv found; run pull_lineups.py first.\")\n    proj = {r[\"lineup\"]: r for r in csv.DictReader(open(a.projections, newline=\"\", encoding=\"utf-8\"))}\n\n    all_rows, summaries, rules, players = [], [], [], []\n    for key, label, path in windows:\n        m, s, r, p = score_window(key, label, path, proj, a.min_poss)\n        all_rows += m\n        summaries.append(s)\n        rules += r\n        players += p\n\n    out_dir = os.path.join(here, \"out\")\n    os.makedirs(out_dir, exist_ok=True)\n    out_csv = os.path.join(out_dir, \"comparison.csv\")\n    if all_rows:\n        with open(out_csv, \"w\", newline=\"\", encoding=\"utf-8\") as fh:\n            w = csv.DictWriter(fh, fieldnames=list(all_rows[0].keys()))\n            w.writeheader()\n            w.writerows(all_rows)\n    print(f\"\\nDetails -> {out_csv}\")\n\n    code = open(os.path.abspath(__file__), encoding=\"utf-8\").read()\n    files = \", \".join(os.path.basename(p) for _, _, p in windows)\n    meta = [{\"label\": \"compare_lineups.py\", \"value\": code, \"type\": \"code\", \"lang\": \"python\"},\n            {\"label\": \"Input\", \"value\": f\"{os.path.basename(a.projections)} (lineup_fit.py) and {files} \"\n             \"(pull_lineups.py: NBA.com TeamDashLineups, Lakers, 5-man, Advanced, Totals, Regular Season)\"}]\n    rows = [{k: m[k] for k in (\"window\", \"lineup\", \"display\", \"rank\", \"missing\", \"projection\", \"min\", \"poss\",\n                               \"actual_net\", \"error\", \"se\", \"z\")} for m in all_rows]\n    for name, data in ((\"actuals\", rows), (\"actuals_summary\", summaries), (\"rules\", rules), (\"player_errors\", players)):\n        json.dump({\"rows\": data, \"meta\": meta}, open(os.path.join(out_dir, f\"{name}.json\"), \"w\", encoding=\"utf-8\"),\n                  ensure_ascii=False, indent=1)\n\n\nif __name__ == \"__main__\":\n    main()\n",
    "type": "code",
    "lang": "python"
   },
   {
    "label": "Input",
-   "value": "projections.csv (lineup_fit.py) and actual_lineups_2026-27.csv (pull_lineups.py: NBA.com TeamDashLineups, Lakers, 5-man, Advanced, Totals, Regular Season)"
+   "value": "projections.csv (lineup_fit.py) and actual_lineups_2026-27.csv, actual_lineups_2026-27_through-2026-12-06.csv, actual_lineups_2026-27_from-2026-12-07.csv (pull_lineups.py: NBA.com TeamDashLineups, Lakers, 5-man, Advanced, Totals, Regular Season)"
   }
  ]
 }

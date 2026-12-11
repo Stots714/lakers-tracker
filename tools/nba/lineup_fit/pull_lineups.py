@@ -1,15 +1,21 @@
 """Pull the Lakers' actual 5-man lineup results from NBA.com via nba_api (pandas-free).
 
-Run on the PC where nba_api already works for the tracker (stats.nba.com blocks cloud IPs).
-Writes data/actual_lineups_<season>.csv with one row per lineup: player shorts, minutes,
-possessions, offensive/defensive/net rating.
+Run on the PC where nba_api works (stats.nba.com blocks cloud IPs). Writes one CSV per window
+with one row per lineup: player shorts, minutes, possessions, offensive/defensive/net rating.
 
-Usage: python pull_lineups.py [season] [out_csv]
-       python pull_lineups.py 2026-27
+Usage:
+  python pull_lineups.py 2026-27                      season so far -> data/actual_lineups_2026-27.csv
+  python pull_lineups.py 2026-27 --split 2026-12-07   season so far, plus games before and from the date:
+                                                      ..._through-2026-12-06.csv and ..._from-2026-12-07.csv
+  python pull_lineups.py 2026-27 --from 2026-12-07    one window (also --to; dates are YYYY-MM-DD)
+
+The split date should be the day after the last game in data/players_2026-27.csv, so the
+"from" window holds only games the projections never saw.
 """
+import argparse
 import csv
+import datetime as dt
 import os
-import sys
 import time
 import unicodedata
 
@@ -44,18 +50,23 @@ def result_set(payload, name):
     raise KeyError(f"result set {name!r} not found; got {[r.get('name') for r in payload.get('resultSets', [])]}")
 
 
-def main():
-    season = sys.argv[1] if len(sys.argv) > 1 else "2026-27"
-    here = os.path.dirname(os.path.abspath(__file__))
-    out_csv = sys.argv[2] if len(sys.argv) > 2 else os.path.join(here, "data", f"actual_lineups_{season}.csv")
+def nba_date(iso):
+    """YYYY-MM-DD -> MM/DD/YYYY, the form stats.nba.com takes for DateFrom/DateTo."""
+    return dt.date.fromisoformat(iso).strftime("%m/%d/%Y")
 
+
+def pull(season, date_from=None, date_to=None):
     ep = teamdashlineups.TeamDashLineups(
         team_id=LAKERS_TEAM_ID, group_quantity=5, season=season,
         season_type_all_star="Regular Season", measure_type_detailed_defense="Advanced",
-        per_mode_detailed="Totals", timeout=60)
-    rows = result_set(ep.get_dict(), "Lineups")
-    time.sleep(1)
+        per_mode_detailed="Totals",
+        date_from_nullable=nba_date(date_from) if date_from else "",
+        date_to_nullable=nba_date(date_to) if date_to else "",
+        timeout=60)
+    return result_set(ep.get_dict(), "Lineups")
 
+
+def write(rows, out_csv):
     os.makedirs(os.path.dirname(out_csv), exist_ok=True)
     with open(out_csv, "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
@@ -66,7 +77,44 @@ def main():
             w.writerow(["|".join(sorted(shorts)) if not other else "",
                         "|".join(other), r["GROUP_NAME"], r.get("GP"), r.get("MIN"), r.get("POSS"),
                         r.get("OFF_RATING"), r.get("DEF_RATING"), r.get("NET_RATING")])
-    print(f"{len(rows)} lineups -> {out_csv}")
+    minutes = sum(float(r.get("MIN") or 0) for r in rows)
+    print(f"{len(rows)} lineups, {minutes:.0f} minutes (about {minutes / 48:.1f} games) -> {out_csv}")
+    return minutes
+
+
+def main():
+    ap = argparse.ArgumentParser(description="Pull the Lakers' 5-man lineup results from NBA.com.")
+    ap.add_argument("season", nargs="?", default="2026-27")
+    ap.add_argument("--from", dest="date_from", help="first game date, YYYY-MM-DD")
+    ap.add_argument("--to", dest="date_to", help="last game date, YYYY-MM-DD")
+    ap.add_argument("--split", help="YYYY-MM-DD: write the season, games before this date, and games from it")
+    ap.add_argument("--out", help="output CSV (single window only)")
+    a = ap.parse_args()
+    data = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
+    base = f"actual_lineups_{a.season}"
+
+    if a.split:
+        cut = dt.date.fromisoformat(a.split)
+        last = (cut - dt.timedelta(days=1)).isoformat()
+        jobs = [(None, None, os.path.join(data, f"{base}.csv")),
+                (None, last, os.path.join(data, f"{base}_through-{last}.csv")),
+                (a.split, None, os.path.join(data, f"{base}_from-{a.split}.csv"))]
+    else:
+        name = base + (f"_from-{a.date_from}" if a.date_from else "") + (f"_through-{a.date_to}" if a.date_to else "")
+        jobs = [(a.date_from, a.date_to, a.out or os.path.join(data, f"{name}.csv"))]
+
+    minutes = []
+    for i, (date_from, date_to, out_csv) in enumerate(jobs):
+        if i:
+            time.sleep(2)  # be polite to stats.nba.com
+        minutes.append(write(pull(a.season, date_from, date_to), out_csv))
+    if a.split:
+        season_min, before_min, after_min = minutes
+        if abs(before_min + after_min - season_min) > 0.02 * season_min:
+            print(f"WARNING: the two windows add up to {before_min + after_min:.0f} minutes, not {season_min:.0f}."
+                  " The date filter may not have worked; send this output before trusting the split.")
+        else:
+            print("Check passed: the two windows add up to the season.")
 
 
 if __name__ == "__main__":
