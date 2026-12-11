@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:45:20+00:00",
+ "updated": "2026-12-11T05:50:19+00:00",
  "board_date": "2026-12-10",
  "games": [
   {
@@ -1795,8 +1795,8 @@
   {
    "game_id": "0022601224",
    "tip_utc": "2026-12-11T03:00:00Z",
-   "status": 2,
-   "status_text": "Q4 :00.2",
+   "status": 3,
+   "status_text": "Final",
    "period": 4,
    "clock": "0:00",
    "home": {
@@ -1828,7 +1828,7 @@
      "pts_off_tov": 33,
      "pts_bench": 37,
      "biggest_lead": 18,
-     "lead_changes": 3
+     "lead_changes": 4
     },
     "leaders": [
      {
@@ -1836,14 +1836,14 @@
       "pts": 34,
       "reb": 3,
       "ast": 7,
-      "min": "35:19"
+      "min": "35:20"
      },
      {
       "name": "Quentin Grimes",
       "pts": 24,
       "reb": 2,
       "ast": 3,
-      "min": "39:19"
+      "min": "39:20"
      },
      {
       "name": "Collin Sexton",
@@ -1864,17 +1864,17 @@
      33
     ],
     "stats": {
-     "fgm": 46,
-     "fga": 84,
-     "fg3m": 11,
-     "fg3a": 30,
+     "fgm": 47,
+     "fga": 85,
+     "fg3m": 12,
+     "fg3a": 31,
      "ftm": 14,
      "fta": 17,
      "oreb": 10,
      "dreb": 28,
      "tov": 25,
      "pf": 28,
-     "ast": 34,
+     "ast": 35,
      "stl": 9,
      "blk": 5,
      "pts_paint": 62,
@@ -1883,22 +1883,22 @@
      "pts_off_tov": 11,
      "pts_bench": 42,
      "biggest_lead": 2,
-     "lead_changes": 3
+     "lead_changes": 4
     },
     "leaders": [
+     {
+      "name": "Keyonte George",
+      "pts": 26,
+      "reb": 4,
+      "ast": 13,
+      "min": "35:33"
+     },
      {
       "name": "Lauri Markkanen",
       "pts": 24,
       "reb": 5,
       "ast": 0,
-      "min": "29:16"
-     },
-     {
-      "name": "Keyonte George",
-      "pts": 23,
-      "reb": 4,
-      "ast": 13,
-      "min": "35:32"
+      "min": "29:17"
      },
      {
       "name": "Jaxson Hayes",
@@ -2160,33 +2160,33 @@
    "game_id": "0022601226",
    "tip_utc": "2026-12-11T03:30:00Z",
    "status": 2,
-   "status_text": "Q4 6:01",
+   "status_text": "Q4 4:03",
    "period": 4,
-   "clock": "6:01",
+   "clock": "4:03",
    "home": {
     "team": "LAC",
-    "score": 96,
+    "score": 101,
     "periods": [
      28,
      27,
      27,
-     14
+     19
     ],
     "stats": {
-     "fgm": 34,
-     "fga": 81,
-     "fg3m": 11,
-     "fg3a": 32,
+     "fgm": 36,
+     "fga": 84,
+     "fg3m": 12,
+     "fg3a": 34,
      "ftm": 17,
      "fta": 21,
      "oreb": 10,
-     "dreb": 29,
+     "dreb": 31,
      "tov": 13,
-     "pf": 25,
-     "ast": 23,
+     "pf": 26,
+     "ast": 24,
      "stl": 6,
      "blk": 2,
-     "pts_paint": 40,
+     "pts_paint": 42,
      "pts_second_chance": 6,
      "pts_fast_break": 10,
      "pts_off_tov": 22,
@@ -2197,55 +2197,55 @@
     "leaders": [
      {
       "name": "Darius Garland",
-      "pts": 17,
+      "pts": 19,
       "reb": 1,
-      "ast": 6,
-      "min": "29:55"
+      "ast": 7,
+      "min": "32:00"
+     },
+     {
+      "name": "Brandon Ingram",
+      "pts": 16,
+      "reb": 4,
+      "ast": 7,
+      "min": "30:57"
      },
      {
       "name": "Rui Hachimura",
       "pts": 16,
-      "reb": 9,
+      "reb": 11,
       "ast": 0,
-      "min": "25:58"
-     },
-     {
-      "name": "Brandon Ingram",
-      "pts": 13,
-      "reb": 4,
-      "ast": 7,
-      "min": "28:52"
+      "min": "28:03"
      }
     ]
    },
    "away": {
     "team": "HOU",
-    "score": 111,
+    "score": 116,
     "periods": [
      40,
      30,
      23,
-     18
+     23
     ],
     "stats": {
-     "fgm": 37,
-     "fga": 80,
-     "fg3m": 15,
-     "fg3a": 39,
+     "fgm": 39,
+     "fga": 85,
+     "fg3m": 16,
+     "fg3a": 42,
      "ftm": 22,
-     "fta": 28,
-     "oreb": 9,
-     "dreb": 35,
+     "fta": 30,
+     "oreb": 11,
+     "dreb": 36,
      "tov": 12,
-     "pf": 20,
-     "ast": 29,
+     "pf": 21,
+     "ast": 30,
      "stl": 8,
      "blk": 6,
-     "pts_paint": 40,
-     "pts_second_chance": 17,
+     "pts_paint": 42,
+     "pts_second_chance": 19,
      "pts_fast_break": 22,
      "pts_off_tov": 22,
-     "pts_bench": 31,
+     "pts_bench": 36,
      "biggest_lead": 18,
      "lead_changes": 0
     },
@@ -2255,7 +2255,7 @@
       "pts": 28,
       "reb": 3,
       "ast": 6,
-      "min": "28:21"
+      "min": "30:26"
      },
      {
       "name": "Alperen Sengun",
@@ -2324,6 +2324,10 @@
     },
     {
      "t": 42.0,
+     "m": -15
+    },
+    {
+     "t": 44.0,
      "m": -15
     }
    ]
