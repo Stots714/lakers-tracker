@@ -16,6 +16,8 @@ How to read it
   within noise.
 - The out-of-sample window is the fair test: the player stats behind the projections stop
   before it starts. The in-sample window grades the model on the same games it was built from.
+- Pooled checks give no verdict until both sides have MIN_POOL_POSS possessions: a stint of one or
+  two possessions can swing a net rating by 200 points, so a single game produces false flags.
 - The by-rule table compares lineups that break a fit rule with those that keep it. If the
   rule-breakers beat their projections by more than the rest do, that penalty is too big,
   and vice versa. The by-player table does the same for lineups with and without each player.
@@ -34,6 +36,7 @@ import random
 SE_CONST = 160.0  # per-100 net rating standard error ~ 160 / sqrt(possessions)
 RUNS, SEED = 4000, 714
 MIN_LINEUPS = 5   # fewer lineups than this with min_poss+ possessions: too thin for correlation and slope
+MIN_POOL_POSS = 200  # Proposed: each side of a pooled comparison needs this many possessions (margin of error ~11)
 
 
 def num(x):
@@ -154,8 +157,14 @@ def score_window(key, label, act_csv, proj, min_poss):
     for rule in [k for k in (matched[0] if matched else {}) if k.startswith("fit_")]:
         broke = [m for m in matched if m[rule] < 0]
         kept = [m for m in matched if m[rule] >= 0]
-        (eb, sb, pb), (ek, sk, _) = pooled(broke), pooled(kept)
+        (eb, sb, pb), (ek, sk, pk) = pooled(broke), pooled(kept)
         if eb is None or ek is None:
+            continue
+        if min(pb, pk) < MIN_POOL_POSS:
+            rules.append({"window": key, "rule": rule[4:], "lineups": len(broke), "poss": round(pb),
+                          "avg_error": None, "rest_error": None, "diff": None, "diff_se": None,
+                          "verdict": "too few possessions yet"})
+            print(f"  {rule[4:]:9s} {len(broke):3d} lineups, {pb:5.0f} poss vs {pk:.0f} for the rest -> too few possessions yet")
             continue
         diff, dse = eb - ek, math.hypot(sb, sk)
         verdict = ("within noise, keep" if abs(diff) < 2 * dse
@@ -170,8 +179,13 @@ def score_window(key, label, act_csv, proj, min_poss):
     for name in sorted({x for m in matched for x in m["lineup"].split("|")}):
         on = [m for m in matched if name in m["lineup"].split("|")]
         off = [m for m in matched if name not in m["lineup"].split("|")]
-        (eo, so, po), (ef, sf, _) = pooled(on), pooled(off)
+        (eo, so, po), (ef, sf, pf) = pooled(on), pooled(off)
         if eo is None or ef is None:
+            continue
+        if min(po, pf) < MIN_POOL_POSS:
+            players.append({"window": key, "player": "Dončić" if name == "Doncic" else name, "short": name,
+                            "lineups": len(on), "poss": round(po), "on_error": None, "off_error": None,
+                            "diff": None, "diff_se": None, "verdict": "too few possessions yet"})
             continue
         diff, dse = eo - ef, math.hypot(so, sf)
         verdict = ("within noise" if abs(diff) < 2 * dse
@@ -179,11 +193,14 @@ def score_window(key, label, act_csv, proj, min_poss):
         players.append({"window": key, "player": "Dončić" if name == "Doncic" else name, "short": name,
                         "lineups": len(on), "poss": round(po), "on_error": round(eo, 1), "off_error": round(ef, 1),
                         "diff": round(diff, 1), "diff_se": round(dse, 1), "verdict": verdict})
-    players.sort(key=lambda r: -r["diff"])
+    players.sort(key=lambda r: (r["diff"] is None, -(r["diff"] or 0)))
     if players:
         print("\nBy player: lineups with him vs without him (lineups overlap and 10 players are tested,"
               " so treat a flag as a lead, not proof):")
     for pr in players:
+        if pr["diff"] is None:
+            print(f"  {pr['short']:15s} {pr['poss']:5d} poss -> {pr['verdict']}")
+            continue
         print(f"  {pr['short']:15s} {pr['poss']:5d} poss: {pr['on_error']:+.1f} vs {pr['off_error']:+.1f},"
               f" gap {pr['diff']:+.1f} (+-{pr['diff_se']:.1f}) -> {pr['verdict']}")
 
