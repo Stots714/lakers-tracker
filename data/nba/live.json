@@ -1,42 +1,42 @@
 {
- "updated": "2026-12-12T23:35:20+00:00",
+ "updated": "2026-12-12T23:45:24+00:00",
  "board_date": "2026-12-12",
  "games": [
   {
    "game_id": "0022600341",
    "tip_utc": "2026-12-12T22:00:00Z",
    "status": 2,
-   "status_text": "Q3 5:00",
-   "period": 3,
-   "clock": "5:00",
+   "status_text": "Q4 12:00",
+   "period": 4,
+   "clock": "12:00",
    "home": {
     "team": "MEM",
-    "score": 81,
+    "score": 98,
     "periods": [
      28,
      39,
-     14,
+     31,
      0
     ],
     "stats": {
-     "fgm": 32,
-     "fga": 61,
-     "fg3m": 13,
-     "fg3a": 24,
-     "ftm": 4,
-     "fta": 7,
-     "oreb": 8,
-     "dreb": 26,
-     "tov": 9,
-     "pf": 8,
-     "ast": 25,
+     "fgm": 38,
+     "fga": 72,
+     "fg3m": 16,
+     "fg3a": 31,
+     "ftm": 6,
+     "fta": 9,
+     "oreb": 11,
+     "dreb": 31,
+     "tov": 13,
+     "pf": 10,
+     "ast": 30,
      "stl": 3,
      "blk": 3,
-     "pts_paint": 38,
-     "pts_second_chance": 9,
+     "pts_paint": 44,
+     "pts_second_chance": 14,
      "pts_fast_break": 9,
      "pts_off_tov": 14,
-     "pts_bench": 25,
+     "pts_bench": 34,
      "biggest_lead": 27,
      "lead_changes": 3
     },
@@ -50,72 +50,72 @@
      },
      {
       "name": "Cedric Coward",
-      "pts": 14,
-      "reb": 3,
-      "ast": 5,
-      "min": "19:47"
+      "pts": 17,
+      "reb": 7,
+      "ast": 6,
+      "min": "23:36"
      },
      {
-      "name": "Zach Edey",
-      "pts": 10,
-      "reb": 6,
-      "ast": 1,
-      "min": "15:19"
+      "name": "Javon Small",
+      "pts": 15,
+      "reb": 3,
+      "ast": 5,
+      "min": "12:41"
      }
     ]
    },
    "away": {
     "team": "MIL",
-    "score": 65,
+    "score": 80,
     "periods": [
      21,
      22,
-     22,
+     37,
      0
     ],
     "stats": {
-     "fgm": 24,
-     "fga": 55,
-     "fg3m": 14,
-     "fg3a": 31,
-     "ftm": 3,
-     "fta": 4,
+     "fgm": 30,
+     "fga": 66,
+     "fg3m": 15,
+     "fg3a": 35,
+     "ftm": 5,
+     "fta": 7,
      "oreb": 2,
-     "dreb": 18,
+     "dreb": 20,
      "tov": 10,
-     "pf": 6,
-     "ast": 18,
-     "stl": 6,
+     "pf": 10,
+     "ast": 21,
+     "stl": 9,
      "blk": 4,
-     "pts_paint": 20,
+     "pts_paint": 28,
      "pts_second_chance": 3,
-     "pts_fast_break": 10,
-     "pts_off_tov": 15,
-     "pts_bench": 10,
+     "pts_fast_break": 12,
+     "pts_off_tov": 21,
+     "pts_bench": 19,
      "biggest_lead": 3,
      "lead_changes": 3
     },
     "leaders": [
      {
       "name": "Jaime Jaquez Jr.",
-      "pts": 14,
+      "pts": 16,
       "reb": 0,
-      "ast": 2,
-      "min": "22:29"
+      "ast": 3,
+      "min": "24:34"
      },
      {
       "name": "Tyler Herro",
-      "pts": 13,
+      "pts": 15,
       "reb": 1,
       "ast": 4,
-      "min": "22:28"
+      "min": "26:02"
      },
      {
-      "name": "Pete Nance",
-      "pts": 12,
-      "reb": 2,
-      "ast": 3,
-      "min": "20:18"
+      "name": "Kel'el Ware",
+      "pts": 13,
+      "reb": 9,
+      "ast": 0,
+      "min": "24:27"
      }
     ]
    },
@@ -151,6 +151,10 @@
     {
      "t": 31.0,
      "m": 16
+    },
+    {
+     "t": 36.0,
+     "m": 18
     }
    ]
   },
