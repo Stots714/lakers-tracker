@@ -166,5 +166,12 @@
   "description": "One row per team per paragraph that talks about a trade and names its reporter, from Hoops Rumors' public feeds: date, players, status read from the wording, reporter, and links to the original source and the post. No article text; paragraphs with no named reporter are left out. Written by a GitHub job (tools/cloud/rumors.py).",
   "file": "data/trades/reports.csv",
   "updated": null
+ },
+ {
+  "id": "lineups",
+  "title": "Five-man lineup results (for the Lineup lab)",
+  "description": "Every team's five-man lineups from NBA.com's stats site (minutes, possessions, offensive, defensive and net rating), for games from a cut date on, so the Lineup lab can check its projections on games they never saw. stats.nba.com does not answer GitHub's machines, so this is pulled weekly on the PC (tools/nba/lineup_fit/pull_lineups.py --all-teams).",
+  "file": "data/lineups/manifest.json",
+  "updated": null
  }
 ]

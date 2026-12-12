@@ -1,6 +1,6 @@
 # NBA Tracker
 
-A fan-made, schedule-adjusted NBA rating tracker for any team, with the Lakers as the default. Pick a **Focus team** at the top and the whole page follows it: title, team color, next game and spotlight (win chance, hot hands, with and without), players, quarters and game-by-game four factors. **Compare with** picks a second team for the tiles, game log, scorecard and next meeting. It also shows the league table (adjusted rating or raw margins), efficiency and defense, offense four factors, absences and how the rating works.
+A fan-made, schedule-adjusted NBA rating tracker for any team, with the Lakers as the default. Pick a **Focus team** at the top and the whole page follows it: title, team color, next game and spotlight (win chance, hot hands, with and without), players, quarters and game-by-game four factors. **Compare with** picks a second team for the tiles, game log, scorecard and next meeting. It also shows the league table (adjusted rating or raw margins), efficiency and defense, offense four factors, absences and how the rating works. The **Lineup lab** lets anyone build a five for the focus team and see how it projects, its odds over a whole game, how the season odds move if a player misses games, and how the projections have done against real lineups.
 
 Everything is calculated in the browser from the CSV files in `data/`. There is no server, account or tracking. Not affiliated with the NBA or the Los Angeles Lakers.
 
@@ -41,3 +41,5 @@ Settings live in the address bar, so a link can open a specific view. For exampl
 | `manifest.webmanifest`, `icons/` | Home-screen name and icons (iPhone, Android, and a cropped-safe Android version) |
 | `tools/nba/` | Script that downloads NBA.com player data (on/off, lineups, shots, matchups, hustle) on your PC; see its README |
 | `data/nba/` | NBA.com files for all 30 teams (and detail for chosen teams), written by `tools/nba` |
+| `data/lineups/` | Every team's five-man lineup results from a cut date on, for the Lineup lab's projection check; pulled weekly on a PC by `tools/nba/lineup_fit/pull_lineups.py --all-teams` |
+| `tools/nba/lineup_fit/` | The Lakers lineup model the Lineup lab grew from, and the lineup pull; see its README |

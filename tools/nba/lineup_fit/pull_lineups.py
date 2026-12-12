@@ -5,6 +5,9 @@ with one row per lineup: player shorts, minutes, possessions, offensive/defensiv
 
 Usage:
   python pull_lineups.py 2026-27                      season so far -> data/actual_lineups_2026-27.csv
+  python pull_lineups.py 2026-27 --all-teams --from 2026-12-07
+                                                      every team, games from the date on, for the tracker's
+                                                      Lineup lab -> <repo>/data/lineups/ (+ manifest.json)
   python pull_lineups.py 2026-27 --split 2026-12-07   season so far, plus games before and from the date:
                                                       ..._through-2026-12-06.csv and ..._from-2026-12-07.csv
   python pull_lineups.py 2026-27 --from 2026-12-07    one window (also --to; dates are YYYY-MM-DD)
@@ -15,6 +18,7 @@ The split date should be the day after the last game in data/players_2026-27.csv
 import argparse
 import csv
 import datetime as dt
+import json
 import os
 import time
 import unicodedata
@@ -55,9 +59,9 @@ def nba_date(iso):
     return dt.date.fromisoformat(iso).strftime("%m/%d/%Y")
 
 
-def pull(season, date_from=None, date_to=None):
+def pull(season, date_from=None, date_to=None, team_id=LAKERS_TEAM_ID):
     ep = teamdashlineups.TeamDashLineups(
-        team_id=LAKERS_TEAM_ID, group_quantity=5, season=season,
+        team_id=team_id, group_quantity=5, season=season,
         season_type_all_star="Regular Season", measure_type_detailed_defense="Advanced",
         per_mode_detailed="Totals",
         date_from_nullable=nba_date(date_from) if date_from else "",
@@ -82,6 +86,50 @@ def write(rows, out_csv):
     return minutes
 
 
+def pull_all(season, date_from):
+    """Every team's 5-man lineups from date_from on, written for the tracker page (data/lineups/), whole files only."""
+    from nba_api.stats.static import teams as static_teams
+    repo = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", ".."))
+    out_dir = os.path.join(repo, "data", "lineups")
+    os.makedirs(out_dir, exist_ok=True)
+    files, failed = {}, []
+    for i, t in enumerate(sorted(static_teams.get_teams(), key=lambda t: t["abbreviation"])):
+        abbr = t["abbreviation"]
+        if i:
+            time.sleep(1.5)  # be polite to stats.nba.com
+        rows = None
+        for attempt in range(3):
+            try:
+                rows = pull(season, date_from, None, team_id=t["id"])
+                break
+            except Exception as e:  # a timeout or refusal: wait and try again, then move on
+                if attempt == 2:
+                    failed.append(f"{abbr}: {type(e).__name__}")
+                else:
+                    time.sleep(5)
+        if rows is None:
+            continue
+        name = f"lineups5_{abbr}_from-{date_from}.csv"
+        path, tmp = os.path.join(out_dir, name), os.path.join(out_dir, name + ".tmp")
+        with open(tmp, "w", newline="", encoding="utf-8") as fh:
+            w = csv.writer(fh)
+            w.writerow(["group_id", "group_name", "gp", "min", "poss", "off_rating", "def_rating", "net_rating"])
+            for r in rows:
+                w.writerow([r.get("GROUP_ID"), r.get("GROUP_NAME"), r.get("GP"), r.get("MIN"), r.get("POSS"),
+                            r.get("OFF_RATING"), r.get("DEF_RATING"), r.get("NET_RATING")])
+        os.replace(tmp, path)
+        files[abbr] = name
+        print(f"{abbr}: {len(rows)} lineups")
+    manifest = {"cut": date_from, "season": season, "pulled": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+                "source": "stats.nba.com TeamDashLineups (5-man, Advanced, Totals, Regular Season), via nba_api on the PC",
+                "teams": files, "failed": failed}
+    tmp = os.path.join(out_dir, "manifest.json.tmp")
+    with open(tmp, "w", encoding="utf-8") as fh:
+        json.dump(manifest, fh, indent=1)
+    os.replace(tmp, os.path.join(out_dir, "manifest.json"))
+    print(f"{len(files)} teams written to {out_dir}" + (f"; failed: {', '.join(failed)}" if failed else ""))
+
+
 def main():
     ap = argparse.ArgumentParser(description="Pull the Lakers' 5-man lineup results from NBA.com.")
     ap.add_argument("season", nargs="?", default="2026-27")
@@ -89,7 +137,13 @@ def main():
     ap.add_argument("--to", dest="date_to", help="last game date, YYYY-MM-DD")
     ap.add_argument("--split", help="YYYY-MM-DD: write the season, games before this date, and games from it")
     ap.add_argument("--out", help="output CSV (single window only)")
+    ap.add_argument("--all-teams", action="store_true", help="every team from --from on, into the tracker's data/lineups/")
     a = ap.parse_args()
+    if a.all_teams:
+        if not a.date_from:
+            raise SystemExit("--all-teams needs --from YYYY-MM-DD (the day after the last game the projections should use)")
+        pull_all(a.season, a.date_from)
+        return
     data = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
     base = f"actual_lineups_{a.season}"
 

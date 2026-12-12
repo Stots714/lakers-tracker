@@ -266,6 +266,31 @@ body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-fami
   .lk-card { padding: 0.875rem; }
 }
 @media (max-width: 480px) { .lk-seg { display: flex; } }
+
+/* Lineup lab */
+#lab .lk-lab-chips { display: flex; flex-wrap: wrap; gap: var(--cds-gap-xs); margin: var(--cds-gap-sm) 0; }
+#lab .lk-lab-chip { font: inherit; font-size: var(--cds-font-size-caption); border-radius: 999px; padding: var(--cds-pad-xs) var(--cds-pad-sm); cursor: pointer; border: 1px solid var(--color-border-line); background: var(--color-panel); color: var(--color-fg); }
+#lab .lk-lab-chip[data-state="in"] { background: var(--lk-accent); border-color: var(--lk-accent); color: var(--color-bg); font-weight: var(--cds-font-weight-medium); }
+#lab .lk-lab-chip[data-state="out"] { color: var(--color-fg-muted); text-decoration: line-through; border-style: dashed; }
+#lab .lk-lab-jobs { display: flex; flex-wrap: wrap; gap: var(--cds-gap-xs); margin: var(--cds-gap-xs) 0 var(--cds-gap-md); }
+#lab .lk-lab-job { font-size: var(--cds-font-size-caption); border-radius: var(--cds-radius); padding: 0.2rem 0.5rem; border: 1px solid var(--color-border-line); font-variant-numeric: tabular-nums; }
+#lab .lk-lab-job[data-ok="1"] { border-color: var(--color-ok); color: var(--color-ok); }
+#lab .lk-lab-job[data-ok="0"] { border-color: var(--color-bad); color: var(--color-bad); }
+#lab .lk-lab-inj { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); align-items: center; margin: var(--cds-gap-sm) 0; }
+#lab .lk-lab-inj select { font: inherit; font-size: var(--cds-font-size-caption); padding: var(--cds-pad-xs) var(--cds-pad-sm); border-radius: var(--cds-radius); border: 1px solid var(--color-border-line); background: var(--color-panel); color: var(--color-fg); max-width: 100%; }
+#lab .lk-lab-inj input[type="range"] { flex: 1 1 12rem; min-width: 10rem; accent-color: var(--lk-accent); }
+#lab .lk-lab-games { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-variant-numeric: tabular-nums; min-width: 6.5rem; }
+#lab .lk-lab-text { margin: var(--cds-gap-xs) 0; line-height: 1.45; }
+#lab .lk-lab-text b { font-variant-numeric: tabular-nums; }
+#lab .lk-k-mute { background: var(--cds-chart-reference); }
+#lab .lk-chart .lk-lab-area { fill: var(--lk-accent); opacity: 0.18; stroke: none; }
+#lab .lk-chart .lk-lab-curve2 { fill: none; stroke: var(--cds-chart-reference); stroke-width: 2; stroke-dasharray: 5 3; }
+#lab .lk-chart .lk-lab-pt { fill: var(--lk-accent); fill-opacity: 0.45; stroke: var(--lk-accent); stroke-width: 1; }
+#lab .lk-chart .lk-lab-err { stroke: var(--lk-accent); stroke-opacity: 0.35; stroke-width: 1.5; }
+#lab details ul { margin: var(--cds-gap-xs) 0 0; padding-left: 1.2rem; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); line-height: 1.5; }
+#lab details li { margin-bottom: var(--cds-gap-xs); }
+#lab #lk-lab-table td.lk-left { white-space: normal; min-width: 10rem; }
+#lab #lk-lab-table td:not(.lk-left) { white-space: nowrap; }
 </style>
 </head>
 <body>
@@ -354,6 +379,64 @@ body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-fami
     <p class="lk-note" id="lk-ww" data-source="with_without" data-field="note">—</p>
     <h2 style="margin-top: var(--cds-gap-md)">Storyline</h2>
     <ul class="lk-notes" id="lk-story" data-source="spotlight_notes"></ul>
+  </section>
+
+  <section class="lk-card" id="lab">
+    <h2 id="lk-lab-title">Lineup lab</h2>
+    <p class="lk-note">Build a five and see how it projects: points per 100 possessions better than an average lineup, from each player’s value plus penalties for any job nobody on the floor covers. Tap a player once to require him, twice to leave him out, a third time to clear him. A fan-made model, not a forecast of the coach’s choices.</p>
+    <div class="lk-lab-chips" id="lk-lab-chips" role="group" aria-label="Pick players"></div>
+    <div class="lk-toggles"><button type="button" class="lk-reset" id="lk-lab-usual">Most-used five</button><button type="button" class="lk-reset" id="lk-lab-clear">Clear picks</button></div>
+    <p class="lk-note" id="lk-lab-picks">—</p>
+    <div class="lk-scores" id="lk-lab-best">
+      <div><div class="lk-label">Best match, per 100 possessions</div><div class="lk-big" id="lk-lab-proj">—</div><div class="lk-sub" id="lk-lab-names">—</div></div>
+      <div><div class="lk-label">Its rank</div><div class="lk-big" id="lk-lab-rank">—</div><div class="lk-sub" id="lk-lab-count">—</div></div>
+    </div>
+    <div class="lk-lab-jobs" id="lk-lab-jobs" aria-label="Jobs the best match covers"></div>
+    <div class="lk-tablewrap">
+      <table class="lk-table" id="lk-lab-table">
+        <thead><tr><th class="lk-left">Matching lineups</th><th>Projected</th><th>Rank</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <h3 class="lk-h3">If they played a whole game</h3>
+    <p class="lk-note">A what-if: the lineup plays all 48 minutes against an average team. The curve spreads the projected final margin by game-to-game swing (12 points) and by how far the projection may be off. The shaded part is a win.</p>
+    <div class="lk-scores" id="lk-lab-odds">
+      <div><div class="lk-label">Best match for your picks</div><div class="lk-big" id="lk-lab-wp1">—</div><div class="lk-sub" id="lk-lab-wm1">—</div></div>
+      <div><div class="lk-label">Most-used five (minutes, last 10 games)</div><div class="lk-big" id="lk-lab-wp2">—</div><div class="lk-sub" id="lk-lab-wm2">—</div></div>
+    </div>
+    <div class="lk-legend"><span><i class="lk-k-accent"></i>Best match for your picks</span><span><i class="lk-k-mute"></i>Most-used five</span></div>
+    <div class="lk-chartwrap"><svg class="lk-chart" id="lk-lab-curve" role="img" aria-label="Bell curves of whole-game margins for the best match and the most-used five"></svg></div>
+
+    <h3 class="lk-h3">If a player goes down</h3>
+    <p class="lk-note">Season odds when one player misses the team’s next games: his value comes off the team’s rating for those games, and the rest of the season is played out 1,000 times, as in Teams to watch.</p>
+    <div class="lk-lab-inj">
+      <select id="lk-lab-player" aria-label="Player who is out"></select>
+      <input type="range" id="lk-lab-games" min="0" max="60" step="1" value="10" aria-label="Games he misses">
+      <span class="lk-lab-games" id="lk-lab-gamesv">—</span>
+    </div>
+    <p class="lk-lab-text" id="lk-lab-inj-text">—</p>
+    <p class="lk-note" id="lk-lab-inj-base">—</p>
+    <div class="lk-legend"><span><i class="lk-k-accent"></i>Top-4 seed (home court)</span><span><i class="lk-k-mute"></i>Top-6 seed (no play-in)</span></div>
+    <div class="lk-chartwrap"><svg class="lk-chart" id="lk-lab-injchart" role="img" aria-label="Top-4 and top-6 seed odds by games missed"></svg></div>
+    <p class="lk-note">Across: games he misses, from the next game on. Up: share of simulated seasons. The dashed vertical line is the slider’s setting.</p>
+
+    <h3 class="lk-h3">How the projections are doing</h3>
+    <p class="lk-note" id="lk-lab-real-note">—</p>
+    <div class="lk-chartwrap"><svg class="lk-chart" id="lk-lab-realchart" role="img" aria-label="Projected against actual net rating for real lineups"></svg></div>
+    <p class="lk-note">Each dot is a lineup with 25+ possessions; bigger means more possessions. Across: projected net rating. Up: actual net rating, with its margin of error. On the dashed line the projection was exactly right.</p>
+
+    <details class="lk-details">
+      <summary>How the lineup lab works</summary>
+      <ul>
+        <li>Player value: Box Plus/Minus rebuilt from NBA.com box scores with Basketball-Reference’s BPM 2.0 coefficients, blended with last season’s BPM (a minute of last season counts half), then shifted so each team’s players add up to its net rating per 100 possessions. Checked against Basketball-Reference’s own values for the Lakers.</li>
+        <li>Rotation: the ten players with the most minutes in the team’s last 10 games who still play for it (3+ games).</li>
+        <li>Jobs and penalties per 100 possessions: three shooters (4+ threes per 36 minutes at 34%+, 20+ attempts), 1.5 for each one short; a handler (assist rate 18%+), 2.0; shot creation (summed usage 90 to 120), 0.1 per point under or 0.05 per point over; a defensive rebounder (20%+), 1.5; a rim protector (block rate 5%+), 1.5. The weights are judgment calls.</li>
+        <li>Whole-game odds: the projection times the team’s possessions per game, spread by game-to-game swing (12 points) and by up to 4 points per 100 the projection may be off; the chance of winning is the share of that curve above zero.</li>
+        <li>Player out: his value over a replacement-level player (−2.0), times his share of recent minutes, comes off the team’s rating for the games he misses. Chances from 1,000 simulated seasons carry about ±3 points of noise, so they are shown to the nearest 5%.</li>
+        <li>How the projections are doing: lineup results from NBA.com, pulled weekly on a PC for all 30 teams, from a cut date on; the projections are rebuilt from games before that date only, so the check is on games the model never saw. A lineup’s actual net rating has a margin of error of about 160 ÷ √possessions.</li>
+      </ul>
+    </details>
   </section>
 
   <section class="lk-card" id="around">
@@ -1650,6 +1733,250 @@ dash.calc('watch', {
     return rows;
   },
 });
+
+
+// ---- Lineup lab: player values, lineup projections, season odds without a player (Proposed model) ----
+// Player value = Box Plus/Minus rebuilt from the NBA.com box scores with Basketball-Reference's BPM 2.0
+// coefficients (basketball-reference.com/about/bpm2.html), blended with last season's BPM (a minute of last
+// season counts half), then shifted so each team's players add up to its net rating per 100 possessions.
+// Rates follow Basketball-Reference's glossary. Two steps the BPM 2.0 page does not spell out are set here and
+// were checked against Basketball-Reference's own Lakers values: points count LAB.PTS_SHOT less per true shot
+// attempt, and an unknown listed position counts as 3.0 in the 50-minute blend.
+const LAB = {
+  PTS_SHOT: 0.22, PRIOR_W: 0.5, REPL: -2.0, ROT: 10, RECENT: 10, MIN_GAMES: 3,
+  GAME_SD: 12, MODEL_SD: 4.0, SIMS: 1000, CURVE_SIMS: 400,
+  // Fit penalties per 100 possessions: shooters (4+ threes per 36 at 34%+, 20+ attempts), handler (AST% 18+),
+  // creation (summed usage under 90 or over 120), glass (DRB% 20+), rim (BLK% 5+)
+  SHOOTER_3PA36: 4, SHOOTER_PCT: 0.34, SHOOTER_MIN_ATT: 20, SHOOTERS_NEEDED: 3, PEN_SHOOTER: 1.5,
+  HANDLER_AST: 18, PEN_HANDLER: 2.0, USG_LO: 90, USG_HI: 120, PEN_USG_LO: 0.1, PEN_USG_HI: 0.05,
+  GLASS_DRB: 20, PEN_GLASS: 1.5, RIM_BLK: 5, PEN_RIM: 1.5,
+};
+const LAB_BPM = { pts: [0.860, 0.860], fg3m: [0.389, 0.389], ast: [0.580, 1.034], tov: [-0.964, -0.964], oreb: [0.613, 0.181],
+  dreb: [0.116, 0.181], stl: [1.369, 1.008], blk: [1.327, 0.703], pf: [-0.367, -0.367] };
+const LAB_FGA = [-0.560, -0.780];
+const LAB_K = ['min', 'pts', 'fgm', 'fga', 'fg3m', 'fg3a', 'ftm', 'fta', 'oreb', 'dreb', 'ast', 'stl', 'blk', 'tov', 'pf'];
+const labLerp = (c, x) => c[0] + (c[1] - c[0]) * (Math.min(5, Math.max(1, x)) - 1) / 4;
+const labRescale = (vals, mins) => {  // clamp to 1-5, then shift so the minutes-weighted mean is 3.0 (iterated because of the clamp)
+  let v = vals.slice();
+  const tot = mins.reduce((a, m) => a + m, 0);
+  for (let it = 0; it < 20 && tot > 0; it++) {
+    v = v.map((x) => Math.min(5, Math.max(1, x)));
+    const m = v.reduce((a, x, i) => a + x * mins[i], 0) / tot;
+    if (Math.abs(m - 3) < 1e-6) break;
+    v = v.map((x) => x + 3 - m);
+  }
+  return v.map((x) => Math.min(5, Math.max(1, x)));
+};
+
+// Every team's players from games before `before` (a date string; '9999' = all games).
+// Returns Map team -> { players: [...], net100, pace, games, last: [dates of the team's last games] }
+const labModel = (player_games_all, box_all, player_prior, before) => {
+  const num = (x) => { const v = Number(x); return Number.isFinite(v) ? v : 0; };
+  // Team totals, own and opponent, from team box scores paired by date and opponent
+  const box = box_all.filter((g) => g.date < before && isNum(g.pts) && isNum(g.fga) && isNum(g.mp));
+  const byKey = new Map(box.map((g) => [g.date + '|' + g.team, g]));
+  const T = new Map();
+  const pgTot = new Map();
+  const pgs = player_games_all.filter((g) => g.date < before && num(g.min) > 0);
+  for (const g of pgs) {
+    const k = g.date + '|' + g.team, s = pgTot.get(k) || { ast: 0, stl: 0, blk: 0 };
+    s.ast += num(g.ast); s.stl += num(g.stl); s.blk += num(g.blk); pgTot.set(k, s);
+  }
+  for (const g of box) {
+    const o = byKey.get(g.date + '|' + g.opp);
+    if (!o) continue;
+    const t = T.get(g.team) || { g: 0, dates: [] };
+    t.g++; t.dates.push(g.date);
+    for (const k of ['pts', 'fgm', 'fga', 'fg3m', 'fg3a', 'ftm', 'fta', 'oreb', 'dreb', 'tov', 'pf', 'mp']) {
+      t[k] = (t[k] || 0) + num(g[k]); t['o_' + k] = (t['o_' + k] || 0) + num(o[k]);
+    }
+    const a = pgTot.get(g.date + '|' + g.team) || { ast: 0, stl: 0, blk: 0 };
+    for (const k of ['ast', 'stl', 'blk']) t[k] = (t[k] || 0) + a[k];
+    T.set(g.team, t);
+  }
+  let lgPts = 0, lgTsa = 0;
+  T.forEach((t) => {
+    const half = (p, q) => {
+      const orb = t[p + 'oreb'] + t[q + 'dreb'] ? t[p + 'oreb'] / (t[p + 'oreb'] + t[q + 'dreb']) : 0;
+      return t[p + 'fga'] + 0.4 * t[p + 'fta'] - 1.07 * orb * (t[p + 'fga'] - t[p + 'fgm']) + t[p + 'tov'];
+    };
+    t.poss = 0.5 * (half('', 'o_') + half('o_', ''));
+    t.net100 = t.poss ? 100 * (t.pts - t.o_pts) / t.poss : 0;
+    t.tsa = t.fga + 0.44 * t.fta;
+    t.pptsa = t.tsa ? t.pts / t.tsa : 0;
+    lgPts += t.pts; lgTsa += t.tsa;
+  });
+  // Last season's BPM and minutes, by name key
+  const prior = new Map();
+  for (const r of player_prior) if (r.season === '2025-26' && num(r.mp) > 0 && isNum(r.bpm)) prior.set(startKey(r.player), { mp: num(r.mp), bpm: Number(r.bpm) });
+  // Player season totals per team; a traded player has a row with each team. Last team = team of his latest game.
+  const P = new Map(), lastTeam = new Map();
+  for (const g of pgs) {
+    if (!T.has(g.team)) continue;
+    const key = startKey(g.player), k = g.team + '|' + key;
+    const p = P.get(k) || { team: g.team, player: g.player, key, id: g.player_id || '', g: 0, dates: [] };
+    p.g++; p.dates.push(g.date); if (g.player_id) p.id = g.player_id;
+    for (const s of LAB_K) p[s] = (p[s] || 0) + num(g[s]);
+    P.set(k, p);
+    const lt = lastTeam.get(key);
+    if (!lt || g.date >= lt.date) lastTeam.set(key, { date: g.date, team: g.team });
+  }
+  const out = new Map();
+  T.forEach((t, team) => {
+    const rows = [...P.values()].filter((p) => p.team === team && p.min > 0);
+    if (!rows.length || !t.mp) return;
+    const tm5 = t.mp / 5, thrLine = t.pptsa - 0.33, thrTeam = t.pts - t.tsa * thrLine;
+    const per = rows.map((p) => {
+      const on = p.min / tm5, poss = t.poss * on;
+      const share = (s) => (t[s] * on ? p[s] / (t[s] * on) : 0);
+      const trb = (t.oreb + t.dreb) * on ? (p.oreb + p.dreb) / ((t.oreb + t.dreb) * on) : 0;
+      const tsa = p.fga + 0.44 * p.fta, thr = p.pts - tsa * thrLine;
+      const posRaw = 2.130 + 8.668 * trb - 2.486 * share('stl') + 0.992 * share('pf') - 3.536 * share('ast') + 1.667 * share('blk');
+      const roleRaw = 6.00 - 6.642 * share('ast') - 8.544 * (thrTeam * on ? thr / (thrTeam * on) : 0);
+      return { p, poss, posRaw, roleRaw };
+    });
+    const mins = per.map((x) => x.p.min);
+    const pos = labRescale(per.map((x) => (x.posRaw * x.p.min + 3.0 * 50) / (x.p.min + 50)), mins);
+    const role = labRescale(per.map((x) => (x.roleRaw * x.p.min + 4.0 * 50) / (x.p.min + 50)), mins);
+    const raw = per.map((x, i) => {
+      const s = (k) => (x.poss ? 100 * x.p[k] / x.poss : 0), ps = pos[i], rl = role[i];
+      const ptsAdj = s('pts') - LAB.PTS_SHOT * (s('fga') + 0.44 * s('fta'));
+      let b = 0;
+      for (const k of Object.keys(LAB_BPM)) b += labLerp(LAB_BPM[k], ps) * (k === 'pts' ? ptsAdj : s(k));
+      const fc = labLerp(LAB_FGA, rl);
+      b += fc * s('fga') + 0.44 * fc * s('fta');
+      b += ps < 3 ? (3 - ps) * (-0.818 / 2) : 0;
+      b += (3 - rl) * (-2.774 / 2);
+      return b;
+    });
+    // Team adjustment: the minutes-weighted sum equals the team's net rating per 100
+    const wsum = raw.reduce((a, b, i) => a + b * mins[i] / tm5, 0);
+    const bpm = raw.map((b) => b + (t.net100 - wsum) / 5);
+    // Blend with last season, then shift again so the team adds up to its net rating
+    const blend = per.map((x, i) => {
+      const pr = prior.get(x.p.key), w = pr ? LAB.PRIOR_W * pr.mp : 0;
+      return pr ? (bpm[i] * x.p.min + pr.bpm * w) / (x.p.min + w) : bpm[i];
+    });
+    const shift = (t.net100 - blend.reduce((a, b, i) => a + b * mins[i] / tm5, 0)) / 5;
+    const teamDates = [...new Set(t.dates)].sort();
+    const recent = new Set(teamDates.slice(-LAB.RECENT));
+    const players = per.map((x, i) => {
+      const p = x.p, mp = p.min, pr = prior.get(p.key);
+      const astDen = (mp / tm5) * t.fgm - p.fgm;
+      return {
+        team, player: p.player, key: p.key, id: p.id, g: p.g, min: mp, mpg: mp / p.g,
+        recent_min: 0, current: (lastTeam.get(p.key) || {}).team === team,
+        bpm: bpm[i], prior_bpm: pr ? pr.bpm : null, prior_mp: pr ? pr.mp : null, talent: blend[i] + shift, pos: pos[i], role: role[i],
+        tpa36: 36 * p.fg3a / mp, fg3a: p.fg3a, tp_pct: p.fg3a ? p.fg3m / p.fg3a : 0,
+        ast_pct: astDen > 0 ? 100 * p.ast / astDen : 0,
+        drb_pct: 100 * (p.dreb * tm5) / (mp * (t.dreb + t.o_oreb)),
+        blk_pct: 100 * (p.blk * tm5) / (mp * (t.o_fga - t.o_fg3a)),
+        usg_pct: 100 * ((p.fga + 0.44 * p.fta + p.tov) * tm5) / (mp * (t.fga + 0.44 * t.fta + t.tov)),
+      };
+    });
+    // Minutes in the team's last LAB.RECENT games, from the player lines
+    const rk = new Map(players.map((pl) => [pl.key, pl]));
+    for (const g of pgs) if (g.team === team && recent.has(g.date)) { const pl = rk.get(startKey(g.player)); if (pl) pl.recent_min += num(g.min); }
+    for (const pl of players) {
+      pl.shooter = pl.tpa36 >= LAB.SHOOTER_3PA36 && pl.tp_pct >= LAB.SHOOTER_PCT && pl.fg3a >= LAB.SHOOTER_MIN_ATT;
+      pl.handler = pl.ast_pct >= LAB.HANDLER_AST; pl.glass = pl.drb_pct >= LAB.GLASS_DRB; pl.rim = pl.blk_pct >= LAB.RIM_BLK;
+    }
+    out.set(team, { players, net100: t.net100, pace: t.poss / t.g, games: t.g, recent: recent.size, lg_pptsa: lgTsa ? lgPts / lgTsa : 0 });
+  });
+  return out;
+};
+
+// One lineup's projection per 100 possessions: summed values plus fit penalties
+const labScore = (five) => {
+  const shooters = five.filter((p) => p.shooter).length, usg = five.reduce((a, p) => a + p.usg_pct, 0);
+  const fit = {
+    shooting: -LAB.PEN_SHOOTER * Math.max(0, LAB.SHOOTERS_NEEDED - shooters),
+    handler: five.some((p) => p.handler) ? 0 : -LAB.PEN_HANDLER,
+    creation: usg < LAB.USG_LO ? -LAB.PEN_USG_LO * (LAB.USG_LO - usg) : usg > LAB.USG_HI ? -LAB.PEN_USG_HI * (usg - LAB.USG_HI) : 0,
+    glass: five.some((p) => p.glass) ? 0 : -LAB.PEN_GLASS,
+    rim: five.some((p) => p.rim) ? 0 : -LAB.PEN_RIM,
+  };
+  const talent = five.reduce((a, p) => a + p.talent, 0);
+  const fitSum = Object.values(fit).reduce((a, v) => a + v, 0);
+  return { talent, fit, fitSum, projection: talent + fitSum, shooters, usg };
+};
+// The rotation: current players with LAB.MIN_GAMES+ games for the team, the LAB.ROT most minutes over its last games
+const labRotation = (team) => (team ? team.players.filter((p) => p.current && p.g >= LAB.MIN_GAMES && p.recent_min > 0)
+  .sort((a, b) => b.recent_min - a.recent_min).slice(0, LAB.ROT) : []);
+const labLineups = (rot) => {
+  const out = [], n = rot.length;
+  for (let a = 0; a < n; a++) for (let b = a + 1; b < n; b++) for (let c = b + 1; c < n; c++) for (let d = c + 1; d < n; d++) for (let e = d + 1; e < n; e++) {
+    const five = [rot[a], rot[b], rot[c], rot[d], rot[e]];
+    out.push({ five, keys: five.map((p) => p.key), ...labScore(five) });
+  }
+  out.sort((x, y) => y.projection - x.projection);
+  out.forEach((l, i) => { l.rank = i + 1; });
+  return out;
+};
+
+dash.calc('lab', {
+  inputs: ['player_games_all', 'box_all', 'player_prior'],
+  title: 'Lineup lab: player values and rates for every team',
+  description: 'Box Plus/Minus rebuilt from NBA.com box scores (BPM 2.0 coefficients), blended with last season’s BPM (a minute of last season counts half) and shifted so each team adds up to its net rating per 100 possessions; AST%, DRB%, BLK%, USG% per Basketball-Reference’s glossary; minutes over each team’s last 10 games.',
+  fn: (player_games_all, box_all, player_prior) => {
+    const m = labModel(player_games_all, box_all, player_prior, '9999');
+    const rows = [];
+    m.forEach((t, team) => t.players.forEach((p) => rows.push({ ...p, net100: t.net100, pace: t.pace, team_games: t.games })));
+    return rows;
+  },
+});
+
+// Season odds, prepared once per data load the same way as the Teams to watch table (default settings)
+dash.calc('lab_season', {
+  inputs: ['schedule', 'teams', 'player_games_all', 'player_prior'],
+  title: 'Lineup lab: season simulation set-up',
+  description: 'Ratings, their uncertainty and the rest of the schedule, as in Teams to watch; used by the injury slider.',
+  fn: (schedule, teams, player_games_all, player_prior) => {
+    const ids = teams.map((t) => t.team), n = ids.length;
+    const played = schedule.filter((g) => g.played);
+    if (!played.length) return [];
+    const fit = watchFit(played, ids, startRatings(ids, player_games_all, startValues(player_prior), '9999'));
+    const ix = fit.ix;
+    const W = new Array(n).fill(0);
+    for (const g of played) { const h = ix.get(g.home), a = ix.get(g.away); if (h === undefined || a === undefined) continue; if (g.home_pts > g.away_pts) W[h]++; else W[a]++; }
+    const rest = schedule.filter((g) => !g.played && ix.has(g.home) && ix.has(g.away)).map((g) => [ix.get(g.home), ix.get(g.away), wHca(g) + wRest(g)]);
+    const known = new Array(n).fill(0);
+    for (const g of schedule) { const h = ix.get(g.home), a = ix.get(g.away); if (h !== undefined && a !== undefined) { known[h]++; known[a]++; } }
+    const filler = known.map((k) => Math.max(0, 82 - k));
+    const chol = wCholesky(fit.inv.map((row) => row.map((v) => v * W_SIGMA * W_SIGMA)));
+    const confs = ['East', 'West'].map((c) => ids.map((t, i) => [t, i]).filter(([t]) => CONF[t] === c).map(([, i]) => i));
+    return [{ ids, ix, r: fit.r, chol, W, rest, filler, confs }];
+  },
+});
+// k of the focus team's remaining games (in date order, then the not-yet-scheduled ones) played v points weaker.
+// The same random numbers for every k and v, so the odds move only because of the change.
+const labSim = (S, f, v, k, sims) => {
+  const { r, chol, W, rest, filler, confs } = S, n = r.length;
+  const rnd = wRng(20261211), z = new Array(n), draw = new Array(n), wins = new Array(n);
+  const conf = confs.find((l) => l.includes(f)) || [];
+  let t1 = 0, t4 = 0, t6 = 0, t10 = 0, ws = 0;
+  for (let s = 0; s < sims; s++) {
+    for (let i = 0; i < n; i++) z[i] = wNormal(rnd);
+    for (let i = 0; i < n; i++) { let x = r[i]; for (let j = 0; j <= i; j++) x += chol[i][j] * z[j]; draw[i] = x; wins[i] = W[i]; }
+    let seen = 0;
+    for (const [h, a, ctx] of rest) {
+      let m = draw[h] - draw[a] + ctx;
+      if (h === f || a === f) { if (seen < k) m += h === f ? -v : v; seen++; }
+      if (rnd() < wPhi(m / W_SIGMA)) wins[h]++; else wins[a]++;
+    }
+    for (let i = 0; i < n; i++) for (let j = 0; j < filler[i]; j++) {
+      let m = draw[i] + (j % 2 ? -W_HCA : W_HCA);
+      if (i === f) { if (seen < k) m -= v; seen++; }
+      if (rnd() < wPhi(m / W_SIGMA)) wins[i]++;
+    }
+    const order = conf.map((i) => [i, wins[i] + rnd() * 0.5]).sort((x, y) => y[1] - x[1]).map(([i]) => i);
+    const seed = order.indexOf(f);
+    if (seed === 0) t1++; if (seed >= 0 && seed < 4) t4++; if (seed >= 0 && seed < 6) t6++; if (seed >= 0 && seed < 10) t10++;
+    ws += wins[f];
+  }
+  return { top1: t1 / sims, top4: t4 / sims, top6: t6 / sims, top10: t10 / sims, wins: ws / sims };
+};
+const labGamesLeft = (S, f) => S.rest.filter(([h, a]) => h === f || a === f).length + S.filler[f];
 
 dash.calc('tonight', {
   inputs: ['schedule', 'teams', 'player_games_all', 'player_prior'],
@@ -3399,11 +3726,351 @@ const renderSources = () => {
       const mk = dash.data('markets'), last = mk.status === 'ok' ? mk.data.map((r) => r.read_at).filter(Boolean).sort().pop() : null;
       u.textContent = last ? ' Last read ' + fmt(last.replace(/Z$/, ':00Z')) + '.' : ' No lines yet: the first arrive with the odds job’s first read.';
     }
+    else if (s.id === 'lineups') {
+      const m = labCache.manifest;
+      u.textContent = m && m.pulled ? ' Pulled ' + fmt(m.pulled) + ': games from ' + wShort(new Date(m.cut + 'T00:00:00Z')) + ' on, ' + Object.keys(m.teams || {}).length + (Object.keys(m.teams || {}).length === 1 ? ' team.' : ' teams.') : ' None on file yet: they arrive with the weekly lineup pull.';
+    }
     else if (s.nba) u.textContent = window.NBA_MANIFEST ? ' Updated ' + fmt(window.NBA_MANIFEST.updated) + '.' : ' Not on file yet: arrives with the first NBA.com data run.';
     else u.textContent = s.updated ? ' Updated ' + fmt(s.updated) + '.' : '';
     li.append(a, d, u); return li;
   }));
 };
+
+// ---- Lineup lab: drawing ----
+const labCache = { lineups: new Map(), sims: new Map(), curves: new Map(), real: new Map(), manifest: undefined, dataRef: null };
+const labSplit = (v) => (v ? String(v).split('~').filter(Boolean) : []);
+const labSign = (v) => (v >= 0 ? '+' : '−') + Math.abs(v).toFixed(1);
+const labPhi = (z) => { const t = 1 / (1 + 0.2316419 * Math.abs(z)), d = 0.3989423 * Math.exp(-z * z / 2); const p = d * t * (0.3193815 + t * (-0.3565638 + t * (1.781478 + t * (-1.821256 + t * 1.330274)))); return z > 0 ? 1 - p : p; };
+const labShort = (p) => p.player.split(' ').slice(1).join(' ') || p.player;
+const labNames = (five) => five.map(labShort).join(' · ');
+const labJobs = [['shooting', 'Shooting'], ['handler', 'Handler'], ['creation', 'Creation'], ['glass', 'Glass'], ['rim', 'Rim']];
+const labMissing = (l) => labJobs.filter(([k]) => l.fit[k] < 0).map(([, n]) => n.toLowerCase()).join(', ') || 'none';
+let labGamesLive = null;  // the slider's value while it is being dragged (written to the address on release)
+
+function labTeam(F) {
+  const d = dash.data('lab');
+  if (d.status !== 'ok') return null;
+  if (labCache.dataRef !== d.data) { labCache.dataRef = d.data; labCache.lineups.clear(); labCache.sims.clear(); labCache.curves.clear(); labCache.real.clear(); labCache.manifest = undefined; }
+  const players = d.data.filter((r) => r.team === F);
+  if (!players.length) return null;
+  const rot = labRotation({ players });
+  if (!labCache.lineups.has(F)) labCache.lineups.set(F, rot.length >= 5 ? labLineups(rot) : []);
+  return { players, rot, lineups: labCache.lineups.get(F), pace: players[0].pace, net100: players[0].net100 };
+}
+
+function renderLab() {
+  const sec = document.getElementById('lab');
+  if (!sec) return;
+  const p = P(), F = p.focus;
+  const teams = dash.data('teams'), tRow = teams.status === 'ok' ? teams.data.find((t) => t.team === F) : null;
+  document.getElementById('lk-lab-title').textContent = 'Lineup lab: ' + (tRow ? tRow.full_name : F);
+  const T = labTeam(F);
+  const chips = document.getElementById('lk-lab-chips');
+  if (!T || T.rot.length < 5) {
+    chips.replaceChildren(Object.assign(document.createElement('p'), { className: 'lk-note', textContent: dash.data('lab').status === 'error' ? 'The lineup lab could not load its data.' : dash.data('lab').status === 'loading' ? 'Loading…' : 'Not enough games on file for this team yet.' }));
+    return;
+  }
+  const keys = new Set(T.rot.map((r) => r.key));
+  const need = labSplit(p.lab_in).filter((k) => keys.has(k)), out = labSplit(p.lab_out).filter((k) => keys.has(k));
+  // Chips
+  chips.replaceChildren(...T.rot.map((r) => {
+    const st = need.includes(r.key) ? 'in' : out.includes(r.key) ? 'out' : 'any';
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'lk-lab-chip'; b.dataset.state = st;
+    b.setAttribute('aria-label', r.player + ': ' + (st === 'in' ? 'must play' : st === 'out' ? 'left out' : 'either way'));
+    b.textContent = (st === 'in' ? '✓ ' : st === 'out' ? '✕ ' : '') + r.player;
+    b.addEventListener('click', () => {
+      const n2 = need.filter((k) => k !== r.key), o2 = out.filter((k) => k !== r.key);
+      if (st === 'any') n2.push(r.key); else if (st === 'in') o2.push(r.key);
+      dash.setParams({ lab_in: n2.join('~') || null, lab_out: o2.join('~') || null });
+    });
+    return b;
+  }));
+  const nameOf = (k) => { const r = T.rot.find((x) => x.key === k); return r ? r.player : k; };
+  document.getElementById('lk-lab-picks').textContent = 'Must play: ' + (need.length ? need.map(nameOf).join(', ') : 'anyone') + '. Left out: ' + (out.length ? out.map(nameOf).join(', ') : 'nobody') + '.';
+  // Matches
+  const match = T.lineups.filter((l) => need.every((k) => l.keys.includes(k)) && !out.some((k) => l.keys.includes(k)));
+  const best = match[0] || null;
+  const usualKeys = T.rot.slice().sort((a, b) => b.recent_min - a.recent_min).slice(0, 5).map((r) => r.key);
+  const usual = T.lineups.find((l) => usualKeys.every((k) => l.keys.includes(k))) || null;
+  document.getElementById('lk-lab-proj').textContent = best ? labSign(best.projection) : '—';
+  document.getElementById('lk-lab-names').textContent = best ? labNames(best.five) : (need.length > 5 ? 'More than five players are required.' : 'No lineup matches these picks.');
+  document.getElementById('lk-lab-rank').textContent = best ? '#' + best.rank : '—';
+  document.getElementById('lk-lab-count').textContent = 'of ' + T.lineups.length + ' possible fives; ' + match.length + ' match your picks' + (best && best.rank > 1 ? '; ' + (T.lineups[0].projection - best.projection).toFixed(1) + ' behind the top one' : '');
+  // Jobs of the best match
+  const jobs = document.getElementById('lk-lab-jobs');
+  jobs.replaceChildren(...(best ? labJobs.map(([k, n]) => {
+    const s = document.createElement('span'); s.className = 'lk-lab-job';
+    const ok = best.fit[k] === 0; s.dataset.ok = ok ? '1' : '0';
+    s.textContent = (ok ? '✓ ' : '✕ ') + n + (ok ? '' : ' ' + best.fit[k].toFixed(1));
+    return s;
+  }) : []));
+  // Table: the five best matches
+  const tb = document.querySelector('#lk-lab-table tbody');
+  tb.replaceChildren(...match.slice(0, 5).map((l) => {
+    const tr = document.createElement('tr');
+    const td = cell(tr, labNames(l.five), 'lk-left');
+    const miss = labMissing(l);
+    if (miss !== 'none') { const s2 = document.createElement('div'); s2.className = 'lk-sub'; s2.textContent = 'Missing: ' + miss; td.appendChild(s2); }
+    cell(tr, labSign(l.projection), 'lk-strong'); cell(tr, '#' + l.rank);
+    return tr;
+  }));
+  if (!match.length) { const tr = document.createElement('tr'); const td = cell(tr, 'No lineup matches these picks.', 'lk-left'); td.colSpan = 3; tb.appendChild(tr); }
+  // Whole-game odds
+  const k = T.pace / 100, sd = Math.sqrt(LAB.GAME_SD ** 2 + (LAB.MODEL_SD * k) ** 2);
+  const odds = (l) => (l ? { m: l.projection * k, p: labPhi(l.projection * k / sd) } : null);
+  const o1 = odds(best), o2 = odds(usual);
+  document.getElementById('lk-lab-wp1').textContent = o1 ? Math.round(o1.p * 100) + '%' : '—';
+  document.getElementById('lk-lab-wm1').textContent = o1 ? 'of games won; average margin ' + labSign(o1.m) : '—';
+  document.getElementById('lk-lab-wp2').textContent = o2 ? Math.round(o2.p * 100) + '%' : '—';
+  document.getElementById('lk-lab-wm2').textContent = o2 ? labNames(usual.five) + '; average margin ' + labSign(o2.m) : '—';
+  labCurve(document.getElementById('lk-lab-curve'), o1, o2, sd);
+  labInjury(T, F);
+  labReality(T, F);
+}
+
+function labCurve(svg, o1, o2, sd) {
+  const list = [o1, o2].filter(Boolean);
+  if (!list.length) return wEmpty(svg, 'No lineup to show');
+  const wrap = svg.parentNode, W = Math.max(280, wrap.clientWidth), H = 170, padL = 8, padR = 8, padT = 8, axisH = 22;
+  const lo = Math.min(-5, ...list.map((o) => o.m - 3 * sd)), hi = Math.max(5, ...list.map((o) => o.m + 3 * sd));
+  const X = (v) => padL + (v - lo) / (hi - lo) * (W - padL - padR);
+  const dens = (o, v) => Math.exp(-((v - o.m) ** 2) / (2 * sd * sd)) / (sd * Math.sqrt(2 * Math.PI));
+  const top = Math.max(...list.map((o) => dens(o, o.m))) * 1.08;
+  const Y = (v) => H - axisH - v / top * (H - axisH - padT);
+  svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.setAttribute('width', W); svg.setAttribute('height', H);
+  svg.replaceChildren();
+  const steps = 160, xs = Array.from({ length: steps + 1 }, (_, i) => lo + (hi - lo) * i / steps);
+  for (let t = Math.ceil(lo / 10) * 10; t <= hi; t += 10) {
+    wEl(svg, 'line', { class: t === 0 ? 'lk-ref' : 'lk-grid', x1: X(t), x2: X(t), y1: padT, y2: H - axisH });
+    wEl(svg, 'text', { x: X(t), y: H - axisH + 15, 'text-anchor': 'middle' }, t > 0 ? '+' + t : String(t));
+  }
+  wEl(svg, 'line', { class: 'lk-zero', x1: padL, x2: W - padR, y1: H - axisH, y2: H - axisH });
+  if (o1) {
+    const win = xs.filter((v) => v >= 0);
+    wEl(svg, 'path', { class: 'lk-lab-area', d: 'M' + X(0) + ',' + Y(0) + win.map((v) => 'L' + X(v) + ',' + Y(dens(o1, v))).join('') + 'L' + X(hi) + ',' + Y(0) + 'Z' });
+  }
+  if (o2) wEl(svg, 'polyline', { class: 'lk-lab-curve2', points: xs.map((v) => X(v) + ',' + Y(dens(o2, v))).join(' ') });
+  if (o1) wEl(svg, 'polyline', { class: 'lk-line lk-f', points: xs.map((v) => X(v) + ',' + Y(dens(o1, v))).join(' ') });
+  const cross = wEl(svg, 'line', { class: 'lk-cross', x1: 0, x2: 0, y1: padT, y2: H - axisH, visibility: 'hidden' });
+  const ticks = []; for (let t = Math.ceil(lo); t <= hi; t++) ticks.push(t);
+  const tip = wTip(wrap);
+  wInteract(svg, ticks.length, ticks.indexOf(0), (i) => {
+    const t = ticks[i];
+    cross.setAttribute('x1', X(t)); cross.setAttribute('x2', X(t)); cross.setAttribute('visibility', 'visible');
+    const pAbove = (o) => 1 - labPhi((t - o.m) / sd);
+    const head = t > 0 ? 'Win by ' + t + '+ points' : t === 0 ? 'Win' : 'Win, or lose by under ' + -t;
+    tip.show(X(t), (H - axisH) / 2, head, [o1 && { value: Math.round(pAbove(o1) * 100) + '%', label: 'best match', key: 'accent' },
+      o2 && { value: Math.round(pAbove(o2) * 100) + '%', label: 'most-used five', key: 'mute' }].filter(Boolean));
+  }, () => { cross.setAttribute('visibility', 'hidden'); tip.hide(); }, (e) => {
+    const r = svg.getBoundingClientRect(), x = (e.clientX - r.left) * W / r.width;
+    const v = lo + (x - padL) / (W - padL - padR) * (hi - lo), i = ticks.indexOf(Math.round(v));
+    return i >= 0 ? i : null;
+  });
+}
+
+function labInjury(T, F) {
+  const S0 = dash.data('lab_season'), sel = document.getElementById('lk-lab-player'), rng = document.getElementById('lk-lab-games');
+  const txt = document.getElementById('lk-lab-inj-text'), base = document.getElementById('lk-lab-inj-base'), svg = document.getElementById('lk-lab-injchart');
+  if (S0.status !== 'ok' || !S0.data.length) { txt.textContent = S0.status === 'loading' ? 'Loading…' : 'Season odds are not available yet.'; base.textContent = ''; return wEmpty(svg, 'No season to simulate yet'); }
+  const S = S0.data[0], f = S.ix.get(F);
+  if (f === undefined) { txt.textContent = 'This team is not in the schedule.'; return wEmpty(svg, '—'); }
+  const left = labGamesLeft(S, f);
+  // Each player's value per game: (value over replacement) x share of recent minutes x possessions per game / 100
+  const recentTot = T.players.reduce((a, r) => a + r.recent_min, 0) || 1;
+  const val = (r) => (r.talent - LAB.REPL) * (5 * r.recent_min / recentTot) * T.pace / 100;
+  const p = P();
+  const choices = T.rot.slice().sort((a, b) => val(b) - val(a));
+  const pick = choices.find((r) => r.key === p.lab_hurt) || choices[0];
+  if (sel.dataset.team !== F || sel.options.length !== choices.length) {
+    sel.replaceChildren(...choices.map((r) => { const o = document.createElement('option'); o.value = r.key; o.textContent = r.player; return o; }));
+    sel.dataset.team = F;
+  }
+  if (document.activeElement !== sel) sel.value = pick.key;
+  rng.max = String(left);
+  const g = Math.min(left, labGamesLive !== null ? labGamesLive : Number.isFinite(Number(p.lab_games)) && p.lab_games !== undefined ? Number(p.lab_games) : Math.min(10, left));
+  if (document.activeElement !== rng) rng.value = String(g);
+  document.getElementById('lk-lab-gamesv').textContent = g + ' of ' + left + ' games';
+  const v = val(pick);
+  const simAt = (kk, sims) => {
+    const key = F + '|' + pick.key + '|' + kk + '|' + sims;
+    if (!labCache.sims.has(key)) labCache.sims.set(key, labSim(S, f, v, kk, sims));
+    return labCache.sims.get(key);
+  };
+  const now = simAt(g, LAB.SIMS), healthy = simAt(0, LAB.SIMS);
+  const weeks = (g / 3.5).toFixed(g / 3.5 < 10 ? 1 : 0);
+  txt.replaceChildren(document.createTextNode('Without ' + pick.player + ' (worth ' + v.toFixed(1) + ' points a game) for ' + g + ' games, about ' + weeks + ' weeks: top-4 seed '),
+    Object.assign(document.createElement('b'), { textContent: wPct(now.top4) }), document.createTextNode(', top 6 '),
+    Object.assign(document.createElement('b'), { textContent: wPct(now.top6) }), document.createTextNode(', top 10 '),
+    Object.assign(document.createElement('b'), { textContent: wPct(now.top10) }), document.createTextNode(', about '),
+    Object.assign(document.createElement('b'), { textContent: now.wins.toFixed(1) }), document.createTextNode(' wins.'));
+  base.textContent = 'With everyone available: top 4 ' + wPct(healthy.top4) + ', top 6 ' + wPct(healthy.top6) + ', top 10 ' + wPct(healthy.top10) + ', about ' + healthy.wins.toFixed(1) + ' wins.';
+  // Curve over games missed (fewer simulations per point; cached per player)
+  const ck = F + '|' + pick.key;
+  if (!labCache.curves.has(ck)) {
+    const step = Math.max(1, Math.ceil(left / 12)), pts = [];
+    for (let kk = 0; kk < left; kk += step) pts.push(kk);
+    pts.push(left);
+    labCache.curves.set(ck, pts.map((kk) => ({ k: kk, ...labSim(S, f, v, kk, LAB.CURVE_SIMS) })));
+  }
+  labInjChart(svg, labCache.curves.get(ck), g, left);
+}
+
+function labInjChart(svg, pts, g, left) {
+  const wrap = svg.parentNode, W = Math.max(280, wrap.clientWidth), H = 190, gut = 40, padR = 10, padT = 8, axisH = 22;
+  const X = (v) => gut + v / Math.max(1, left) * (W - gut - padR), Y = (v) => padT + (1 - v) * (H - axisH - padT);
+  svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.setAttribute('width', W); svg.setAttribute('height', H);
+  svg.replaceChildren();
+  for (const t of [0, 0.25, 0.5, 0.75, 1]) {
+    wEl(svg, 'line', { class: 'lk-grid', x1: gut, x2: W - padR, y1: Y(t), y2: Y(t) });
+    wEl(svg, 'text', { x: gut - 6, y: Y(t) + 4, 'text-anchor': 'end' }, Math.round(t * 100) + '%');
+  }
+  const step = Math.max(5, Math.ceil(left / 6 / 5) * 5);
+  for (let t = 0; t <= left; t += step) wEl(svg, 'text', { x: X(t), y: H - axisH + 15, 'text-anchor': 'middle' }, t);
+  wEl(svg, 'polyline', { class: 'lk-lab-curve2', points: pts.map((q) => X(q.k) + ',' + Y(q.top6)).join(' ') });
+  wEl(svg, 'polyline', { class: 'lk-line lk-f', points: pts.map((q) => X(q.k) + ',' + Y(q.top4)).join(' ') });
+  wEl(svg, 'line', { class: 'lk-ref', x1: X(g), x2: X(g), y1: padT, y2: H - axisH });
+  const cross = wEl(svg, 'line', { class: 'lk-cross', x1: 0, x2: 0, y1: padT, y2: H - axisH, visibility: 'hidden' });
+  const tip = wTip(wrap);
+  wInteract(svg, pts.length, 0, (i) => {
+    const q = pts[i];
+    cross.setAttribute('x1', X(q.k)); cross.setAttribute('x2', X(q.k)); cross.setAttribute('visibility', 'visible');
+    tip.show(X(q.k), Y(q.top4), q.k + ' games out', [{ value: wPct(q.top4), label: 'top-4 seed', key: 'accent' }, { value: wPct(q.top6), label: 'top-6 seed', key: 'mute' }, { value: q.wins.toFixed(1), label: 'wins' }]);
+  }, () => { cross.setAttribute('visibility', 'hidden'); tip.hide(); }, (e) => {
+    const r = svg.getBoundingClientRect(), x = (e.clientX - r.left) * W / r.width;
+    if (x < gut - 4) return null;
+    let bi = 0; pts.forEach((q, i) => { if (Math.abs(X(q.k) - x) < Math.abs(X(pts[bi].k) - x)) bi = i; });
+    return bi;
+  });
+}
+
+// Real lineup results: data/lineups/ (written weekly on the PC by tools/nba/lineup_fit/pull_lineups.py --all-teams)
+async function labLoadManifest() {
+  if (labCache.manifest !== undefined) return labCache.manifest;
+  labCache.manifest = null;
+  try { const r = await fetch('data/lineups/manifest.json', { cache: 'no-cache' }); labCache.manifest = r.ok ? await r.json() : null; } catch (e) { labCache.manifest = null; }
+  renderSources();
+  return labCache.manifest;
+}
+function labReality(T, F) {
+  const note = document.getElementById('lk-lab-real-note'), svg = document.getElementById('lk-lab-realchart');
+  const M = labCache.manifest;
+  if (M === undefined) { note.textContent = 'Loading…'; labLoadManifest().then(() => renderLab()); return wEmpty(svg, 'Loading…'); }
+  if (!M || !M.teams || !M.teams[F]) { note.textContent = 'Real lineup results arrive with the weekly lineup pull from NBA.com; none are on file for this team yet.'; return wEmpty(svg, 'No lineup results on file yet'); }
+  const key = F + '|' + M.cut + '|' + M.pulled;
+  const R = labCache.real.get(key);
+  if (!R) {
+    labCache.real.set(key, 'loading');
+    fetch('data/lineups/' + M.teams[F], { cache: 'no-cache' }).then((r) => (r.ok ? r.text() : Promise.reject(new Error('HTTP ' + r.status)))).then((text) => {
+      labCache.real.set(key, labScoreReality(d3.csvParse(text), F, M.cut));
+      renderLab();
+    }).catch(() => { labCache.real.set(key, 'error'); renderLab(); });
+    note.textContent = 'Loading…'; return wEmpty(svg, 'Loading…');
+  }
+  if (R === 'loading') { note.textContent = 'Loading…'; return; }
+  if (R === 'error') { note.textContent = 'The lineup results for this team could not be loaded.'; return wEmpty(svg, '—'); }
+  const cutTxt = wShort(new Date(M.cut + 'T00:00:00Z'));
+  if (R.used.length < 5) {
+    note.textContent = 'Games from ' + cutTxt + ' on, which the projections never saw: ' + R.used.length + ' lineup' + (R.used.length === 1 ? '' : 's') + ' with 25+ possessions so far (' + R.matchedPoss + ' of ' + R.totalPoss + ' possessions in lineups the model can score). The check needs at least 5; it fills in as games are played.';
+  } else {
+    note.textContent = 'Games from ' + cutTxt + ' on, which the projections never saw. On the ' + R.used.length + ' lineups with 25+ possessions, projected and actual net ratings correlate at ' + R.r.toFixed(2) + '. A perfect model would typically show ' + R.rPerfect.toFixed(2) + ' with this little data; a model with no skill gets this high by chance in ' + Math.round(R.pNoSkill * 100) + '% of runs. Average miss: ' + labSign(R.bias) + ' per 100 (± ' + R.biasSe.toFixed(1) + ' by chance alone).';
+  }
+  labRealChart(svg, R.rows);
+}
+// Projections as of the cut date (games before it only), matched to real lineups by NBA player ids
+function labScoreReality(rows, F, cut) {
+  const pg = dash.data('player_games_all').data, box = dash.data('box_all').data, prior = dash.data('player_prior').data;
+  const m = labModel(pg, box, prior, cut), team = m.get(F);
+  const byId = new Map(team ? team.players.filter((p) => p.id).map((p) => [String(p.id), p]) : []);
+  let totalPoss = 0, matchedPoss = 0;
+  const out = [];
+  for (const r of rows) {
+    const poss = Number(r.poss), net = Number(r.net_rating);
+    if (!(poss > 0) || !Number.isFinite(net)) continue;
+    totalPoss += poss;
+    const ids = String(r.group_id || '').split('-').filter(Boolean);
+    const five = ids.map((id) => byId.get(id));
+    if (ids.length !== 5 || five.some((p) => !p)) continue;
+    matchedPoss += poss;
+    const s = labScore(five);
+    out.push({ names: labNames(five), proj: s.projection, actual: net, poss, se: 160 / Math.sqrt(poss) });
+  }
+  const used = out.filter((r) => r.poss >= 25);
+  const res = { rows: out, used, totalPoss: Math.round(totalPoss), matchedPoss: Math.round(matchedPoss) };
+  if (used.length < 5) return res;
+  const wcorr = (xs, ys, ws) => {
+    const sw = ws.reduce((a, w) => a + w, 0), mx = xs.reduce((a, x, i) => a + x * ws[i], 0) / sw, my = ys.reduce((a, y, i) => a + y * ws[i], 0) / sw;
+    let c = 0, vx = 0, vy = 0; xs.forEach((x, i) => { c += ws[i] * (x - mx) * (ys[i] - my); vx += ws[i] * (x - mx) ** 2; vy += ws[i] * (ys[i] - my) ** 2; });
+    return vx > 0 && vy > 0 ? c / Math.sqrt(vx * vy) : 0;
+  };
+  const xs = used.map((r) => r.proj), ys = used.map((r) => r.actual), ws = used.map((r) => r.poss), ses = used.map((r) => r.se);
+  const sw = ws.reduce((a, w) => a + w, 0);
+  res.r = wcorr(xs, ys, ws);
+  res.bias = used.reduce((a, r) => a + r.poss * (r.actual - r.proj), 0) / sw;
+  res.biasSe = 160 / Math.sqrt(sw);
+  const my = used.reduce((a, r) => a + r.poss * r.actual, 0) / sw;
+  const rnd = wRng(714), perfect = [];
+  let noskill = 0;
+  for (let s = 0; s < 2000; s++) {
+    perfect.push(wcorr(xs, xs.map((x, i) => x + res.bias + ses[i] * wNormal(rnd)), ws));
+    if (wcorr(xs, xs.map((_, i) => my + ses[i] * wNormal(rnd)), ws) >= res.r) noskill++;
+  }
+  perfect.sort((a, b) => a - b);
+  res.rPerfect = perfect[1000]; res.pNoSkill = noskill / 2000;
+  return res;
+}
+const labStep = (span, px) => { const raw = span / Math.max(2, px / 55), p = 10 ** Math.floor(Math.log10(raw)), m = raw / p; return (m <= 1 ? 1 : m <= 2 ? 2 : m <= 5 ? 5 : 10) * p; };
+function labRealChart(svg, all) {
+  const rows = all.filter((r) => r.poss >= 25);
+  if (!rows.length) return wEmpty(svg, 'No lineup with 25+ possessions yet');
+  const wrap = svg.parentNode, W = Math.max(280, wrap.clientWidth), H = 240, gut = 38, padR = 10, padT = 8, axisH = 22;
+  const list = rows.slice().sort((a, b) => b.poss - a.poss);
+  const xlo = Math.min(0, ...list.map((r) => r.proj)) - 2, xhi = Math.max(...list.map((r) => r.proj)) + 2;
+  const capped = list.map((r) => Math.max(-60, Math.min(60, r.actual)));
+  const ylo = Math.max(-60, Math.min(xlo, ...list.map((r, i) => capped[i] - r.se))), yhi = Math.min(60, Math.max(xhi, ...list.map((r, i) => capped[i] + r.se)));
+  const X = (v) => gut + (v - xlo) / (xhi - xlo) * (W - gut - padR), Y = (v) => padT + (yhi - Math.max(ylo, Math.min(yhi, v))) / (yhi - ylo) * (H - axisH - padT);
+  const rad = (p) => Math.max(3, Math.sqrt(p / Math.max(...list.map((r) => r.poss))) * 13);
+  svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.setAttribute('width', W); svg.setAttribute('height', H);
+  svg.replaceChildren();
+  const yStep = labStep(yhi - ylo, H - axisH - padT), xStep = labStep(xhi - xlo, W - gut - padR);
+  for (let t = Math.ceil(ylo / yStep) * yStep; t <= yhi; t += yStep) {
+    wEl(svg, 'line', { class: t === 0 ? 'lk-zero' : 'lk-grid', x1: gut, x2: W - padR, y1: Y(t), y2: Y(t) });
+    wEl(svg, 'text', { x: gut - 6, y: Y(t) + 4, 'text-anchor': 'end' }, t > 0 ? '+' + t : String(t));
+  }
+  for (let t = Math.ceil(xlo / xStep) * xStep; t <= xhi; t += xStep) wEl(svg, 'text', { x: X(t), y: H - axisH + 15, 'text-anchor': 'middle' }, t > 0 ? '+' + t : String(t));
+  const t0 = Math.max(xlo, ylo), t1 = Math.min(xhi, yhi);
+  wEl(svg, 'line', { class: 'lk-ref', x1: X(t0), y1: Y(t0), x2: X(t1), y2: Y(t1) });
+  list.forEach((r) => wEl(svg, 'line', { class: 'lk-lab-err', x1: X(r.proj), x2: X(r.proj), y1: Y(r.actual - r.se), y2: Y(r.actual + r.se) }));
+  list.forEach((r) => wEl(svg, 'circle', { class: 'lk-lab-pt', cx: X(r.proj), cy: Y(r.actual), r: rad(r.poss) }));
+  const ring = wEl(svg, 'circle', { class: 'lk-hov-ring', fill: 'none', stroke: 'currentColor', 'stroke-width': 1.5, visibility: 'hidden' });
+  const tip = wTip(wrap);
+  const order = list.map((r, i) => i).sort((a, b) => list[a].proj - list[b].proj);
+  wInteract(svg, order.length, 0, (j) => {
+    const r = list[order[j]];
+    ring.setAttribute('cx', X(r.proj)); ring.setAttribute('cy', Y(r.actual)); ring.setAttribute('r', rad(r.poss) + 3); ring.setAttribute('visibility', 'visible');
+    tip.show(X(r.proj), Y(r.actual), r.names, [{ value: labSign(r.proj), label: 'projected', key: 'accent' }, { value: labSign(r.actual), label: 'actual, ± ' + r.se.toFixed(0) + ' margin of error' }, { value: String(Math.round(r.poss)), label: 'possessions' }]);
+  }, () => { ring.setAttribute('visibility', 'hidden'); tip.hide(); }, (e) => {
+    const b = svg.getBoundingClientRect(), x = (e.clientX - b.left) * W / b.width, y = (e.clientY - b.top) * H / b.height;
+    let bj = null, bd = 30; order.forEach((i, j) => { const r = list[i], d = Math.hypot(X(r.proj) - x, Y(r.actual) - y); if (d < bd) { bd = d; bj = j; } });
+    return bj;
+  });
+}
+
+document.getElementById('lk-lab-usual').addEventListener('click', () => {
+  const T = labTeam(P().focus); if (!T) return;
+  dash.setParams({ lab_in: T.rot.slice().sort((a, b) => b.recent_min - a.recent_min).slice(0, 5).map((r) => r.key).join('~'), lab_out: null });
+});
+document.getElementById('lk-lab-clear').addEventListener('click', () => dash.setParams({ lab_in: null, lab_out: null }));
+document.getElementById('lk-lab-player').addEventListener('change', (e) => dash.setParams({ lab_hurt: e.target.value }));
+const labRange = document.getElementById('lk-lab-games');
+let labRaf = 0;
+labRange.addEventListener('input', () => {
+  labGamesLive = Number(labRange.value);
+  cancelAnimationFrame(labRaf);
+  labRaf = requestAnimationFrame(() => { const T = labTeam(P().focus); if (T) labInjury(T, P().focus); });
+});
+labRange.addEventListener('change', () => { const g = Number(labRange.value); labGamesLive = null; dash.setParams({ lab_games: g }); });
+dash.onData(renderLab);
 fetch('data/sources.json', { cache: 'no-cache' }).then((r) => r.json()).then((list) => { SOURCES = list; renderSources(); }).catch(() => {});
 dash.onData(renderSources);
 // Reload the data on demand, and when the app comes back to the screen after 5 minutes away

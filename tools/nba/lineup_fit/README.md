@@ -1,4 +1,4 @@
-# Lakers lineup fit model (v4)
+# Lakers lineup fit model (v5)
 
 Scores every 5-man combination of the Lakers' 10-player rotation, simulates the West
 race with Kessler out, and compares the projections with lineups that actually played.
@@ -29,6 +29,29 @@ The split date is the day after the last game in `data/players_2026-27.csv` (Dec
 on every refresh until the player stats are updated; then move it to the day after their
 last game. `pull_lineups.py` checks that the two windows add up to the season and warns if
 they don't.
+
+## Lineup lab: weekly lineup pull for every team
+
+The tracker page's Lineup lab computes its projections in the browser for all 30 teams. Its
+"How the projections are doing" check needs real lineup results, which only stats.nba.com has
+and which GitHub's machines cannot reach, so pull them on the PC about once a week:
+
+```powershell
+$repo = "$HOME\nba-tracker"
+& "$repo\tools\nba\.venv\Scripts\Activate.ps1"
+cd "$repo\tools\nba\lineup_fit"
+python pull_lineups.py 2026-27 --all-teams --from 2026-12-07
+cd $repo
+git add data/lineups
+git commit -m "Lineup results, weekly pull"
+git pull --rebase
+git push
+```
+
+It writes `data/lineups/lineups5_<TEAM>_from-<date>.csv` for every team and
+`data/lineups/manifest.json` (cut date, when pulled, any team that failed), about one request
+every 1.5 seconds. Keep `--from` fixed so the check stays on games the projections never saw;
+the page rebuilds its projections from games before that date.
 
 ## Read before trusting it
 
