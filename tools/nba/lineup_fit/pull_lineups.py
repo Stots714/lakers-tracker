@@ -92,7 +92,15 @@ def pull_all(season, date_from):
     repo = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", ".."))
     out_dir = os.path.join(repo, "data", "lineups")
     os.makedirs(out_dir, exist_ok=True)
+    # Keep last run's file for a team that fails this time (same cut date only), so the page still has it
     files, failed = {}, []
+    try:
+        old = json.load(open(os.path.join(out_dir, "manifest.json"), encoding="utf-8"))
+        if old.get("cut") == date_from:
+            files = {k: v for k, v in (old.get("teams") or {}).items() if os.path.exists(os.path.join(out_dir, v))}
+    except (OSError, ValueError):
+        pass
+    written = 0
     for i, t in enumerate(sorted(static_teams.get_teams(), key=lambda t: t["abbreviation"])):
         abbr = t["abbreviation"]
         if i:
@@ -119,6 +127,7 @@ def pull_all(season, date_from):
                             r.get("OFF_RATING"), r.get("DEF_RATING"), r.get("NET_RATING")])
         os.replace(tmp, path)
         files[abbr] = name
+        written += 1
         print(f"{abbr}: {len(rows)} lineups")
     manifest = {"cut": date_from, "season": season, "pulled": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
                 "source": "stats.nba.com TeamDashLineups (5-man, Advanced, Totals, Regular Season), via nba_api on the PC",
@@ -127,7 +136,8 @@ def pull_all(season, date_from):
     with open(tmp, "w", encoding="utf-8") as fh:
         json.dump(manifest, fh, indent=1)
     os.replace(tmp, os.path.join(out_dir, "manifest.json"))
-    print(f"{len(files)} teams written to {out_dir}" + (f"; failed: {', '.join(failed)}" if failed else ""))
+    print(f"{written} teams written to {out_dir}" + (f"; failed, last week's file kept where there is one: {', '.join(failed)}" if failed else ""))
+    return written
 
 
 def main():
@@ -142,8 +152,7 @@ def main():
     if a.all_teams:
         if not a.date_from:
             raise SystemExit("--all-teams needs --from YYYY-MM-DD (the day after the last game the projections should use)")
-        pull_all(a.season, a.date_from)
-        return
+        raise SystemExit(0 if pull_all(a.season, a.date_from) else 2)  # 2: no team came back, nothing to publish
     data = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
     base = f"actual_lineups_{a.season}"
 

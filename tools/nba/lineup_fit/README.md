@@ -1,4 +1,4 @@
-# Lakers lineup fit model (v5)
+# Lakers lineup fit model (v6)
 
 Scores every 5-man combination of the Lakers' 10-player rotation, simulates the West
 race with Kessler out, and compares the projections with lineups that actually played.
@@ -12,6 +12,7 @@ used by the tracker).
 | `lineup_fit.py` | Builds the projections from `data/players_2026-27.csv` and `data/starts_2026-27.csv`. Writes `out/projections.csv` plus the JSON files the dashboard reads, including `out/assumptions.json` (pace and spreads for the whole-game odds). |
 | `season_sim.py` | Plays out the West's remaining games 20,000 times from `data/west_standings_2026-12-10.csv`, with Kessler out 0-59 games at three value estimates. Writes `out/injury.json`. |
 | `pull_lineups.py` | Pulls the Lakers' real 5-man lineups (minutes, possessions, net rating) from NBA.com. `--split YYYY-MM-DD` writes three files: the season so far, games before the date, and games from it. Run it on the PC, since stats.nba.com blocks cloud IPs. |
+| `run_lineups.ps1` | Weekly runner for the Lineup lab: pulls every team's lineups and publishes `data/lineups/`; `-Schedule` sets up the weekly task. |
 | `compare_lineups.py` | Scores every window it finds in `data/` (season, before, after) separately. Reports correlation (with what a perfect and a no-skill model would show by chance on the same lineups), slope, average miss, the biggest surprises, and two pooled checks that compare each group with the rest: lineups breaking each fit rule, and lineups with each player. Writes `out/comparison.csv` and the dashboard files `out/actuals.json`, `out/actuals_summary.json`, `out/rules.json` and `out/player_errors.json`. |
 | `data/` | Inputs read from Basketball Reference on Dec 10, 2026 (games 1-23). |
 
@@ -34,7 +35,7 @@ they don't.
 
 The tracker page's Lineup lab computes its projections in the browser for all 30 teams. Its
 "How the projections are doing" check needs real lineup results, which only stats.nba.com has
-and which GitHub's machines cannot reach, so pull them on the PC about once a week:
+and which GitHub's machines cannot reach, so they are pulled on the PC once a week. By hand:
 
 ```powershell
 $repo = "$HOME\nba-tracker"
@@ -47,6 +48,19 @@ git commit -m "Lineup results, weekly pull"
 git pull --rebase
 git push
 ```
+
+**Runs by itself every week (recommended).** `run_lineups.ps1` does the pull and publishes with
+`tools/nba/publish.py` (the same safe commit-and-push step the other PC jobs use). Set it up once:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File "$HOME\nba-tracker\tools\nba\lineup_fit\run_lineups.ps1" -Schedule
+Start-ScheduledTask -TaskName 'Lakers tracker - lineups'     # one run now, to check it
+Get-ScheduledTaskInfo -TaskName 'Lakers tracker - lineups'    # LastTaskResult 0 = worked
+```
+
+It runs every Monday at 09:50 (change with `-Day Sunday -Time 10:30`), hidden, and keeps the cut
+date already in `data/lineups/manifest.json`. Output of the last run: `last_lineups.log` in this
+folder. Remove it with `-Remove`. A team NBA.com does not answer keeps last week's file.
 
 It writes `data/lineups/lineups5_<TEAM>_from-<date>.csv` for every team and
 `data/lineups/manifest.json` (cut date, when pulled, any team that failed), about one request
