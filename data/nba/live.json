@@ -1,35 +1,130 @@
 {
- "updated": "2026-12-12T17:00:30+00:00",
+ "updated": "2026-12-12T22:15:20+00:00",
  "board_date": "2026-12-12",
  "games": [
   {
    "game_id": "0022600341",
    "tip_utc": "2026-12-12T22:00:00Z",
-   "status": 1,
-   "status_text": "5:00 pm ET",
-   "period": 0,
-   "clock": "",
+   "status": 2,
+   "status_text": "Q1 9:05",
+   "period": 1,
+   "clock": "9:05",
    "home": {
     "team": "MEM",
-    "score": 0,
+    "score": 10,
     "periods": [
-     0,
+     10,
      0,
      0,
      0
+    ],
+    "stats": {
+     "fgm": 3,
+     "fga": 5,
+     "fg3m": 2,
+     "fg3a": 3,
+     "ftm": 2,
+     "fta": 2,
+     "oreb": 1,
+     "dreb": 2,
+     "tov": 1,
+     "pf": 0,
+     "ast": 2,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 2,
+     "pts_second_chance": 2,
+     "pts_fast_break": 3,
+     "pts_off_tov": 2,
+     "pts_bench": 0,
+     "biggest_lead": 2,
+     "lead_changes": 3
+    },
+    "leaders": [
+     {
+      "name": "Cam Spencer",
+      "pts": 6,
+      "reb": 0,
+      "ast": 0,
+      "min": "2:49"
+     },
+     {
+      "name": "Zach Edey",
+      "pts": 4,
+      "reb": 0,
+      "ast": 0,
+      "min": "2:49"
+     },
+     {
+      "name": "Jaylen Wells",
+      "pts": 0,
+      "reb": 1,
+      "ast": 1,
+      "min": "2:49"
+     }
     ]
    },
    "away": {
     "team": "MIL",
-    "score": 0,
+    "score": 8,
     "periods": [
-     0,
+     8,
      0,
      0,
      0
+    ],
+    "stats": {
+     "fgm": 3,
+     "fga": 5,
+     "fg3m": 2,
+     "fg3a": 4,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 1,
+     "tov": 1,
+     "pf": 2,
+     "ast": 3,
+     "stl": 1,
+     "blk": 0,
+     "pts_paint": 2,
+     "pts_second_chance": 0,
+     "pts_fast_break": 2,
+     "pts_off_tov": 2,
+     "pts_bench": 0,
+     "biggest_lead": 3,
+     "lead_changes": 3
+    },
+    "leaders": [
+     {
+      "name": "Jaime Jaquez Jr.",
+      "pts": 3,
+      "reb": 0,
+      "ast": 0,
+      "min": "2:49"
+     },
+     {
+      "name": "Ryan Rollins",
+      "pts": 3,
+      "reb": 0,
+      "ast": 0,
+      "min": "2:49"
+     },
+     {
+      "name": "Tyler Herro",
+      "pts": 2,
+      "reb": 0,
+      "ast": 1,
+      "min": "2:49"
+     }
     ]
    },
-   "history": []
+   "history": [
+    {
+     "t": 2.9,
+     "m": 2
+    }
+   ]
   },
   {
    "game_id": "0022600342",
