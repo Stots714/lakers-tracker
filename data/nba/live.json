@@ -1,93 +1,93 @@
 {
- "updated": "2026-12-12T22:55:19+00:00",
+ "updated": "2026-12-12T23:05:16+00:00",
  "board_date": "2026-12-12",
  "games": [
   {
    "game_id": "0022600341",
    "tip_utc": "2026-12-12T22:00:00Z",
    "status": 2,
-   "status_text": "Q2 4:37",
+   "status_text": "Half",
    "period": 2,
-   "clock": "4:37",
+   "clock": "0:00",
    "home": {
     "team": "MEM",
-    "score": 49,
+    "score": 67,
     "periods": [
      28,
-     21,
+     39,
      0,
      0
     ],
     "stats": {
-     "fgm": 19,
-     "fga": 40,
-     "fg3m": 7,
-     "fg3a": 16,
+     "fgm": 26,
+     "fga": 49,
+     "fg3m": 11,
+     "fg3a": 21,
      "ftm": 4,
      "fta": 7,
      "oreb": 7,
-     "dreb": 16,
-     "tov": 4,
+     "dreb": 22,
+     "tov": 5,
      "pf": 6,
-     "ast": 14,
+     "ast": 20,
      "stl": 3,
-     "blk": 0,
-     "pts_paint": 24,
+     "blk": 3,
+     "pts_paint": 30,
      "pts_second_chance": 9,
-     "pts_fast_break": 7,
-     "pts_off_tov": 11,
-     "pts_bench": 18,
-     "biggest_lead": 15,
+     "pts_fast_break": 9,
+     "pts_off_tov": 14,
+     "pts_bench": 22,
+     "biggest_lead": 27,
      "lead_changes": 3
     },
     "leaders": [
      {
       "name": "Cam Spencer",
-      "pts": 13,
+      "pts": 16,
       "reb": 3,
-      "ast": 3,
-      "min": "13:06"
+      "ast": 7,
+      "min": "17:21"
      },
      {
-      "name": "Zach Edey",
-      "pts": 8,
-      "reb": 5,
-      "ast": 0,
-      "min": "10:53"
+      "name": "Cedric Coward",
+      "pts": 11,
+      "reb": 3,
+      "ast": 3,
+      "min": "15:21"
      },
      {
       "name": "Isaiah Stewart",
-      "pts": 8,
+      "pts": 10,
       "reb": 2,
       "ast": 0,
-      "min": "8:28"
+      "min": "11:25"
      }
     ]
    },
    "away": {
     "team": "MIL",
-    "score": 35,
+    "score": 43,
     "periods": [
      21,
-     14,
+     22,
      0,
      0
     ],
     "stats": {
-     "fgm": 13,
-     "fga": 32,
-     "fg3m": 8,
-     "fg3a": 20,
+     "fgm": 16,
+     "fga": 42,
+     "fg3m": 10,
+     "fg3a": 24,
      "ftm": 1,
      "fta": 2,
      "oreb": 2,
-     "dreb": 12,
-     "tov": 9,
+     "dreb": 14,
+     "tov": 10,
      "pf": 6,
-     "ast": 12,
-     "stl": 3,
-     "blk": 1,
-     "pts_paint": 10,
+     "ast": 14,
+     "stl": 4,
+     "blk": 2,
+     "pts_paint": 12,
      "pts_second_chance": 3,
      "pts_fast_break": 2,
      "pts_off_tov": 5,
@@ -101,14 +101,14 @@
       "pts": 12,
       "reb": 0,
       "ast": 1,
-      "min": "13:47"
+      "min": "15:29"
      },
      {
       "name": "Pete Nance",
-      "pts": 6,
+      "pts": 12,
       "reb": 1,
       "ast": 2,
-      "min": "8:39"
+      "min": "13:18"
      },
      {
       "name": "AJ Green",
@@ -139,6 +139,10 @@
     {
      "t": 19.4,
      "m": 14
+    },
+    {
+     "t": 24.0,
+     "m": 24
     }
    ]
   },
