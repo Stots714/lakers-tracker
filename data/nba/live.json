@@ -1,16 +1,71 @@
 {
- "updated": "2026-12-12T22:15:20+00:00",
+ "updated": "2026-12-12T22:25:17+00:00",
  "board_date": "2026-12-12",
  "games": [
   {
    "game_id": "0022600341",
    "tip_utc": "2026-12-12T22:00:00Z",
    "status": 2,
-   "status_text": "Q1 9:05",
+   "status_text": "Q1 4:25",
    "period": 1,
-   "clock": "9:05",
+   "clock": "4:25",
    "home": {
     "team": "MEM",
+    "score": 16,
+    "periods": [
+     16,
+     0,
+     0,
+     0
+    ],
+    "stats": {
+     "fgm": 6,
+     "fga": 14,
+     "fg3m": 2,
+     "fg3a": 6,
+     "ftm": 2,
+     "fta": 4,
+     "oreb": 3,
+     "dreb": 7,
+     "tov": 1,
+     "pf": 0,
+     "ast": 5,
+     "stl": 1,
+     "blk": 0,
+     "pts_paint": 8,
+     "pts_second_chance": 2,
+     "pts_fast_break": 5,
+     "pts_off_tov": 4,
+     "pts_bench": 4,
+     "biggest_lead": 8,
+     "lead_changes": 3
+    },
+    "leaders": [
+     {
+      "name": "Cam Spencer",
+      "pts": 8,
+      "reb": 3,
+      "ast": 1,
+      "min": "6:43"
+     },
+     {
+      "name": "Zach Edey",
+      "pts": 4,
+      "reb": 1,
+      "ast": 0,
+      "min": "4:30"
+     },
+     {
+      "name": "Scotty Pippen Jr.",
+      "pts": 2,
+      "reb": 0,
+      "ast": 1,
+      "min": "2:57"
+     }
+    ]
+   },
+   "away": {
+    "team": "MIL",
     "score": 10,
     "periods": [
      10,
@@ -19,79 +74,24 @@
      0
     ],
     "stats": {
-     "fgm": 3,
-     "fga": 5,
+     "fgm": 4,
+     "fga": 12,
      "fg3m": 2,
-     "fg3a": 3,
-     "ftm": 2,
-     "fta": 2,
-     "oreb": 1,
-     "dreb": 2,
-     "tov": 1,
-     "pf": 0,
-     "ast": 2,
-     "stl": 0,
-     "blk": 0,
-     "pts_paint": 2,
-     "pts_second_chance": 2,
-     "pts_fast_break": 3,
-     "pts_off_tov": 2,
-     "pts_bench": 0,
-     "biggest_lead": 2,
-     "lead_changes": 3
-    },
-    "leaders": [
-     {
-      "name": "Cam Spencer",
-      "pts": 6,
-      "reb": 0,
-      "ast": 0,
-      "min": "2:49"
-     },
-     {
-      "name": "Zach Edey",
-      "pts": 4,
-      "reb": 0,
-      "ast": 0,
-      "min": "2:49"
-     },
-     {
-      "name": "Jaylen Wells",
-      "pts": 0,
-      "reb": 1,
-      "ast": 1,
-      "min": "2:49"
-     }
-    ]
-   },
-   "away": {
-    "team": "MIL",
-    "score": 8,
-    "periods": [
-     8,
-     0,
-     0,
-     0
-    ],
-    "stats": {
-     "fgm": 3,
-     "fga": 5,
-     "fg3m": 2,
-     "fg3a": 4,
+     "fg3a": 9,
      "ftm": 0,
      "fta": 0,
      "oreb": 0,
-     "dreb": 1,
-     "tov": 1,
-     "pf": 2,
-     "ast": 3,
+     "dreb": 6,
+     "tov": 4,
+     "pf": 3,
+     "ast": 4,
      "stl": 1,
      "blk": 0,
-     "pts_paint": 2,
+     "pts_paint": 4,
      "pts_second_chance": 0,
      "pts_fast_break": 2,
      "pts_off_tov": 2,
-     "pts_bench": 0,
+     "pts_bench": 2,
      "biggest_lead": 3,
      "lead_changes": 3
     },
@@ -101,21 +101,21 @@
       "pts": 3,
       "reb": 0,
       "ast": 0,
-      "min": "2:49"
+      "min": "5:45"
      },
      {
       "name": "Ryan Rollins",
       "pts": 3,
       "reb": 0,
       "ast": 0,
-      "min": "2:49"
+      "min": "6:43"
      },
      {
       "name": "Tyler Herro",
       "pts": 2,
-      "reb": 0,
+      "reb": 1,
       "ast": 1,
-      "min": "2:49"
+      "min": "7:27"
      }
     ]
    },
@@ -123,6 +123,10 @@
     {
      "t": 2.9,
      "m": 2
+    },
+    {
+     "t": 7.6,
+     "m": 6
     }
    ]
   },
