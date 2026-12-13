@@ -1,35 +1,130 @@
 {
- "updated": "2026-12-13T17:00:24+00:00",
+ "updated": "2026-12-13T20:15:21+00:00",
  "board_date": "2026-12-13",
  "games": [
   {
    "game_id": "0022600349",
    "tip_utc": "2026-12-13T20:00:00Z",
-   "status": 1,
-   "status_text": "3:00 pm ET",
-   "period": 0,
-   "clock": "",
+   "status": 2,
+   "status_text": "Q1 9:05",
+   "period": 1,
+   "clock": "9:05",
    "home": {
     "team": "BKN",
-    "score": 0,
+    "score": 8,
     "periods": [
-     0,
+     8,
      0,
      0,
      0
+    ],
+    "stats": {
+     "fgm": 4,
+     "fga": 6,
+     "fg3m": 0,
+     "fg3a": 2,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 3,
+     "tov": 0,
+     "pf": 1,
+     "ast": 2,
+     "stl": 1,
+     "blk": 0,
+     "pts_paint": 6,
+     "pts_second_chance": 0,
+     "pts_fast_break": 4,
+     "pts_off_tov": 2,
+     "pts_bench": 0,
+     "biggest_lead": 4,
+     "lead_changes": 1
+    },
+    "leaders": [
+     {
+      "name": "Mikel Brown Jr.",
+      "pts": 4,
+      "reb": 1,
+      "ast": 0,
+      "min": "2:50"
+     },
+     {
+      "name": "Trey Murphy III",
+      "pts": 2,
+      "reb": 1,
+      "ast": 0,
+      "min": "2:50"
+     },
+     {
+      "name": "Day'Ron Sharpe",
+      "pts": 2,
+      "reb": 0,
+      "ast": 1,
+      "min": "2:50"
+     }
     ]
    },
    "away": {
     "team": "BOS",
-    "score": 0,
+    "score": 4,
     "periods": [
-     0,
+     4,
      0,
      0,
      0
+    ],
+    "stats": {
+     "fgm": 1,
+     "fga": 3,
+     "fg3m": 1,
+     "fg3a": 3,
+     "ftm": 1,
+     "fta": 2,
+     "oreb": 0,
+     "dreb": 2,
+     "tov": 1,
+     "pf": 1,
+     "ast": 1,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 0,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 3,
+     "lead_changes": 1
+    },
+    "leaders": [
+     {
+      "name": "Ron Harper Jr.",
+      "pts": 3,
+      "reb": 0,
+      "ast": 0,
+      "min": "2:50"
+     },
+     {
+      "name": "Mitchell Robinson",
+      "pts": 1,
+      "reb": 0,
+      "ast": 0,
+      "min": "2:50"
+     },
+     {
+      "name": "Jordan Walsh",
+      "pts": 0,
+      "reb": 1,
+      "ast": 0,
+      "min": "2:50"
+     }
     ]
    },
-   "history": []
+   "history": [
+    {
+     "t": 2.9,
+     "m": 4
+    }
+   ]
   },
   {
    "game_id": "0022600350",
