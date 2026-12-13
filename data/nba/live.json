@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T04:55:16+00:00",
+ "updated": "2026-12-13T05:00:26+00:00",
  "board_date": "2026-12-12",
  "games": [
   {
@@ -1081,38 +1081,38 @@
   {
    "game_id": "0022600347",
    "tip_utc": "2026-12-13T02:30:00Z",
-   "status": 2,
-   "status_text": "Q4 2:02",
+   "status": 3,
+   "status_text": "Final",
    "period": 4,
-   "clock": "2:02",
+   "clock": "0:00",
    "home": {
     "team": "UTA",
-    "score": 113,
+    "score": 123,
     "periods": [
      33,
      32,
      26,
-     22
+     32
     ],
     "stats": {
-     "fgm": 41,
-     "fga": 89,
-     "fg3m": 12,
-     "fg3a": 40,
+     "fgm": 45,
+     "fga": 93,
+     "fg3m": 14,
+     "fg3a": 42,
      "ftm": 19,
      "fta": 24,
      "oreb": 12,
-     "dreb": 31,
+     "dreb": 33,
      "tov": 20,
      "pf": 23,
-     "ast": 29,
+     "ast": 33,
      "stl": 6,
      "blk": 0,
-     "pts_paint": 44,
+     "pts_paint": 48,
      "pts_second_chance": 20,
      "pts_fast_break": 17,
      "pts_off_tov": 11,
-     "pts_bench": 58,
+     "pts_bench": 68,
      "biggest_lead": 0,
      "lead_changes": 0
     },
@@ -1142,32 +1142,32 @@
    },
    "away": {
     "team": "DEN",
-    "score": 132,
+    "score": 137,
     "periods": [
      38,
      32,
      36,
-     26
+     31
     ],
     "stats": {
-     "fgm": 47,
-     "fga": 85,
-     "fg3m": 15,
-     "fg3a": 35,
+     "fgm": 49,
+     "fga": 89,
+     "fg3m": 16,
+     "fg3a": 37,
      "ftm": 23,
      "fta": 29,
      "oreb": 6,
      "dreb": 28,
      "tov": 10,
      "pf": 22,
-     "ast": 35,
+     "ast": 37,
      "stl": 14,
      "blk": 7,
      "pts_paint": 58,
      "pts_second_chance": 11,
      "pts_fast_break": 28,
      "pts_off_tov": 29,
-     "pts_bench": 45,
+     "pts_bench": 50,
      "biggest_lead": 26,
      "lead_changes": 0
     },
@@ -1255,6 +1255,10 @@
     {
      "t": 46.0,
      "m": -19
+    },
+    {
+     "t": 48.0,
+     "m": -14
     }
    ]
   },
@@ -1262,41 +1266,48 @@
    "game_id": "0022600348",
    "tip_utc": "2026-12-13T03:00:00Z",
    "status": 2,
-   "status_text": "Q4 12:00",
+   "status_text": "Q4 10:23",
    "period": 4,
-   "clock": "12:00",
+   "clock": "10:23",
    "home": {
     "team": "POR",
-    "score": 84,
+    "score": 88,
     "periods": [
      39,
      22,
      23,
-     0
+     4
     ],
     "stats": {
-     "fgm": 32,
-     "fga": 67,
+     "fgm": 34,
+     "fga": 71,
      "fg3m": 13,
-     "fg3a": 33,
+     "fg3a": 34,
      "ftm": 7,
      "fta": 9,
      "oreb": 9,
-     "dreb": 23,
+     "dreb": 25,
      "tov": 16,
      "pf": 16,
-     "ast": 22,
-     "stl": 4,
-     "blk": 1,
-     "pts_paint": 32,
+     "ast": 23,
+     "stl": 5,
+     "blk": 2,
+     "pts_paint": 36,
      "pts_second_chance": 15,
      "pts_fast_break": 2,
-     "pts_off_tov": 12,
+     "pts_off_tov": 14,
      "pts_bench": 22,
      "biggest_lead": 16,
      "lead_changes": 1
     },
     "leaders": [
+     {
+      "name": "Ja Morant",
+      "pts": 20,
+      "reb": 1,
+      "ast": 5,
+      "min": "30:39"
+     },
      {
       "name": "Deni Avdija",
       "pts": 19,
@@ -1308,15 +1319,8 @@
       "name": "Scoot Henderson",
       "pts": 19,
       "reb": 2,
-      "ast": 1,
+      "ast": 2,
       "min": "17:32"
-     },
-     {
-      "name": "Ja Morant",
-      "pts": 16,
-      "reb": 1,
-      "ast": 5,
-      "min": "29:02"
      }
     ]
    },
@@ -1331,14 +1335,14 @@
     ],
     "stats": {
      "fgm": 35,
-     "fga": 70,
+     "fga": 72,
      "fg3m": 13,
      "fg3a": 30,
      "ftm": 17,
      "fta": 22,
      "oreb": 8,
-     "dreb": 25,
-     "tov": 8,
+     "dreb": 27,
+     "tov": 9,
      "pf": 13,
      "ast": 25,
      "stl": 10,
@@ -1371,7 +1375,7 @@
       "pts": 14,
       "reb": 3,
       "ast": 10,
-      "min": "27:12"
+      "min": "28:49"
      }
     ]
    },
@@ -1419,6 +1423,10 @@
     {
      "t": 36.0,
      "m": -16
+    },
+    {
+     "t": 37.6,
+     "m": -12
     }
    ]
   }
