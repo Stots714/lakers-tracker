@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:10:21+00:00",
+ "updated": "2026-12-13T01:20:24+00:00",
  "board_date": "2026-12-12",
  "games": [
   {
@@ -256,7 +256,7 @@
      "dreb": 12,
      "tov": 9,
      "pf": 9,
-     "ast": 8,
+     "ast": 9,
      "stl": 3,
      "blk": 2,
      "pts_paint": 12,
@@ -271,7 +271,7 @@
      {
       "name": "Grayson Allen",
       "pts": 10,
-      "reb": 3,
+      "reb": 2,
       "ast": 0,
       "min": "15:27"
      },
@@ -326,92 +326,92 @@
    "game_id": "0022600343",
    "tip_utc": "2026-12-13T00:30:00Z",
    "status": 2,
-   "status_text": "Q2 10:58",
+   "status_text": "Q2 7:26",
    "period": 2,
-   "clock": "10:58",
+   "clock": "7:26",
    "home": {
     "team": "PHI",
-    "score": 25,
+    "score": 33,
     "periods": [
      25,
-     0,
+     8,
      0,
      0
     ],
     "stats": {
-     "fgm": 8,
-     "fga": 27,
+     "fgm": 11,
+     "fga": 34,
      "fg3m": 2,
-     "fg3a": 11,
-     "ftm": 7,
-     "fta": 8,
-     "oreb": 5,
-     "dreb": 6,
-     "tov": 1,
-     "pf": 2,
-     "ast": 7,
-     "stl": 2,
-     "blk": 1,
-     "pts_paint": 8,
-     "pts_second_chance": 2,
-     "pts_fast_break": 4,
-     "pts_off_tov": 6,
+     "fg3a": 12,
+     "ftm": 9,
+     "fta": 10,
+     "oreb": 6,
+     "dreb": 10,
+     "tov": 2,
+     "pf": 3,
+     "ast": 9,
+     "stl": 4,
+     "blk": 2,
+     "pts_paint": 14,
+     "pts_second_chance": 4,
+     "pts_fast_break": 8,
+     "pts_off_tov": 8,
      "pts_bench": 10,
      "biggest_lead": 0,
      "lead_changes": 0
     },
     "leaders": [
      {
-      "name": "Kentavious Caldwell-Pope",
+      "name": "Joel Embiid",
       "pts": 8,
-      "reb": 0,
-      "ast": 0,
-      "min": "8:43"
+      "reb": 4,
+      "ast": 1,
+      "min": "11:44"
      },
      {
-      "name": "Joel Embiid",
-      "pts": 6,
+      "name": "Kentavious Caldwell-Pope",
+      "pts": 8,
       "reb": 1,
       "ast": 1,
-      "min": "8:26"
+      "min": "11:27"
      },
      {
       "name": "Tyrese Maxey",
-      "pts": 3,
+      "pts": 7,
       "reb": 0,
       "ast": 1,
-      "min": "9:12"
+      "min": "12:30"
      }
     ]
    },
    "away": {
     "team": "ORL",
-    "score": 40,
+    "score": 45,
     "periods": [
      37,
-     3,
+     8,
      0,
      0
     ],
     "stats": {
-     "fgm": 15,
-     "fga": 28,
+     "fgm": 16,
+     "fga": 34,
      "fg3m": 8,
-     "fg3a": 15,
-     "ftm": 2,
-     "fta": 2,
-     "oreb": 6,
-     "dreb": 15,
-     "tov": 5,
-     "pf": 4,
-     "ast": 11,
-     "stl": 1,
-     "blk": 1,
-     "pts_paint": 14,
-     "pts_second_chance": 10,
+     "fg3a": 17,
+     "ftm": 5,
+     "fta": 5,
+     "oreb": 7,
+     "dreb": 18,
+     "tov": 8,
+     "pf": 5,
+     "ast": 12,
+     "stl": 2,
+     "blk": 2,
+     "pts_paint": 16,
+     "pts_second_chance": 12,
      "pts_fast_break": 7,
      "pts_off_tov": 3,
-     "pts_bench": 8,
+     "pts_bench": 11,
      "biggest_lead": 19,
      "lead_changes": 0
     },
@@ -434,8 +434,8 @@
       "name": "Franz Wagner",
       "pts": 6,
       "reb": 1,
-      "ast": 4,
-      "min": "7:11"
+      "ast": 5,
+      "min": "10:29"
      }
     ]
    },
@@ -451,83 +451,136 @@
     {
      "t": 13.0,
      "m": -15
+    },
+    {
+     "t": 16.6,
+     "m": -12
     }
    ]
   },
   {
    "game_id": "0022600344",
    "tip_utc": "2026-12-13T01:00:00Z",
-   "status": 1,
-   "status_text": "pregame",
-   "period": 0,
-   "clock": "0:00",
+   "status": 2,
+   "status_text": "Q1 9:06",
+   "period": 1,
+   "clock": "9:06",
    "home": {
     "team": "CLE",
-    "score": 0,
+    "score": 9,
     "periods": [
-     0,
+     9,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 0,
-     "fga": 0,
+     "fgm": 4,
+     "fga": 4,
      "fg3m": 0,
      "fg3a": 0,
-     "ftm": 0,
-     "fta": 0,
+     "ftm": 1,
+     "fta": 2,
      "oreb": 0,
-     "dreb": 0,
-     "tov": 0,
-     "pf": 0,
-     "ast": 0,
-     "stl": 0,
+     "dreb": 3,
+     "tov": 1,
+     "pf": 1,
+     "ast": 3,
+     "stl": 2,
      "blk": 0,
-     "pts_paint": 0,
+     "pts_paint": 8,
      "pts_second_chance": 0,
-     "pts_fast_break": 0,
-     "pts_off_tov": 0,
+     "pts_fast_break": 2,
+     "pts_off_tov": 2,
      "pts_bench": 0,
-     "biggest_lead": 0,
-     "lead_changes": 0
+     "biggest_lead": 7,
+     "lead_changes": 1
     },
-    "leaders": []
+    "leaders": [
+     {
+      "name": "Evan Mobley",
+      "pts": 5,
+      "reb": 2,
+      "ast": 0,
+      "min": "2:54"
+     },
+     {
+      "name": "Donovan Mitchell",
+      "pts": 2,
+      "reb": 0,
+      "ast": 1,
+      "min": "2:54"
+     },
+     {
+      "name": "James Harden",
+      "pts": 2,
+      "reb": 0,
+      "ast": 2,
+      "min": "2:54"
+     }
+    ]
    },
    "away": {
     "team": "GSW",
-    "score": 0,
+    "score": 2,
     "periods": [
-     0,
+     2,
      0,
      0,
      0
     ],
     "stats": {
      "fgm": 0,
-     "fga": 0,
+     "fga": 3,
      "fg3m": 0,
-     "fg3a": 0,
-     "ftm": 0,
-     "fta": 0,
+     "fg3a": 1,
+     "ftm": 2,
+     "fta": 2,
      "oreb": 0,
      "dreb": 0,
-     "tov": 0,
-     "pf": 0,
+     "tov": 2,
+     "pf": 1,
      "ast": 0,
      "stl": 0,
      "blk": 0,
      "pts_paint": 0,
      "pts_second_chance": 0,
      "pts_fast_break": 0,
-     "pts_off_tov": 0,
+     "pts_off_tov": 2,
      "pts_bench": 0,
-     "biggest_lead": 0,
-     "lead_changes": 0
+     "biggest_lead": 2,
+     "lead_changes": 1
     },
-    "leaders": []
+    "leaders": [
+     {
+      "name": "Gui Santos",
+      "pts": 2,
+      "reb": 0,
+      "ast": 0,
+      "min": "2:54"
+     },
+     {
+      "name": "Yaxel Lendeborg",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "2:54"
+     },
+     {
+      "name": "Charles Bassey",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "2:54"
+     }
+    ]
    },
-   "history": []
+   "history": [
+    {
+     "t": 2.9,
+     "m": 7
+    }
+   ]
   },
   {
    "game_id": "0022600345",
