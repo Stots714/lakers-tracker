@@ -1,41 +1,41 @@
 {
- "updated": "2026-12-13T21:25:17+00:00",
+ "updated": "2026-12-13T21:35:18+00:00",
  "board_date": "2026-12-13",
  "games": [
   {
    "game_id": "0022600349",
    "tip_utc": "2026-12-13T20:00:00Z",
    "status": 2,
-   "status_text": "Q3 11:31",
+   "status_text": "Q3 8:01",
    "period": 3,
-   "clock": "11:31",
+   "clock": "8:01",
    "home": {
     "team": "BKN",
-    "score": 55,
+    "score": 64,
     "periods": [
      29,
      26,
-     0,
+     9,
      0
     ],
     "stats": {
-     "fgm": 21,
-     "fga": 44,
-     "fg3m": 8,
-     "fg3a": 21,
+     "fgm": 24,
+     "fga": 50,
+     "fg3m": 11,
+     "fg3a": 26,
      "ftm": 5,
      "fta": 6,
-     "oreb": 6,
-     "dreb": 17,
-     "tov": 8,
-     "pf": 17,
-     "ast": 16,
+     "oreb": 7,
+     "dreb": 19,
+     "tov": 11,
+     "pf": 21,
+     "ast": 18,
      "stl": 4,
-     "blk": 0,
+     "blk": 1,
      "pts_paint": 24,
-     "pts_second_chance": 2,
+     "pts_second_chance": 5,
      "pts_fast_break": 7,
-     "pts_off_tov": 14,
+     "pts_off_tov": 17,
      "pts_bench": 13,
      "biggest_lead": 11,
      "lead_changes": 1
@@ -44,53 +44,53 @@
      {
       "name": "Julius Randle",
       "pts": 15,
-      "reb": 3,
-      "ast": 3,
-      "min": "17:16"
+      "reb": 4,
+      "ast": 4,
+      "min": "19:59"
      },
      {
       "name": "Mikel Brown Jr.",
-      "pts": 10,
+      "pts": 13,
       "reb": 2,
       "ast": 2,
-      "min": "13:56"
+      "min": "17:32"
      },
      {
-      "name": "Egor Dëmin",
-      "pts": 10,
-      "reb": 0,
-      "ast": 3,
-      "min": "10:00"
+      "name": "Day'Ron Sharpe",
+      "pts": 11,
+      "reb": 7,
+      "ast": 1,
+      "min": "17:45"
      }
     ]
    },
    "away": {
     "team": "BOS",
-    "score": 50,
+    "score": 58,
     "periods": [
      23,
      24,
-     3,
+     11,
      0
     ],
     "stats": {
-     "fgm": 16,
-     "fga": 39,
-     "fg3m": 7,
-     "fg3a": 22,
-     "ftm": 11,
-     "fta": 13,
-     "oreb": 6,
-     "dreb": 15,
-     "tov": 11,
+     "fgm": 18,
+     "fga": 44,
+     "fg3m": 8,
+     "fg3a": 25,
+     "ftm": 14,
+     "fta": 16,
+     "oreb": 7,
+     "dreb": 16,
+     "tov": 13,
      "pf": 11,
-     "ast": 12,
-     "stl": 1,
+     "ast": 14,
+     "stl": 2,
      "blk": 1,
-     "pts_paint": 18,
+     "pts_paint": 20,
      "pts_second_chance": 2,
-     "pts_fast_break": 0,
-     "pts_off_tov": 3,
+     "pts_fast_break": 3,
+     "pts_off_tov": 8,
      "pts_bench": 14,
      "biggest_lead": 3,
      "lead_changes": 1
@@ -98,24 +98,24 @@
     "leaders": [
      {
       "name": "Jayson Tatum",
-      "pts": 12,
+      "pts": 13,
       "reb": 5,
-      "ast": 6,
-      "min": "18:57"
+      "ast": 7,
+      "min": "22:33"
      },
      {
       "name": "Derrick White",
-      "pts": 9,
+      "pts": 13,
       "reb": 0,
       "ast": 1,
-      "min": "18:00"
+      "min": "21:36"
      },
      {
       "name": "Mitchell Robinson",
       "pts": 7,
       "reb": 4,
       "ast": 0,
-      "min": "11:43"
+      "min": "15:19"
      }
     ]
    },
@@ -151,6 +151,10 @@
     {
      "t": 24.5,
      "m": 5
+    },
+    {
+     "t": 28.0,
+     "m": 6
     }
    ]
   },
@@ -158,116 +162,116 @@
    "game_id": "0022600350",
    "tip_utc": "2026-12-13T20:30:00Z",
    "status": 2,
-   "status_text": "Q2 5:55",
+   "status_text": "Q2 1:54",
    "period": 2,
-   "clock": "5:55",
+   "clock": "1:54",
    "home": {
     "team": "OKC",
-    "score": 47,
+    "score": 59,
     "periods": [
      27,
-     20,
+     32,
      0,
      0
     ],
     "stats": {
-     "fgm": 20,
-     "fga": 34,
+     "fgm": 24,
+     "fga": 41,
      "fg3m": 4,
-     "fg3a": 9,
-     "ftm": 3,
-     "fta": 4,
-     "oreb": 1,
-     "dreb": 12,
+     "fg3a": 10,
+     "ftm": 7,
+     "fta": 9,
+     "oreb": 2,
+     "dreb": 13,
      "tov": 2,
-     "pf": 7,
-     "ast": 10,
+     "pf": 9,
+     "ast": 12,
      "stl": 3,
      "blk": 2,
-     "pts_paint": 30,
-     "pts_second_chance": 2,
+     "pts_paint": 36,
+     "pts_second_chance": 4,
      "pts_fast_break": 2,
      "pts_off_tov": 2,
-     "pts_bench": 12,
+     "pts_bench": 15,
      "biggest_lead": 12,
      "lead_changes": 3
     },
     "leaders": [
      {
       "name": "Shai Gilgeous-Alexander",
-      "pts": 13,
+      "pts": 15,
       "reb": 0,
       "ast": 2,
-      "min": "12:00"
+      "min": "14:03"
+     },
+     {
+      "name": "Aday Mara",
+      "pts": 8,
+      "reb": 3,
+      "ast": 3,
+      "min": "14:47"
      },
      {
       "name": "Jared McCain",
       "pts": 8,
       "reb": 1,
-      "ast": 1,
-      "min": "12:50"
-     },
-     {
-      "name": "Ajay Mitchell",
-      "pts": 7,
-      "reb": 1,
-      "ast": 0,
-      "min": "12:44"
+      "ast": 2,
+      "min": "14:47"
      }
     ]
    },
    "away": {
     "team": "TOR",
-    "score": 35,
+    "score": 51,
     "periods": [
      26,
-     9,
+     25,
      0,
      0
     ],
     "stats": {
-     "fgm": 12,
-     "fga": 35,
-     "fg3m": 6,
-     "fg3a": 19,
-     "ftm": 5,
-     "fta": 6,
-     "oreb": 3,
-     "dreb": 13,
+     "fgm": 17,
+     "fga": 41,
+     "fg3m": 7,
+     "fg3a": 20,
+     "ftm": 10,
+     "fta": 11,
+     "oreb": 4,
+     "dreb": 16,
      "tov": 4,
-     "pf": 7,
-     "ast": 10,
+     "pf": 9,
+     "ast": 14,
      "stl": 1,
      "blk": 2,
-     "pts_paint": 8,
-     "pts_second_chance": 7,
+     "pts_paint": 16,
+     "pts_second_chance": 10,
      "pts_fast_break": 3,
      "pts_off_tov": 5,
-     "pts_bench": 7,
+     "pts_bench": 10,
      "biggest_lead": 7,
      "lead_changes": 3
     },
     "leaders": [
      {
       "name": "Ja'Kobe Walter",
-      "pts": 11,
-      "reb": 2,
-      "ast": 0,
-      "min": "12:58"
+      "pts": 14,
+      "reb": 4,
+      "ast": 1,
+      "min": "16:58"
      },
      {
       "name": "Scottie Barnes",
-      "pts": 8,
+      "pts": 10,
       "reb": 2,
-      "ast": 1,
-      "min": "10:58"
+      "ast": 2,
+      "min": "14:12"
      },
      {
-      "name": "Alijah Martin",
-      "pts": 5,
-      "reb": 3,
+      "name": "Jakob Poeltl",
+      "pts": 8,
+      "reb": 6,
       "ast": 0,
-      "min": "6:53"
+      "min": "13:50"
      }
     ]
    },
@@ -291,6 +295,10 @@
     {
      "t": 18.1,
      "m": 12
+    },
+    {
+     "t": 22.1,
+     "m": 8
     }
    ]
   },
