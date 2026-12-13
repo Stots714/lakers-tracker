@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-13T21:45:18+00:00",
+ "updated": "2026-12-13T21:55:17+00:00",
  "board_date": "2026-12-13",
  "games": [
   {
    "game_id": "0022600349",
    "tip_utc": "2026-12-13T20:00:00Z",
    "status": 2,
-   "status_text": "Q3 2:28",
+   "status_text": "Q3 :13.7",
    "period": 3,
-   "clock": "2:28",
+   "clock": "0:14",
    "home": {
     "team": "BKN",
-    "score": 73,
+    "score": 76,
     "periods": [
      29,
      26,
-     18,
+     21,
      0
     ],
     "stats": {
      "fgm": 27,
-     "fga": 57,
+     "fga": 60,
      "fg3m": 14,
-     "fg3a": 32,
-     "ftm": 5,
-     "fta": 6,
+     "fg3a": 34,
+     "ftm": 8,
+     "fta": 10,
      "oreb": 7,
      "dreb": 21,
      "tov": 16,
@@ -33,7 +33,7 @@
      "stl": 4,
      "blk": 1,
      "pts_paint": 24,
-     "pts_second_chance": 5,
+     "pts_second_chance": 7,
      "pts_fast_break": 7,
      "pts_off_tov": 17,
      "pts_bench": 19,
@@ -43,10 +43,10 @@
     "leaders": [
      {
       "name": "Julius Randle",
-      "pts": 15,
+      "pts": 18,
       "reb": 4,
       "ast": 4,
-      "min": "20:41"
+      "min": "22:55"
      },
      {
       "name": "Mikel Brown Jr.",
@@ -66,42 +66,42 @@
    },
    "away": {
     "team": "BOS",
-    "score": 80,
+    "score": 88,
     "periods": [
      23,
      24,
-     33,
+     41,
      0
     ],
     "stats": {
-     "fgm": 26,
-     "fga": 54,
-     "fg3m": 14,
-     "fg3a": 32,
+     "fgm": 29,
+     "fga": 57,
+     "fg3m": 16,
+     "fg3a": 34,
      "ftm": 14,
      "fta": 16,
      "oreb": 7,
-     "dreb": 17,
-     "tov": 13,
-     "pf": 12,
-     "ast": 19,
+     "dreb": 21,
+     "tov": 14,
+     "pf": 17,
+     "ast": 22,
      "stl": 3,
      "blk": 2,
-     "pts_paint": 24,
+     "pts_paint": 26,
      "pts_second_chance": 2,
      "pts_fast_break": 6,
      "pts_off_tov": 19,
-     "pts_bench": 22,
-     "biggest_lead": 7,
+     "pts_bench": 25,
+     "biggest_lead": 13,
      "lead_changes": 2
     },
     "leaders": [
      {
       "name": "Jayson Tatum",
-      "pts": 27,
-      "reb": 5,
-      "ast": 7,
-      "min": "28:06"
+      "pts": 32,
+      "reb": 6,
+      "ast": 9,
+      "min": "30:20"
      },
      {
       "name": "Derrick White",
@@ -113,9 +113,9 @@
      {
       "name": "Baylor Scheierman",
       "pts": 9,
-      "reb": 1,
+      "reb": 3,
       "ast": 1,
-      "min": "16:15"
+      "min": "18:29"
      }
     ]
    },
@@ -159,6 +159,10 @@
     {
      "t": 33.5,
      "m": -7
+    },
+    {
+     "t": 35.8,
+     "m": -12
     }
    ]
   },
@@ -166,21 +170,21 @@
    "game_id": "0022600350",
    "tip_utc": "2026-12-13T20:30:00Z",
    "status": 2,
-   "status_text": "Half",
-   "period": 2,
-   "clock": "0:00",
+   "status_text": "Q3 10:55",
+   "period": 3,
+   "clock": "10:55",
    "home": {
     "team": "OKC",
-    "score": 59,
+    "score": 61,
     "periods": [
      27,
      32,
-     0,
+     2,
      0
     ],
     "stats": {
-     "fgm": 24,
-     "fga": 47,
+     "fgm": 25,
+     "fga": 49,
      "fg3m": 4,
      "fg3a": 12,
      "ftm": 7,
@@ -189,7 +193,7 @@
      "dreb": 15,
      "tov": 2,
      "pf": 10,
-     "ast": 12,
+     "ast": 13,
      "stl": 3,
      "blk": 2,
      "pts_paint": 36,
@@ -203,48 +207,48 @@
     "leaders": [
      {
       "name": "Shai Gilgeous-Alexander",
-      "pts": 15,
+      "pts": 17,
       "reb": 0,
       "ast": 2,
-      "min": "16:00"
+      "min": "17:00"
      },
      {
       "name": "Aday Mara",
       "pts": 8,
       "reb": 4,
       "ast": 3,
-      "min": "15:15"
+      "min": "16:15"
      },
      {
       "name": "Jared McCain",
       "pts": 8,
       "reb": 1,
       "ast": 2,
-      "min": "14:47"
+      "min": "15:47"
      }
     ]
    },
    "away": {
     "team": "TOR",
-    "score": 54,
+    "score": 56,
     "periods": [
      26,
      28,
-     0,
+     2,
      0
     ],
     "stats": {
-     "fgm": 18,
-     "fga": 43,
+     "fgm": 19,
+     "fga": 44,
      "fg3m": 7,
      "fg3a": 21,
      "ftm": 11,
      "fta": 13,
      "oreb": 4,
-     "dreb": 19,
+     "dreb": 20,
      "tov": 5,
      "pf": 10,
-     "ast": 15,
+     "ast": 16,
      "stl": 1,
      "blk": 2,
      "pts_paint": 18,
@@ -258,24 +262,24 @@
     "leaders": [
      {
       "name": "Ja'Kobe Walter",
-      "pts": 17,
+      "pts": 19,
       "reb": 5,
       "ast": 1,
-      "min": "18:55"
+      "min": "19:55"
      },
      {
       "name": "Scottie Barnes",
       "pts": 10,
-      "reb": 2,
+      "reb": 3,
       "ast": 2,
-      "min": "14:12"
+      "min": "15:12"
      },
      {
       "name": "Jakob Poeltl",
       "pts": 8,
       "reb": 7,
       "ast": 0,
-      "min": "15:47"
+      "min": "16:47"
      }
     ]
    },
@@ -307,6 +311,10 @@
     {
      "t": 24.0,
      "m": 5
+    },
+    {
+     "t": 25.1,
+     "m": 5
     }
    ]
   },
@@ -314,9 +322,9 @@
    "game_id": "0022600351",
    "tip_utc": "2026-12-13T22:00:00Z",
    "status": 1,
-   "status_text": "5:00 pm ET",
+   "status_text": "pregame",
    "period": 0,
-   "clock": "",
+   "clock": "0:00",
    "home": {
     "team": "IND",
     "score": 0,
@@ -325,7 +333,30 @@
      0,
      0,
      0
-    ]
+    ],
+    "stats": {
+     "fgm": 0,
+     "fga": 0,
+     "fg3m": 0,
+     "fg3a": 0,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 0,
+     "tov": 0,
+     "pf": 0,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 0,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 0,
+     "lead_changes": 0
+    },
+    "leaders": []
    },
    "away": {
     "team": "DET",
@@ -335,7 +366,30 @@
      0,
      0,
      0
-    ]
+    ],
+    "stats": {
+     "fgm": 0,
+     "fga": 0,
+     "fg3m": 0,
+     "fg3a": 0,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 0,
+     "tov": 0,
+     "pf": 0,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 0,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 0,
+     "lead_changes": 0
+    },
+    "leaders": []
    },
    "history": []
   },
