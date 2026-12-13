@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:20:19+00:00",
+ "updated": "2026-12-13T23:30:21+00:00",
  "board_date": "2026-12-13",
  "games": [
   {
@@ -370,36 +370,36 @@
    "game_id": "0022600351",
    "tip_utc": "2026-12-13T22:00:00Z",
    "status": 2,
-   "status_text": "Q3 12:00",
+   "status_text": "Q3 7:46",
    "period": 3,
-   "clock": "12:00",
+   "clock": "7:46",
    "home": {
     "team": "IND",
-    "score": 64,
+    "score": 76,
     "periods": [
      23,
      41,
-     0,
+     12,
      0
     ],
     "stats": {
-     "fgm": 23,
-     "fga": 52,
-     "fg3m": 7,
-     "fg3a": 16,
+     "fgm": 28,
+     "fga": 59,
+     "fg3m": 9,
+     "fg3a": 18,
      "ftm": 11,
      "fta": 12,
-     "oreb": 11,
-     "dreb": 15,
-     "tov": 5,
-     "pf": 9,
-     "ast": 14,
-     "stl": 6,
+     "oreb": 12,
+     "dreb": 18,
+     "tov": 7,
+     "pf": 13,
+     "ast": 17,
+     "stl": 7,
      "blk": 3,
-     "pts_paint": 30,
+     "pts_paint": 36,
      "pts_second_chance": 14,
      "pts_fast_break": 6,
-     "pts_off_tov": 14,
+     "pts_off_tov": 17,
      "pts_bench": 13,
      "biggest_lead": 13,
      "lead_changes": 4
@@ -410,56 +410,63 @@
       "pts": 22,
       "reb": 11,
       "ast": 0,
-      "min": "16:20"
+      "min": "20:33"
      },
      {
       "name": "Aaron Nesmith",
-      "pts": 16,
+      "pts": 21,
       "reb": 3,
       "ast": 0,
-      "min": "16:25"
+      "min": "20:38"
      },
      {
-      "name": "Obi Toppin",
-      "pts": 7,
+      "name": "Pascal Siakam",
+      "pts": 12,
       "reb": 3,
-      "ast": 2,
-      "min": "10:26"
+      "ast": 3,
+      "min": "17:47"
      }
     ]
    },
    "away": {
     "team": "DET",
-    "score": 53,
+    "score": 63,
     "periods": [
      24,
      29,
-     0,
+     10,
      0
     ],
     "stats": {
-     "fgm": 20,
-     "fga": 42,
-     "fg3m": 4,
-     "fg3a": 18,
-     "ftm": 9,
-     "fta": 11,
-     "oreb": 6,
-     "dreb": 16,
-     "tov": 10,
-     "pf": 10,
-     "ast": 13,
+     "fgm": 22,
+     "fga": 48,
+     "fg3m": 6,
+     "fg3a": 23,
+     "ftm": 13,
+     "fta": 17,
+     "oreb": 8,
+     "dreb": 17,
+     "tov": 11,
+     "pf": 12,
+     "ast": 15,
      "stl": 4,
-     "blk": 6,
+     "blk": 7,
      "pts_paint": 30,
-     "pts_second_chance": 11,
+     "pts_second_chance": 12,
      "pts_fast_break": 8,
-     "pts_off_tov": 9,
-     "pts_bench": 23,
+     "pts_off_tov": 10,
+     "pts_bench": 26,
      "biggest_lead": 4,
      "lead_changes": 4
     },
     "leaders": [
+     {
+      "name": "Duncan Robinson",
+      "pts": 12,
+      "reb": 2,
+      "ast": 1,
+      "min": "22:22"
+     },
      {
       "name": "Ebuka Okorie",
       "pts": 11,
@@ -470,16 +477,9 @@
      {
       "name": "John Collins",
       "pts": 9,
-      "reb": 5,
+      "reb": 6,
       "ast": 1,
-      "min": "15:16"
-     },
-     {
-      "name": "Kevin Huerter",
-      "pts": 7,
-      "reb": 1,
-      "ast": 2,
-      "min": "14:24"
+      "min": "19:29"
      }
     ]
    },
@@ -511,6 +511,10 @@
     {
      "t": 24.0,
      "m": 11
+    },
+    {
+     "t": 28.2,
+     "m": 13
     }
    ]
   },
@@ -518,37 +522,37 @@
    "game_id": "0022600352",
    "tip_utc": "2026-12-13T23:00:00Z",
    "status": 2,
-   "status_text": "Q1 6:11",
+   "status_text": "Q1 2:36",
    "period": 1,
-   "clock": "6:11",
+   "clock": "2:36",
    "home": {
     "team": "CHI",
-    "score": 11,
+    "score": 18,
     "periods": [
-     11,
+     18,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 4,
-     "fga": 10,
-     "fg3m": 3,
-     "fg3a": 7,
+     "fgm": 7,
+     "fga": 16,
+     "fg3m": 4,
+     "fg3a": 10,
      "ftm": 0,
      "fta": 0,
-     "oreb": 2,
+     "oreb": 3,
      "dreb": 3,
-     "tov": 2,
-     "pf": 1,
-     "ast": 3,
+     "tov": 4,
+     "pf": 6,
+     "ast": 5,
      "stl": 0,
      "blk": 0,
-     "pts_paint": 2,
-     "pts_second_chance": 0,
+     "pts_paint": 6,
+     "pts_second_chance": 2,
      "pts_fast_break": 2,
      "pts_off_tov": 0,
-     "pts_bench": 0,
+     "pts_bench": 7,
      "biggest_lead": 3,
      "lead_changes": 3
     },
@@ -572,62 +576,62 @@
       "pts": 3,
       "reb": 1,
       "ast": 2,
-      "min": "5:49"
+      "min": "6:31"
      }
     ]
    },
    "away": {
     "team": "HOU",
-    "score": 12,
+    "score": 24,
     "periods": [
-     12,
+     24,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 6,
-     "fga": 13,
+     "fgm": 11,
+     "fga": 20,
      "fg3m": 0,
-     "fg3a": 3,
-     "ftm": 0,
-     "fta": 0,
-     "oreb": 3,
-     "dreb": 3,
-     "tov": 1,
+     "fg3a": 5,
+     "ftm": 2,
+     "fta": 2,
+     "oreb": 5,
+     "dreb": 5,
+     "tov": 2,
      "pf": 1,
-     "ast": 3,
-     "stl": 1,
+     "ast": 6,
+     "stl": 2,
      "blk": 0,
-     "pts_paint": 12,
-     "pts_second_chance": 4,
+     "pts_paint": 20,
+     "pts_second_chance": 6,
      "pts_fast_break": 0,
-     "pts_off_tov": 2,
-     "pts_bench": 0,
-     "biggest_lead": 4,
+     "pts_off_tov": 6,
+     "pts_bench": 4,
+     "biggest_lead": 9,
      "lead_changes": 3
     },
     "leaders": [
+     {
+      "name": "Kevin Durant",
+      "pts": 6,
+      "reb": 3,
+      "ast": 2,
+      "min": "9:24"
+     },
+     {
+      "name": "Alperen Sengun",
+      "pts": 6,
+      "reb": 3,
+      "ast": 3,
+      "min": "9:24"
+     },
      {
       "name": "Amen Thompson",
       "pts": 6,
       "reb": 2,
       "ast": 0,
-      "min": "5:49"
-     },
-     {
-      "name": "Alperen Sengun",
-      "pts": 4,
-      "reb": 2,
-      "ast": 1,
-      "min": "5:49"
-     },
-     {
-      "name": "Kevin Durant",
-      "pts": 2,
-      "reb": 1,
-      "ast": 1,
-      "min": "5:49"
+      "min": "6:55"
      }
     ]
    },
@@ -635,6 +639,10 @@
     {
      "t": 5.8,
      "m": -1
+    },
+    {
+     "t": 9.4,
+     "m": -6
     }
    ]
   },
