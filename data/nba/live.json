@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T02:20:21+00:00",
+ "updated": "2026-12-14T02:30:22+00:00",
  "board_date": "2026-12-13",
  "games": [
   {
@@ -726,38 +726,38 @@
    "game_id": "0022600353",
    "tip_utc": "2026-12-14T00:00:00Z",
    "status": 2,
-   "status_text": "Q4 1:14",
+   "status_text": "Q4 :00.0",
    "period": 4,
-   "clock": "1:14",
+   "clock": "0:00",
    "home": {
     "team": "SAS",
-    "score": 96,
+    "score": 97,
     "periods": [
      15,
      29,
      26,
-     26
+     27
     ],
     "stats": {
      "fgm": 35,
-     "fga": 81,
+     "fga": 82,
      "fg3m": 10,
-     "fg3a": 32,
-     "ftm": 16,
-     "fta": 24,
+     "fg3a": 33,
+     "ftm": 17,
+     "fta": 26,
      "oreb": 8,
-     "dreb": 34,
-     "tov": 14,
-     "pf": 13,
+     "dreb": 35,
+     "tov": 15,
+     "pf": 14,
      "ast": 21,
-     "stl": 11,
-     "blk": 7,
+     "stl": 13,
+     "blk": 6,
      "pts_paint": 46,
      "pts_second_chance": 5,
      "pts_fast_break": 23,
-     "pts_off_tov": 16,
-     "pts_bench": 26,
-     "biggest_lead": 1,
+     "pts_off_tov": 18,
+     "pts_bench": 27,
+     "biggest_lead": 2,
      "lead_changes": 1
     },
     "leaders": [
@@ -766,51 +766,51 @@
       "pts": 38,
       "reb": 15,
       "ast": 6,
-      "min": "32:28"
+      "min": "33:39"
      },
      {
       "name": "Ja'Kobi Gillespie",
       "pts": 17,
       "reb": 1,
       "ast": 1,
-      "min": "17:30"
+      "min": "18:31"
      },
      {
       "name": "Stephon Castle",
       "pts": 14,
       "reb": 4,
       "ast": 5,
-      "min": "33:38"
+      "min": "34:49"
      }
     ]
    },
    "away": {
     "team": "LAC",
-    "score": 95,
+    "score": 97,
     "periods": [
      36,
      26,
      15,
-     18
+     20
     ],
     "stats": {
-     "fgm": 37,
+     "fgm": 38,
      "fga": 81,
      "fg3m": 11,
      "fg3a": 33,
      "ftm": 10,
-     "fta": 14,
+     "fta": 18,
      "oreb": 6,
      "dreb": 35,
-     "tov": 14,
-     "pf": 20,
+     "tov": 16,
+     "pf": 21,
      "ast": 21,
-     "stl": 8,
+     "stl": 9,
      "blk": 1,
      "pts_paint": 38,
      "pts_second_chance": 2,
      "pts_fast_break": 8,
-     "pts_off_tov": 15,
+     "pts_off_tov": 17,
      "pts_bench": 26,
      "biggest_lead": 24,
      "lead_changes": 1
@@ -821,21 +821,21 @@
       "pts": 26,
       "reb": 4,
       "ast": 6,
-      "min": "32:05"
+      "min": "33:16"
      },
      {
       "name": "Brandon Ingram",
-      "pts": 18,
+      "pts": 20,
       "reb": 5,
       "ast": 4,
-      "min": "34:37"
+      "min": "35:48"
      },
      {
       "name": "Derrick Jones Jr.",
       "pts": 13,
       "reb": 3,
       "ast": 0,
-      "min": "26:04"
+      "min": "27:14"
      }
     ]
    },
@@ -891,6 +891,10 @@
     {
      "t": 46.8,
      "m": 1
+    },
+    {
+     "t": 48.0,
+     "m": 0
     }
    ]
   },
@@ -898,37 +902,37 @@
    "game_id": "0022600354",
    "tip_utc": "2026-12-14T02:00:00Z",
    "status": 2,
-   "status_text": "Q1 6:27",
+   "status_text": "Q1 2:35",
    "period": 1,
-   "clock": "6:27",
+   "clock": "2:35",
    "home": {
     "team": "SAC",
-    "score": 16,
+    "score": 20,
     "periods": [
-     16,
+     20,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 6,
-     "fga": 13,
+     "fgm": 8,
+     "fga": 22,
      "fg3m": 4,
-     "fg3a": 5,
+     "fg3a": 7,
      "ftm": 0,
-     "fta": 0,
-     "oreb": 1,
-     "dreb": 7,
-     "tov": 0,
-     "pf": 2,
-     "ast": 4,
+     "fta": 1,
+     "oreb": 2,
+     "dreb": 11,
+     "tov": 2,
+     "pf": 5,
+     "ast": 5,
      "stl": 0,
-     "blk": 2,
-     "pts_paint": 4,
-     "pts_second_chance": 3,
-     "pts_fast_break": 5,
+     "blk": 3,
+     "pts_paint": 8,
+     "pts_second_chance": 5,
+     "pts_fast_break": 10,
      "pts_off_tov": 0,
-     "pts_bench": 0,
+     "pts_bench": 2,
      "biggest_lead": 11,
      "lead_changes": 0
     },
@@ -938,52 +942,52 @@
       "pts": 8,
       "reb": 1,
       "ast": 0,
-      "min": "5:33"
+      "min": "9:16"
      },
      {
       "name": "Zach LaVine",
       "pts": 6,
-      "reb": 2,
-      "ast": 1,
-      "min": "5:33"
+      "reb": 3,
+      "ast": 2,
+      "min": "7:00"
      },
      {
       "name": "Domantas Sabonis",
       "pts": 2,
       "reb": 3,
       "ast": 1,
-      "min": "5:33"
+      "min": "7:00"
      }
     ]
    },
    "away": {
     "team": "NOP",
-    "score": 10,
+    "score": 20,
     "periods": [
-     10,
+     20,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 4,
-     "fga": 11,
+     "fgm": 8,
+     "fga": 21,
      "fg3m": 2,
-     "fg3a": 3,
-     "ftm": 0,
-     "fta": 1,
-     "oreb": 0,
-     "dreb": 6,
+     "fg3a": 6,
+     "ftm": 2,
+     "fta": 4,
+     "oreb": 2,
+     "dreb": 12,
      "tov": 0,
      "pf": 0,
-     "ast": 2,
-     "stl": 0,
-     "blk": 2,
-     "pts_paint": 2,
-     "pts_second_chance": 0,
-     "pts_fast_break": 0,
-     "pts_off_tov": 0,
-     "pts_bench": 0,
+     "ast": 3,
+     "stl": 1,
+     "blk": 4,
+     "pts_paint": 8,
+     "pts_second_chance": 2,
+     "pts_fast_break": 2,
+     "pts_off_tov": 2,
+     "pts_bench": 3,
      "biggest_lead": 0,
      "lead_changes": 0
     },
@@ -991,23 +995,23 @@
      {
       "name": "Michael Porter Jr.",
       "pts": 8,
-      "reb": 3,
+      "reb": 4,
       "ast": 0,
-      "min": "5:33"
+      "min": "7:00"
      },
      {
       "name": "Zion Williamson",
-      "pts": 2,
-      "reb": 0,
+      "pts": 4,
+      "reb": 1,
       "ast": 0,
-      "min": "5:33"
+      "min": "9:16"
      },
      {
       "name": "Yves Missi",
-      "pts": 0,
-      "reb": 1,
+      "pts": 3,
+      "reb": 2,
       "ast": 1,
-      "min": "5:33"
+      "min": "7:00"
      }
     ]
    },
@@ -1015,6 +1019,10 @@
     {
      "t": 5.5,
      "m": 6
+    },
+    {
+     "t": 9.4,
+     "m": 0
     }
    ]
   }
