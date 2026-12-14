@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:40:22+00:00",
+ "updated": "2026-12-14T01:50:17+00:00",
  "board_date": "2026-12-13",
  "games": [
   {
@@ -726,116 +726,116 @@
    "game_id": "0022600353",
    "tip_utc": "2026-12-14T00:00:00Z",
    "status": 2,
-   "status_text": "Q3 5:02",
+   "status_text": "END Q3",
    "period": 3,
-   "clock": "5:02",
+   "clock": "0:00",
    "home": {
     "team": "SAS",
-    "score": 62,
+    "score": 70,
     "periods": [
      15,
      29,
-     18,
+     26,
      0
     ],
     "stats": {
-     "fgm": 24,
-     "fga": 53,
-     "fg3m": 4,
-     "fg3a": 19,
-     "ftm": 10,
-     "fta": 16,
-     "oreb": 5,
-     "dreb": 23,
-     "tov": 11,
-     "pf": 7,
-     "ast": 14,
+     "fgm": 26,
+     "fga": 63,
+     "fg3m": 5,
+     "fg3a": 24,
+     "ftm": 13,
+     "fta": 19,
+     "oreb": 7,
+     "dreb": 30,
+     "tov": 12,
+     "pf": 8,
+     "ast": 15,
      "stl": 7,
-     "blk": 2,
-     "pts_paint": 36,
-     "pts_second_chance": 3,
+     "blk": 5,
+     "pts_paint": 38,
+     "pts_second_chance": 5,
      "pts_fast_break": 20,
      "pts_off_tov": 10,
-     "pts_bench": 9,
+     "pts_bench": 12,
      "biggest_lead": 0,
      "lead_changes": 0
     },
     "leaders": [
      {
       "name": "Victor Wembanyama",
-      "pts": 32,
-      "reb": 11,
+      "pts": 34,
+      "reb": 13,
       "ast": 4,
-      "min": "21:51"
+      "min": "25:25"
      },
      {
       "name": "Stephon Castle",
-      "pts": 10,
+      "pts": 13,
       "reb": 3,
       "ast": 3,
-      "min": "23:44"
+      "min": "25:15"
      },
      {
       "name": "Tobias Harris",
       "pts": 6,
-      "reb": 0,
-      "ast": 0,
-      "min": "9:55"
+      "reb": 4,
+      "ast": 1,
+      "min": "15:00"
      }
     ]
    },
    "away": {
     "team": "LAC",
-    "score": 71,
+    "score": 77,
     "periods": [
      36,
      26,
-     9,
+     15,
      0
     ],
     "stats": {
-     "fgm": 27,
-     "fga": 55,
+     "fgm": 29,
+     "fga": 66,
      "fg3m": 10,
-     "fg3a": 25,
-     "ftm": 7,
-     "fta": 9,
-     "oreb": 4,
-     "dreb": 24,
+     "fg3a": 27,
+     "ftm": 9,
+     "fta": 11,
+     "oreb": 5,
+     "dreb": 28,
      "tov": 9,
-     "pf": 14,
+     "pf": 16,
      "ast": 16,
-     "stl": 6,
+     "stl": 7,
      "blk": 1,
-     "pts_paint": 24,
+     "pts_paint": 28,
      "pts_second_chance": 2,
-     "pts_fast_break": 4,
+     "pts_fast_break": 6,
      "pts_off_tov": 15,
-     "pts_bench": 16,
+     "pts_bench": 20,
      "biggest_lead": 24,
      "lead_changes": 0
     },
     "leaders": [
      {
       "name": "Darius Garland",
-      "pts": 16,
+      "pts": 18,
       "reb": 4,
       "ast": 6,
-      "min": "25:08"
+      "min": "26:39"
      },
      {
       "name": "Brandon Ingram",
       "pts": 14,
       "reb": 5,
       "ast": 4,
-      "min": "24:37"
+      "min": "25:15"
      },
      {
       "name": "Derrick Jones Jr.",
       "pts": 13,
       "reb": 3,
       "ast": 0,
-      "min": "22:07"
+      "min": "22:45"
      }
     ]
    },
@@ -875,6 +875,10 @@
     {
      "t": 31.0,
      "m": -9
+    },
+    {
+     "t": 36.0,
+     "m": -7
     }
    ]
   },
