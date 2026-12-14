@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T02:40:18+00:00",
+ "updated": "2026-12-14T02:50:18+00:00",
  "board_date": "2026-12-13",
  "games": [
   {
@@ -725,40 +725,40 @@
   {
    "game_id": "0022600353",
    "tip_utc": "2026-12-14T00:00:00Z",
-   "status": 2,
-   "status_text": "OT :45.4",
+   "status": 3,
+   "status_text": "Final",
    "period": 5,
-   "clock": "0:45",
+   "clock": "0:00",
    "home": {
     "team": "SAS",
-    "score": 108,
+    "score": 111,
     "periods": [
      15,
      29,
      26,
      27,
-     11
+     14
     ],
     "stats": {
-     "fgm": 40,
-     "fga": 88,
-     "fg3m": 11,
-     "fg3a": 34,
+     "fgm": 41,
+     "fga": 90,
+     "fg3m": 12,
+     "fg3a": 35,
      "ftm": 17,
-     "fta": 26,
+     "fta": 28,
      "oreb": 9,
-     "dreb": 35,
+     "dreb": 37,
      "tov": 16,
      "pf": 16,
-     "ast": 24,
-     "stl": 15,
+     "ast": 25,
+     "stl": 16,
      "blk": 6,
      "pts_paint": 48,
      "pts_second_chance": 8,
      "pts_fast_break": 23,
-     "pts_off_tov": 20,
-     "pts_bench": 27,
-     "biggest_lead": 2,
+     "pts_off_tov": 23,
+     "pts_bench": 30,
+     "biggest_lead": 5,
      "lead_changes": 3
     },
     "leaders": [
@@ -766,22 +766,22 @@
       "name": "Victor Wembanyama",
       "pts": 46,
       "reb": 15,
-      "ast": 7,
-      "min": "37:36"
+      "ast": 8,
+      "min": "38:42"
      },
      {
       "name": "Stephon Castle",
       "pts": 17,
-      "reb": 4,
+      "reb": 6,
       "ast": 6,
-      "min": "38:46"
+      "min": "39:52"
      },
      {
       "name": "Ja'Kobi Gillespie",
       "pts": 17,
       "reb": 1,
       "ast": 2,
-      "min": "22:28"
+      "min": "23:34"
      }
     ]
    },
@@ -797,18 +797,18 @@
     ],
     "stats": {
      "fgm": 41,
-     "fga": 84,
+     "fga": 86,
      "fg3m": 12,
-     "fg3a": 34,
+     "fg3a": 36,
      "ftm": 12,
      "fta": 20,
      "oreb": 6,
-     "dreb": 35,
-     "tov": 18,
-     "pf": 22,
+     "dreb": 37,
+     "tov": 19,
+     "pf": 24,
      "ast": 24,
      "stl": 10,
-     "blk": 1,
+     "blk": 2,
      "pts_paint": 40,
      "pts_second_chance": 2,
      "pts_fast_break": 8,
@@ -823,21 +823,21 @@
       "pts": 28,
       "reb": 4,
       "ast": 7,
-      "min": "37:10"
+      "min": "38:16"
      },
      {
       "name": "Brandon Ingram",
-      "pts": 20,
-      "reb": 5,
+      "pts": 22,
+      "reb": 6,
       "ast": 6,
-      "min": "39:42"
+      "min": "40:48"
      },
      {
       "name": "Derrick Jones Jr.",
       "pts": 16,
       "reb": 3,
       "ast": 0,
-      "min": "31:12"
+      "min": "31:56"
      }
     ]
    },
@@ -901,6 +901,10 @@
     {
      "t": 52.2,
      "m": 2
+    },
+    {
+     "t": 53.0,
+     "m": 5
     }
    ]
   },
@@ -908,32 +912,32 @@
    "game_id": "0022600354",
    "tip_utc": "2026-12-14T02:00:00Z",
    "status": 2,
-   "status_text": "Q2 10:14",
+   "status_text": "Q2 7:04",
    "period": 2,
-   "clock": "10:14",
+   "clock": "7:04",
    "home": {
     "team": "SAC",
-    "score": 27,
+    "score": 31,
     "periods": [
      27,
-     0,
+     4,
      0,
      0
     ],
     "stats": {
-     "fgm": 10,
-     "fga": 26,
-     "fg3m": 5,
-     "fg3a": 8,
-     "ftm": 2,
-     "fta": 3,
+     "fgm": 11,
+     "fga": 30,
+     "fg3m": 6,
+     "fg3a": 12,
+     "ftm": 3,
+     "fta": 5,
      "oreb": 2,
-     "dreb": 12,
-     "tov": 5,
-     "pf": 7,
-     "ast": 7,
+     "dreb": 14,
+     "tov": 7,
+     "pf": 11,
+     "ast": 8,
      "stl": 1,
-     "blk": 4,
+     "blk": 6,
      "pts_paint": 10,
      "pts_second_chance": 5,
      "pts_fast_break": 10,
@@ -944,80 +948,80 @@
     },
     "leaders": [
      {
+      "name": "Zach LaVine",
+      "pts": 10,
+      "reb": 3,
+      "ast": 2,
+      "min": "9:57"
+     },
+     {
       "name": "De'Andre Hunter",
       "pts": 8,
       "reb": 1,
       "ast": 0,
-      "min": "9:16"
+      "min": "12:13"
      },
      {
       "name": "Maxime Raynaud",
       "pts": 7,
       "reb": 2,
-      "ast": 1,
-      "min": "6:42"
-     },
-     {
-      "name": "Zach LaVine",
-      "pts": 6,
-      "reb": 3,
       "ast": 2,
-      "min": "7:00"
+      "min": "8:46"
      }
     ]
    },
    "away": {
     "team": "NOP",
-    "score": 33,
+    "score": 42,
     "periods": [
      27,
-     6,
+     15,
      0,
      0
     ],
     "stats": {
-     "fgm": 12,
-     "fga": 28,
+     "fgm": 15,
+     "fga": 33,
      "fg3m": 3,
      "fg3a": 8,
-     "ftm": 6,
-     "fta": 8,
+     "ftm": 9,
+     "fta": 11,
      "oreb": 3,
-     "dreb": 14,
+     "dreb": 17,
      "tov": 2,
-     "pf": 2,
-     "ast": 6,
-     "stl": 3,
+     "pf": 3,
+     "ast": 8,
+     "stl": 4,
      "blk": 5,
-     "pts_paint": 14,
+     "pts_paint": 20,
      "pts_second_chance": 5,
      "pts_fast_break": 6,
-     "pts_off_tov": 10,
-     "pts_bench": 16,
-     "biggest_lead": 6,
+     "pts_off_tov": 14,
+     "pts_bench": 21,
+     "biggest_lead": 11,
      "lead_changes": 1
     },
     "leaders": [
      {
       "name": "Michael Porter Jr.",
       "pts": 8,
-      "reb": 4,
+      "reb": 5,
       "ast": 0,
-      "min": "7:00"
+      "min": "9:57"
+     },
+     {
+      "name": "Zion Williamson",
+      "pts": 8,
+      "reb": 1,
+      "ast": 0,
+      "min": "10:34"
      },
      {
       "name": "Derik Queen",
       "pts": 7,
-      "reb": 2,
-      "ast": 0,
-      "min": "6:42"
-     },
-     {
-      "name": "Bryce McGowens",
-      "pts": 5,
-      "reb": 1,
-      "ast": 1,
-      "min": "4:26"
+      "reb": 3,
+      "ast": 2,
+      "min": "9:56"
      }
     ]
    },
@@ -1033,6 +1037,10 @@
     {
      "t": 13.8,
      "m": -6
+    },
+    {
+     "t": 16.9,
+     "m": -11
     }
    ]
   }
