@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T00:10:19+00:00",
+ "updated": "2026-12-14T00:20:19+00:00",
  "board_date": "2026-12-13",
  "games": [
   {
@@ -370,33 +370,33 @@
    "game_id": "0022600351",
    "tip_utc": "2026-12-13T22:00:00Z",
    "status": 2,
-   "status_text": "Q4 6:19",
+   "status_text": "Q4 3:56",
    "period": 4,
-   "clock": "6:19",
+   "clock": "3:56",
    "home": {
     "team": "IND",
-    "score": 106,
+    "score": 112,
     "periods": [
      23,
      41,
      29,
-     13
+     19
     ],
     "stats": {
-     "fgm": 39,
-     "fga": 85,
+     "fgm": 40,
+     "fga": 87,
      "fg3m": 14,
      "fg3a": 30,
-     "ftm": 14,
-     "fta": 15,
+     "ftm": 18,
+     "fta": 19,
      "oreb": 15,
-     "dreb": 22,
-     "tov": 10,
-     "pf": 18,
+     "dreb": 27,
+     "tov": 11,
+     "pf": 20,
      "ast": 28,
      "stl": 11,
      "blk": 5,
-     "pts_paint": 46,
+     "pts_paint": 48,
      "pts_second_chance": 17,
      "pts_fast_break": 8,
      "pts_off_tov": 21,
@@ -406,56 +406,56 @@
     },
     "leaders": [
      {
-      "name": "Ivica Zubac",
-      "pts": 28,
-      "reb": 12,
-      "ast": 2,
-      "min": "29:27"
-     },
-     {
       "name": "Aaron Nesmith",
-      "pts": 25,
+      "pts": 29,
       "reb": 4,
       "ast": 3,
-      "min": "28:09"
+      "min": "30:28"
+     },
+     {
+      "name": "Ivica Zubac",
+      "pts": 28,
+      "reb": 15,
+      "ast": 2,
+      "min": "31:46"
      },
      {
       "name": "Pascal Siakam",
       "pts": 12,
       "reb": 4,
       "ast": 3,
-      "min": "23:56"
+      "min": "26:15"
      }
     ]
    },
    "away": {
     "team": "DET",
-    "score": 95,
+    "score": 99,
     "periods": [
      24,
      29,
      28,
-     14
+     18
     ],
     "stats": {
      "fgm": 32,
-     "fga": 65,
+     "fga": 72,
      "fg3m": 11,
-     "fg3a": 29,
-     "ftm": 20,
-     "fta": 25,
-     "oreb": 8,
-     "dreb": 26,
+     "fg3a": 32,
+     "ftm": 24,
+     "fta": 30,
+     "oreb": 10,
+     "dreb": 27,
      "tov": 15,
-     "pf": 15,
+     "pf": 16,
      "ast": 22,
      "stl": 6,
      "blk": 11,
      "pts_paint": 36,
      "pts_second_chance": 12,
      "pts_fast_break": 14,
-     "pts_off_tov": 12,
-     "pts_bench": 33,
+     "pts_off_tov": 15,
+     "pts_bench": 34,
      "biggest_lead": 4,
      "lead_changes": 4
     },
@@ -465,21 +465,21 @@
       "pts": 18,
       "reb": 3,
       "ast": 2,
-      "min": "29:44"
+      "min": "31:42"
      },
      {
       "name": "John Collins",
       "pts": 17,
       "reb": 8,
       "ast": 1,
-      "min": "28:30"
+      "min": "28:51"
      },
      {
       "name": "Daniss Jenkins",
-      "pts": 13,
+      "pts": 16,
       "reb": 2,
       "ast": 4,
-      "min": "29:13"
+      "min": "29:34"
      }
     ]
    },
@@ -531,6 +531,10 @@
     {
      "t": 41.7,
      "m": 11
+    },
+    {
+     "t": 44.1,
+     "m": 13
     }
    ]
   },
@@ -538,34 +542,34 @@
    "game_id": "0022600352",
    "tip_utc": "2026-12-13T23:00:00Z",
    "status": 2,
-   "status_text": "Half",
-   "period": 2,
-   "clock": "0:00",
+   "status_text": "Q3 11:12",
+   "period": 3,
+   "clock": "11:12",
    "home": {
     "team": "CHI",
-    "score": 55,
+    "score": 58,
     "periods": [
      25,
      30,
-     0,
+     3,
      0
     ],
     "stats": {
-     "fgm": 22,
-     "fga": 44,
+     "fgm": 23,
+     "fga": 46,
      "fg3m": 10,
-     "fg3a": 25,
-     "ftm": 1,
-     "fta": 2,
-     "oreb": 5,
+     "fg3a": 26,
+     "ftm": 2,
+     "fta": 3,
+     "oreb": 6,
      "dreb": 18,
      "tov": 10,
      "pf": 12,
-     "ast": 17,
+     "ast": 18,
      "stl": 2,
      "blk": 0,
-     "pts_paint": 24,
-     "pts_second_chance": 4,
+     "pts_paint": 26,
+     "pts_second_chance": 7,
      "pts_fast_break": 14,
      "pts_off_tov": 5,
      "pts_bench": 20,
@@ -581,18 +585,18 @@
       "min": "14:32"
      },
      {
-      "name": "Matas Buzelis",
-      "pts": 9,
-      "reb": 4,
-      "ast": 2,
-      "min": "21:07"
+      "name": "Isaac Okoro",
+      "pts": 11,
+      "reb": 2,
+      "ast": 1,
+      "min": "10:19"
      },
      {
-      "name": "Buddy Hield",
+      "name": "Matas Buzelis",
       "pts": 9,
-      "reb": 3,
-      "ast": 1,
-      "min": "9:28"
+      "reb": 5,
+      "ast": 2,
+      "min": "21:43"
      }
     ]
    },
@@ -615,7 +619,7 @@
      "oreb": 8,
      "dreb": 15,
      "tov": 5,
-     "pf": 6,
+     "pf": 7,
      "ast": 14,
      "stl": 6,
      "blk": 3,
@@ -633,21 +637,21 @@
       "pts": 12,
       "reb": 3,
       "ast": 3,
-      "min": "17:26"
+      "min": "18:02"
      },
      {
       "name": "Amen Thompson",
       "pts": 11,
       "reb": 4,
       "ast": 0,
-      "min": "15:55"
+      "min": "16:31"
      },
      {
       "name": "Alperen Sengun",
       "pts": 10,
       "reb": 5,
       "ast": 5,
-      "min": "16:17"
+      "min": "16:53"
      }
     ]
    },
@@ -675,40 +679,44 @@
     {
      "t": 24.0,
      "m": 2
+    },
+    {
+     "t": 24.8,
+     "m": 5
     }
    ]
   },
   {
    "game_id": "0022600353",
    "tip_utc": "2026-12-14T00:00:00Z",
-   "status": 1,
-   "status_text": "pregame",
-   "period": 0,
-   "clock": "0:00",
+   "status": 2,
+   "status_text": "Q1 8:08",
+   "period": 1,
+   "clock": "8:08",
    "home": {
     "team": "SAS",
-    "score": 0,
+    "score": 2,
     "periods": [
-     0,
+     2,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 0,
-     "fga": 0,
+     "fgm": 1,
+     "fga": 10,
      "fg3m": 0,
-     "fg3a": 0,
+     "fg3a": 5,
      "ftm": 0,
      "fta": 0,
-     "oreb": 0,
-     "dreb": 0,
-     "tov": 0,
-     "pf": 0,
-     "ast": 0,
+     "oreb": 3,
+     "dreb": 1,
+     "tov": 2,
+     "pf": 1,
+     "ast": 1,
      "stl": 0,
      "blk": 0,
-     "pts_paint": 0,
+     "pts_paint": 2,
      "pts_second_chance": 0,
      "pts_fast_break": 0,
      "pts_off_tov": 0,
@@ -716,42 +724,91 @@
      "biggest_lead": 0,
      "lead_changes": 0
     },
-    "leaders": []
+    "leaders": [
+     {
+      "name": "Julian Champagnie",
+      "pts": 2,
+      "reb": 1,
+      "ast": 0,
+      "min": "3:43"
+     },
+     {
+      "name": "Harrison Barnes",
+      "pts": 0,
+      "reb": 1,
+      "ast": 0,
+      "min": "3:43"
+     },
+     {
+      "name": "Victor Wembanyama",
+      "pts": 0,
+      "reb": 1,
+      "ast": 1,
+      "min": "3:43"
+     }
+    ]
    },
    "away": {
     "team": "LAC",
-    "score": 0,
+    "score": 9,
     "periods": [
-     0,
+     9,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 0,
-     "fga": 0,
-     "fg3m": 0,
-     "fg3a": 0,
-     "ftm": 0,
-     "fta": 0,
+     "fgm": 3,
+     "fga": 4,
+     "fg3m": 2,
+     "fg3a": 3,
+     "ftm": 1,
+     "fta": 2,
      "oreb": 0,
-     "dreb": 0,
-     "tov": 0,
-     "pf": 0,
-     "ast": 0,
-     "stl": 0,
+     "dreb": 4,
+     "tov": 1,
+     "pf": 3,
+     "ast": 2,
+     "stl": 1,
      "blk": 0,
-     "pts_paint": 0,
+     "pts_paint": 2,
      "pts_second_chance": 0,
      "pts_fast_break": 0,
-     "pts_off_tov": 0,
+     "pts_off_tov": 5,
      "pts_bench": 0,
-     "biggest_lead": 0,
+     "biggest_lead": 9,
      "lead_changes": 0
     },
-    "leaders": []
+    "leaders": [
+     {
+      "name": "Derrick Jones Jr.",
+      "pts": 6,
+      "reb": 0,
+      "ast": 0,
+      "min": "3:43"
+     },
+     {
+      "name": "Darius Garland",
+      "pts": 3,
+      "reb": 2,
+      "ast": 0,
+      "min": "3:43"
+     },
+     {
+      "name": "Brandon Ingram",
+      "pts": 0,
+      "reb": 0,
+      "ast": 2,
+      "min": "3:43"
+     }
+    ]
    },
-   "history": []
+   "history": [
+    {
+     "t": 3.9,
+     "m": -7
+    }
+   ]
   },
   {
    "game_id": "0022600354",
