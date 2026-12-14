@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T04:00:23+00:00",
+ "updated": "2026-12-14T04:10:21+00:00",
  "board_date": "2026-12-13",
  "games": [
   {
@@ -912,116 +912,116 @@
    "game_id": "0022600354",
    "tip_utc": "2026-12-14T02:00:00Z",
    "status": 2,
-   "status_text": "Q4 8:26",
+   "status_text": "Q4 5:22",
    "period": 4,
-   "clock": "8:26",
+   "clock": "5:22",
    "home": {
     "team": "SAC",
-    "score": 82,
+    "score": 94,
     "periods": [
      27,
      27,
      24,
-     4
+     16
     ],
     "stats": {
-     "fgm": 28,
-     "fga": 71,
-     "fg3m": 12,
-     "fg3a": 25,
-     "ftm": 14,
-     "fta": 20,
+     "fgm": 32,
+     "fga": 77,
+     "fg3m": 13,
+     "fg3a": 27,
+     "ftm": 17,
+     "fta": 23,
      "oreb": 8,
-     "dreb": 31,
+     "dreb": 34,
      "tov": 17,
      "pf": 25,
-     "ast": 16,
+     "ast": 18,
      "stl": 4,
-     "blk": 9,
-     "pts_paint": 30,
+     "blk": 10,
+     "pts_paint": 36,
      "pts_second_chance": 7,
-     "pts_fast_break": 16,
+     "pts_fast_break": 18,
      "pts_off_tov": 17,
-     "pts_bench": 24,
+     "pts_bench": 27,
      "biggest_lead": 11,
      "lead_changes": 1
     },
     "leaders": [
      {
       "name": "Darius Acuff Jr.",
-      "pts": 28,
+      "pts": 30,
       "reb": 5,
-      "ast": 2,
-      "min": "29:57"
+      "ast": 4,
+      "min": "33:01"
+     },
+     {
+      "name": "Zach LaVine",
+      "pts": 18,
+      "reb": 7,
+      "ast": 3,
+      "min": "26:55"
      },
      {
       "name": "De'Andre Hunter",
       "pts": 12,
       "reb": 2,
       "ast": 1,
-      "min": "25:33"
-     },
-     {
-      "name": "Zach LaVine",
-      "pts": 11,
-      "reb": 6,
-      "ast": 3,
-      "min": "23:36"
+      "min": "28:52"
      }
     ]
    },
    "away": {
     "team": "NOP",
-    "score": 99,
+    "score": 106,
     "periods": [
      27,
      41,
      24,
-     7
+     14
     ],
     "stats": {
-     "fgm": 36,
-     "fga": 74,
-     "fg3m": 7,
-     "fg3a": 17,
+     "fgm": 39,
+     "fga": 81,
+     "fg3m": 8,
+     "fg3a": 20,
      "ftm": 20,
      "fta": 28,
-     "oreb": 7,
-     "dreb": 37,
+     "oreb": 8,
+     "dreb": 39,
      "tov": 11,
-     "pf": 15,
-     "ast": 20,
+     "pf": 19,
+     "ast": 21,
      "stl": 9,
-     "blk": 11,
-     "pts_paint": 46,
-     "pts_second_chance": 11,
+     "blk": 10,
+     "pts_paint": 50,
+     "pts_second_chance": 14,
      "pts_fast_break": 18,
      "pts_off_tov": 25,
-     "pts_bench": 42,
-     "biggest_lead": 17,
+     "pts_bench": 44,
+     "biggest_lead": 19,
      "lead_changes": 1
     },
     "leaders": [
      {
       "name": "Michael Porter Jr.",
       "pts": 21,
-      "reb": 6,
+      "reb": 7,
       "ast": 0,
-      "min": "25:15"
+      "min": "28:19"
      },
      {
       "name": "Zion Williamson",
-      "pts": 19,
+      "pts": 21,
       "reb": 3,
       "ast": 3,
-      "min": "26:48"
+      "min": "30:07"
      },
      {
       "name": "Derik Queen",
       "pts": 14,
-      "reb": 7,
-      "ast": 2,
-      "min": "19:48"
+      "reb": 8,
+      "ast": 3,
+      "min": "23:07"
      }
     ]
    },
@@ -1065,6 +1065,10 @@
     {
      "t": 39.6,
      "m": -17
+    },
+    {
+     "t": 42.6,
+     "m": -12
     }
    ]
   }
