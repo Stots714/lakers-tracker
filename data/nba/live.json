@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T03:40:21+00:00",
+ "updated": "2026-12-14T03:50:26+00:00",
  "board_date": "2026-12-13",
  "games": [
   {
@@ -912,54 +912,54 @@
    "game_id": "0022600354",
    "tip_utc": "2026-12-14T02:00:00Z",
    "status": 2,
-   "status_text": "Q3 5:40",
+   "status_text": "Q3 :46.2",
    "period": 3,
-   "clock": "5:40",
+   "clock": "0:46",
    "home": {
     "team": "SAC",
-    "score": 66,
+    "score": 78,
     "periods": [
      27,
      27,
-     12,
+     24,
      0
     ],
     "stats": {
-     "fgm": 22,
-     "fga": 55,
-     "fg3m": 10,
-     "fg3a": 20,
-     "ftm": 12,
-     "fta": 18,
-     "oreb": 5,
-     "dreb": 28,
-     "tov": 12,
-     "pf": 19,
-     "ast": 14,
-     "stl": 3,
-     "blk": 8,
-     "pts_paint": 24,
-     "pts_second_chance": 5,
+     "fgm": 26,
+     "fga": 64,
+     "fg3m": 12,
+     "fg3a": 23,
+     "ftm": 14,
+     "fta": 20,
+     "oreb": 7,
+     "dreb": 30,
+     "tov": 15,
+     "pf": 22,
+     "ast": 15,
+     "stl": 4,
+     "blk": 9,
+     "pts_paint": 28,
+     "pts_second_chance": 7,
      "pts_fast_break": 16,
-     "pts_off_tov": 9,
-     "pts_bench": 18,
+     "pts_off_tov": 15,
+     "pts_bench": 22,
      "biggest_lead": 11,
      "lead_changes": 1
     },
     "leaders": [
      {
       "name": "Darius Acuff Jr.",
-      "pts": 20,
-      "reb": 4,
+      "pts": 28,
+      "reb": 5,
       "ast": 2,
-      "min": "24:17"
+      "min": "29:11"
      },
      {
       "name": "De'Andre Hunter",
       "pts": 12,
       "reb": 2,
-      "ast": 0,
-      "min": "18:33"
+      "ast": 1,
+      "min": "22:14"
      },
      {
       "name": "Zach LaVine",
@@ -972,32 +972,32 @@
    },
    "away": {
     "team": "NOP",
-    "score": 79,
+    "score": 90,
     "periods": [
      27,
      41,
-     11,
+     22,
      0
     ],
     "stats": {
-     "fgm": 30,
-     "fga": 63,
-     "fg3m": 4,
-     "fg3a": 13,
-     "ftm": 15,
-     "fta": 22,
-     "oreb": 5,
-     "dreb": 31,
-     "tov": 6,
-     "pf": 11,
-     "ast": 16,
-     "stl": 6,
-     "blk": 9,
-     "pts_paint": 40,
+     "fgm": 33,
+     "fga": 69,
+     "fg3m": 6,
+     "fg3a": 15,
+     "ftm": 17,
+     "fta": 25,
+     "oreb": 6,
+     "dreb": 33,
+     "tov": 9,
+     "pf": 14,
+     "ast": 18,
+     "stl": 8,
+     "blk": 10,
+     "pts_paint": 42,
      "pts_second_chance": 9,
-     "pts_fast_break": 14,
-     "pts_off_tov": 18,
-     "pts_bench": 24,
+     "pts_fast_break": 16,
+     "pts_off_tov": 23,
+     "pts_bench": 32,
      "biggest_lead": 17,
      "lead_changes": 1
     },
@@ -1007,14 +1007,14 @@
       "pts": 21,
       "reb": 6,
       "ast": 0,
-      "min": "23:21"
+      "min": "25:15"
      },
      {
       "name": "Zion Williamson",
-      "pts": 17,
-      "reb": 2,
-      "ast": 2,
-      "min": "23:58"
+      "pts": 19,
+      "reb": 3,
+      "ast": 3,
+      "min": "26:33"
      },
      {
       "name": "Yves Missi",
@@ -1057,6 +1057,10 @@
     {
      "t": 30.3,
      "m": -13
+    },
+    {
+     "t": 35.2,
+     "m": -12
     }
    ]
   }
