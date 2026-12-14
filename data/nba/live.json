@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T00:35:21+00:00",
+ "updated": "2026-12-14T00:45:17+00:00",
  "board_date": "2026-12-13",
  "games": [
   {
@@ -550,116 +550,116 @@
    "game_id": "0022600352",
    "tip_utc": "2026-12-13T23:00:00Z",
    "status": 2,
-   "status_text": "Q3 5:40",
+   "status_text": "Q3 :09.0",
    "period": 3,
-   "clock": "5:40",
+   "clock": "0:09",
    "home": {
     "team": "CHI",
-    "score": 67,
+    "score": 90,
     "periods": [
      25,
      30,
-     12,
+     35,
      0
     ],
     "stats": {
-     "fgm": 27,
-     "fga": 56,
-     "fg3m": 11,
-     "fg3a": 30,
-     "ftm": 2,
-     "fta": 3,
+     "fgm": 36,
+     "fga": 67,
+     "fg3m": 12,
+     "fg3a": 33,
+     "ftm": 6,
+     "fta": 7,
      "oreb": 7,
-     "dreb": 21,
-     "tov": 13,
-     "pf": 16,
-     "ast": 21,
-     "stl": 3,
-     "blk": 0,
-     "pts_paint": 32,
-     "pts_second_chance": 7,
+     "dreb": 23,
+     "tov": 14,
+     "pf": 17,
+     "ast": 24,
+     "stl": 4,
+     "blk": 1,
+     "pts_paint": 48,
+     "pts_second_chance": 10,
      "pts_fast_break": 14,
-     "pts_off_tov": 5,
-     "pts_bench": 23,
+     "pts_off_tov": 8,
+     "pts_bench": 46,
      "biggest_lead": 8,
-     "lead_changes": 5
+     "lead_changes": 6
     },
     "leaders": [
+     {
+      "name": "Jordan Hawkins",
+      "pts": 19,
+      "reb": 1,
+      "ast": 0,
+      "min": "22:35"
+     },
      {
       "name": "Isaac Okoro",
       "pts": 15,
       "reb": 3,
       "ast": 1,
-      "min": "15:24"
+      "min": "15:50"
      },
      {
-      "name": "Jordan Hawkins",
-      "pts": 12,
-      "reb": 1,
+      "name": "Nic Claxton",
+      "pts": 13,
+      "reb": 3,
       "ast": 0,
-      "min": "17:27"
-     },
-     {
-      "name": "Matas Buzelis",
-      "pts": 11,
-      "reb": 6,
-      "ast": 2,
-      "min": "25:02"
+      "min": "16:23"
      }
     ]
    },
    "away": {
     "team": "HOU",
-    "score": 71,
+    "score": 87,
     "periods": [
      29,
      24,
-     18,
+     34,
      0
     ],
     "stats": {
-     "fgm": 31,
-     "fga": 62,
-     "fg3m": 1,
-     "fg3a": 18,
-     "ftm": 8,
-     "fta": 10,
-     "oreb": 8,
-     "dreb": 18,
-     "tov": 6,
-     "pf": 7,
-     "ast": 20,
-     "stl": 7,
+     "fgm": 38,
+     "fga": 73,
+     "fg3m": 2,
+     "fg3a": 20,
+     "ftm": 9,
+     "fta": 11,
+     "oreb": 10,
+     "dreb": 19,
+     "tov": 8,
+     "pf": 11,
+     "ast": 26,
+     "stl": 8,
      "blk": 3,
-     "pts_paint": 54,
+     "pts_paint": 64,
      "pts_second_chance": 6,
      "pts_fast_break": 10,
      "pts_off_tov": 20,
-     "pts_bench": 14,
+     "pts_bench": 18,
      "biggest_lead": 9,
-     "lead_changes": 5
+     "lead_changes": 6
     },
     "leaders": [
      {
+      "name": "Amen Thompson",
+      "pts": 23,
+      "reb": 5,
+      "ast": 1,
+      "min": "25:52"
+     },
+     {
       "name": "Kevin Durant",
-      "pts": 16,
+      "pts": 18,
       "reb": 3,
-      "ast": 3,
-      "min": "23:42"
+      "ast": 4,
+      "min": "29:17"
      },
      {
       "name": "Alperen Sengun",
       "pts": 16,
-      "reb": 5,
-      "ast": 8,
-      "min": "22:33"
-     },
-     {
-      "name": "Amen Thompson",
-      "pts": 16,
-      "reb": 4,
-      "ast": 0,
-      "min": "22:11"
+      "reb": 6,
+      "ast": 10,
+      "min": "25:37"
      }
     ]
    },
@@ -699,6 +699,10 @@
     {
      "t": 30.3,
      "m": -4
+    },
+    {
+     "t": 35.9,
+     "m": 3
     }
    ]
   },
@@ -706,33 +710,33 @@
    "game_id": "0022600353",
    "tip_utc": "2026-12-14T00:00:00Z",
    "status": 2,
-   "status_text": "Q1 :31.8",
-   "period": 1,
-   "clock": "0:32",
+   "status_text": "Q2 9:21",
+   "period": 2,
+   "clock": "9:21",
    "home": {
     "team": "SAS",
-    "score": 15,
+    "score": 24,
     "periods": [
      15,
-     0,
+     9,
      0,
      0
     ],
     "stats": {
-     "fgm": 5,
-     "fga": 22,
-     "fg3m": 1,
-     "fg3a": 10,
-     "ftm": 4,
-     "fta": 7,
+     "fgm": 8,
+     "fga": 26,
+     "fg3m": 2,
+     "fg3a": 11,
+     "ftm": 6,
+     "fta": 9,
      "oreb": 3,
-     "dreb": 6,
-     "tov": 5,
-     "pf": 2,
-     "ast": 3,
+     "dreb": 11,
+     "tov": 7,
+     "pf": 3,
+     "ast": 5,
      "stl": 3,
      "blk": 0,
-     "pts_paint": 8,
+     "pts_paint": 10,
      "pts_second_chance": 0,
      "pts_fast_break": 2,
      "pts_off_tov": 4,
@@ -742,11 +746,18 @@
     },
     "leaders": [
      {
+      "name": "Victor Wembanyama",
+      "pts": 11,
+      "reb": 5,
+      "ast": 1,
+      "min": "10:25"
+     },
+     {
       "name": "Stephon Castle",
       "pts": 4,
       "reb": 0,
       "ast": 0,
-      "min": "9:09"
+      "min": "9:41"
      },
      {
       "name": "Tobias Harris",
@@ -754,52 +765,45 @@
       "reb": 0,
       "ast": 0,
       "min": "4:39"
-     },
-     {
-      "name": "Julian Champagnie",
-      "pts": 2,
-      "reb": 1,
-      "ast": 0,
-      "min": "7:14"
      }
     ]
    },
    "away": {
     "team": "LAC",
-    "score": 34,
+    "score": 39,
     "periods": [
-     34,
-     0,
+     36,
+     3,
      0,
      0
     ],
     "stats": {
-     "fgm": 13,
-     "fga": 19,
-     "fg3m": 6,
-     "fg3a": 11,
-     "ftm": 2,
-     "fta": 3,
+     "fgm": 14,
+     "fga": 25,
+     "fg3m": 7,
+     "fg3a": 16,
+     "ftm": 4,
+     "fta": 5,
      "oreb": 0,
-     "dreb": 13,
+     "dreb": 14,
      "tov": 4,
-     "pf": 8,
-     "ast": 8,
-     "stl": 4,
+     "pf": 9,
+     "ast": 9,
+     "stl": 5,
      "blk": 0,
      "pts_paint": 12,
      "pts_second_chance": 0,
-     "pts_fast_break": 2,
+     "pts_fast_break": 4,
      "pts_off_tov": 9,
-     "pts_bench": 11,
-     "biggest_lead": 20,
+     "pts_bench": 16,
+     "biggest_lead": 24,
      "lead_changes": 0
     },
     "leaders": [
      {
       "name": "Darius Garland",
       "pts": 10,
-      "reb": 2,
+      "reb": 3,
       "ast": 2,
       "min": "9:19"
      },
@@ -808,14 +812,14 @@
       "pts": 6,
       "reb": 0,
       "ast": 0,
-      "min": "6:04"
+      "min": "6:18"
      },
      {
-      "name": "Rui Hachimura",
-      "pts": 5,
-      "reb": 1,
+      "name": "Kobe Sanders",
+      "pts": 6,
+      "reb": 0,
       "ast": 0,
-      "min": "6:04"
+      "min": "5:20"
      }
     ]
    },
@@ -831,6 +835,10 @@
     {
      "t": 11.5,
      "m": -19
+    },
+    {
+     "t": 14.7,
+     "m": -15
     }
    ]
   },
