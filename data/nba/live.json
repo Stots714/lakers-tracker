@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T03:50:26+00:00",
+ "updated": "2026-12-14T04:00:23+00:00",
  "board_date": "2026-12-13",
  "games": [
   {
@@ -912,37 +912,37 @@
    "game_id": "0022600354",
    "tip_utc": "2026-12-14T02:00:00Z",
    "status": 2,
-   "status_text": "Q3 :46.2",
-   "period": 3,
-   "clock": "0:46",
+   "status_text": "Q4 8:26",
+   "period": 4,
+   "clock": "8:26",
    "home": {
     "team": "SAC",
-    "score": 78,
+    "score": 82,
     "periods": [
      27,
      27,
      24,
-     0
+     4
     ],
     "stats": {
-     "fgm": 26,
-     "fga": 64,
+     "fgm": 28,
+     "fga": 71,
      "fg3m": 12,
-     "fg3a": 23,
+     "fg3a": 25,
      "ftm": 14,
      "fta": 20,
-     "oreb": 7,
-     "dreb": 30,
-     "tov": 15,
-     "pf": 22,
-     "ast": 15,
+     "oreb": 8,
+     "dreb": 31,
+     "tov": 17,
+     "pf": 25,
+     "ast": 16,
      "stl": 4,
      "blk": 9,
-     "pts_paint": 28,
+     "pts_paint": 30,
      "pts_second_chance": 7,
      "pts_fast_break": 16,
-     "pts_off_tov": 15,
-     "pts_bench": 22,
+     "pts_off_tov": 17,
+     "pts_bench": 24,
      "biggest_lead": 11,
      "lead_changes": 1
     },
@@ -952,52 +952,52 @@
       "pts": 28,
       "reb": 5,
       "ast": 2,
-      "min": "29:11"
+      "min": "29:57"
      },
      {
       "name": "De'Andre Hunter",
       "pts": 12,
       "reb": 2,
       "ast": 1,
-      "min": "22:14"
+      "min": "25:33"
      },
      {
       "name": "Zach LaVine",
       "pts": 11,
       "reb": 6,
       "ast": 3,
-      "min": "23:21"
+      "min": "23:36"
      }
     ]
    },
    "away": {
     "team": "NOP",
-    "score": 90,
+    "score": 99,
     "periods": [
      27,
      41,
-     22,
-     0
+     24,
+     7
     ],
     "stats": {
-     "fgm": 33,
-     "fga": 69,
-     "fg3m": 6,
-     "fg3a": 15,
-     "ftm": 17,
-     "fta": 25,
-     "oreb": 6,
-     "dreb": 33,
-     "tov": 9,
-     "pf": 14,
-     "ast": 18,
-     "stl": 8,
-     "blk": 10,
-     "pts_paint": 42,
-     "pts_second_chance": 9,
-     "pts_fast_break": 16,
-     "pts_off_tov": 23,
-     "pts_bench": 32,
+     "fgm": 36,
+     "fga": 74,
+     "fg3m": 7,
+     "fg3a": 17,
+     "ftm": 20,
+     "fta": 28,
+     "oreb": 7,
+     "dreb": 37,
+     "tov": 11,
+     "pf": 15,
+     "ast": 20,
+     "stl": 9,
+     "blk": 11,
+     "pts_paint": 46,
+     "pts_second_chance": 11,
+     "pts_fast_break": 18,
+     "pts_off_tov": 25,
+     "pts_bench": 42,
      "biggest_lead": 17,
      "lead_changes": 1
     },
@@ -1014,14 +1014,14 @@
       "pts": 19,
       "reb": 3,
       "ast": 3,
-      "min": "26:33"
+      "min": "26:48"
      },
      {
-      "name": "Yves Missi",
-      "pts": 8,
-      "reb": 10,
+      "name": "Derik Queen",
+      "pts": 14,
+      "reb": 7,
       "ast": 2,
-      "min": "19:23"
+      "min": "19:48"
      }
     ]
    },
@@ -1061,6 +1061,10 @@
     {
      "t": 35.2,
      "m": -12
+    },
+    {
+     "t": 39.6,
+     "m": -17
     }
    ]
   }
