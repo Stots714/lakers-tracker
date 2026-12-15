@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:20:24+00:00",
+ "updated": "2026-12-15T05:30:22+00:00",
  "board_date": "2026-12-14",
  "games": [
   {
@@ -1833,37 +1833,37 @@
   {
    "game_id": "0022600365",
    "tip_utc": "2026-12-15T03:00:00Z",
-   "status": 2,
-   "status_text": "Q4 1:08",
+   "status": 3,
+   "status_text": "Final",
    "period": 4,
-   "clock": "1:08",
+   "clock": "0:00",
    "home": {
     "team": "LAL",
-    "score": 107,
+    "score": 111,
     "periods": [
      28,
      29,
      22,
-     28
+     32
     ],
     "stats": {
      "fgm": 43,
      "fga": 84,
      "fg3m": 12,
      "fg3a": 38,
-     "ftm": 9,
-     "fta": 15,
+     "ftm": 13,
+     "fta": 19,
      "oreb": 10,
-     "dreb": 29,
-     "tov": 18,
+     "dreb": 32,
+     "tov": 19,
      "pf": 18,
      "ast": 29,
      "stl": 13,
-     "blk": 8,
+     "blk": 9,
      "pts_paint": 62,
      "pts_second_chance": 14,
      "pts_fast_break": 28,
-     "pts_off_tov": 22,
+     "pts_off_tov": 24,
      "pts_bench": 27,
      "biggest_lead": 12,
      "lead_changes": 17
@@ -1871,24 +1871,24 @@
     "leaders": [
      {
       "name": "Austin Reaves",
-      "pts": 29,
-      "reb": 2,
+      "pts": 31,
+      "reb": 3,
       "ast": 10,
-      "min": "35:24"
+      "min": "36:20"
      },
      {
       "name": "Quentin Grimes",
-      "pts": 17,
-      "reb": 7,
+      "pts": 19,
+      "reb": 8,
       "ast": 5,
-      "min": "39:03"
+      "min": "40:11"
      },
      {
       "name": "Jake LaRavia",
       "pts": 15,
       "reb": 8,
       "ast": 3,
-      "min": "28:19"
+      "min": "29:27"
      }
     ]
    },
@@ -1903,17 +1903,17 @@
     ],
     "stats": {
      "fgm": 39,
-     "fga": 83,
+     "fga": 87,
      "fg3m": 8,
-     "fg3a": 25,
+     "fg3a": 27,
      "ftm": 17,
      "fta": 21,
-     "oreb": 13,
+     "oreb": 14,
      "dreb": 24,
-     "tov": 16,
-     "pf": 19,
+     "tov": 17,
+     "pf": 21,
      "ast": 21,
-     "stl": 5,
+     "stl": 6,
      "blk": 6,
      "pts_paint": 52,
      "pts_second_chance": 21,
@@ -1929,21 +1929,21 @@
       "pts": 24,
       "reb": 5,
       "ast": 3,
-      "min": "33:11"
+      "min": "33:45"
      },
      {
       "name": "Jalen Green",
       "pts": 21,
       "reb": 6,
       "ast": 4,
-      "min": "28:43"
+      "min": "29:51"
      },
      {
       "name": "Jeremiah Fears",
       "pts": 14,
-      "reb": 0,
+      "reb": 1,
       "ast": 5,
-      "min": "28:31"
+      "min": "29:39"
      }
     ]
    },
@@ -1999,6 +1999,10 @@
     {
      "t": 46.9,
      "m": 4
+    },
+    {
+     "t": 48.0,
+     "m": 8
     }
    ]
   }
