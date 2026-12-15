@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T04:40:19+00:00",
+ "updated": "2026-12-15T04:50:17+00:00",
  "board_date": "2026-12-14",
  "games": [
   {
@@ -1834,54 +1834,54 @@
    "game_id": "0022600365",
    "tip_utc": "2026-12-15T03:00:00Z",
    "status": 2,
-   "status_text": "Q3 4:46",
-   "period": 3,
-   "clock": "4:46",
+   "status_text": "Q4 12:00",
+   "period": 4,
+   "clock": "12:00",
    "home": {
     "team": "LAL",
-    "score": 70,
+    "score": 79,
     "periods": [
      28,
      29,
-     13,
+     22,
      0
     ],
     "stats": {
-     "fgm": 29,
-     "fga": 53,
+     "fgm": 33,
+     "fga": 64,
      "fg3m": 8,
-     "fg3a": 22,
-     "ftm": 4,
-     "fta": 5,
-     "oreb": 4,
-     "dreb": 20,
+     "fg3a": 28,
+     "ftm": 5,
+     "fta": 6,
+     "oreb": 6,
+     "dreb": 23,
      "tov": 15,
-     "pf": 14,
-     "ast": 18,
-     "stl": 9,
+     "pf": 15,
+     "ast": 22,
+     "stl": 11,
      "blk": 7,
-     "pts_paint": 42,
+     "pts_paint": 50,
      "pts_second_chance": 7,
-     "pts_fast_break": 18,
-     "pts_off_tov": 15,
-     "pts_bench": 12,
+     "pts_fast_break": 23,
+     "pts_off_tov": 17,
+     "pts_bench": 19,
      "biggest_lead": 8,
      "lead_changes": 14
     },
     "leaders": [
      {
       "name": "Austin Reaves",
-      "pts": 20,
+      "pts": 22,
       "reb": 2,
       "ast": 7,
-      "min": "24:58"
+      "min": "27:35"
      },
      {
       "name": "Quentin Grimes",
       "pts": 17,
-      "reb": 5,
+      "reb": 6,
       "ast": 3,
-      "min": "26:57"
+      "min": "29:30"
      },
      {
       "name": "Matisse Thybulle",
@@ -1894,56 +1894,56 @@
    },
    "away": {
     "team": "NOP",
-    "score": 72,
+    "score": 81,
     "periods": [
      30,
      25,
-     17,
+     26,
      0
     ],
     "stats": {
-     "fgm": 27,
-     "fga": 58,
-     "fg3m": 6,
-     "fg3a": 17,
-     "ftm": 12,
-     "fta": 15,
+     "fgm": 30,
+     "fga": 64,
+     "fg3m": 7,
+     "fg3a": 21,
+     "ftm": 14,
+     "fta": 17,
      "oreb": 9,
-     "dreb": 16,
-     "tov": 12,
-     "pf": 9,
-     "ast": 17,
+     "dreb": 20,
+     "tov": 14,
+     "pf": 12,
+     "ast": 19,
      "stl": 3,
      "blk": 4,
-     "pts_paint": 36,
+     "pts_paint": 40,
      "pts_second_chance": 17,
-     "pts_fast_break": 0,
+     "pts_fast_break": 2,
      "pts_off_tov": 17,
-     "pts_bench": 11,
+     "pts_bench": 17,
      "biggest_lead": 5,
      "lead_changes": 14
     },
     "leaders": [
      {
       "name": "Zion Williamson",
-      "pts": 18,
+      "pts": 21,
       "reb": 5,
-      "ast": 2,
-      "min": "23:35"
+      "ast": 3,
+      "min": "25:22"
      },
      {
       "name": "Jeremiah Fears",
       "pts": 14,
       "reb": 0,
-      "ast": 4,
-      "min": "20:24"
+      "ast": 5,
+      "min": "22:53"
      },
      {
       "name": "Jalen Green",
       "pts": 13,
       "reb": 5,
       "ast": 4,
-      "min": "22:05"
+      "min": "24:13"
      }
     ]
    },
@@ -1982,6 +1982,10 @@
     },
     {
      "t": 31.2,
+     "m": -2
+    },
+    {
+     "t": 36.0,
      "m": -2
     }
    ]
