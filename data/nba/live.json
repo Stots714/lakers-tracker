@@ -1,121 +1,121 @@
 {
- "updated": "2026-12-15T00:15:20+00:00",
+ "updated": "2026-12-15T00:25:18+00:00",
  "board_date": "2026-12-14",
  "games": [
   {
    "game_id": "0022600355",
    "tip_utc": "2026-12-15T00:00:00Z",
    "status": 2,
-   "status_text": "Q1 9:53",
+   "status_text": "Q1 5:02",
    "period": 1,
-   "clock": "9:53",
+   "clock": "5:02",
    "home": {
     "team": "CHA",
-    "score": 2,
+    "score": 12,
     "periods": [
-     2,
+     12,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 0,
-     "fga": 4,
-     "fg3m": 0,
-     "fg3a": 3,
+     "fgm": 4,
+     "fga": 13,
+     "fg3m": 2,
+     "fg3a": 9,
      "ftm": 2,
      "fta": 2,
-     "oreb": 1,
-     "dreb": 2,
-     "tov": 0,
-     "pf": 1,
-     "ast": 0,
-     "stl": 0,
-     "blk": 0,
-     "pts_paint": 0,
-     "pts_second_chance": 0,
+     "oreb": 3,
+     "dreb": 5,
+     "tov": 1,
+     "pf": 4,
+     "ast": 4,
+     "stl": 1,
+     "blk": 1,
+     "pts_paint": 4,
+     "pts_second_chance": 2,
      "pts_fast_break": 0,
-     "pts_off_tov": 0,
+     "pts_off_tov": 2,
      "pts_bench": 0,
-     "biggest_lead": 0,
-     "lead_changes": 0
+     "biggest_lead": 3,
+     "lead_changes": 4
     },
     "leaders": [
      {
-      "name": "Coby White",
-      "pts": 2,
-      "reb": 1,
-      "ast": 0,
-      "min": "2:06"
-     },
-     {
       "name": "Grayson Allen",
-      "pts": 0,
+      "pts": 6,
       "reb": 0,
       "ast": 0,
-      "min": "2:06"
+      "min": "6:58"
      },
      {
       "name": "Naz Reid",
-      "pts": 0,
-      "reb": 0,
+      "pts": 2,
+      "reb": 1,
+      "ast": 1,
+      "min": "6:58"
+     },
+     {
+      "name": "Moussa Diabaté",
+      "pts": 2,
+      "reb": 3,
       "ast": 0,
-      "min": "2:06"
+      "min": "3:12"
      }
     ]
    },
    "away": {
     "team": "TOR",
-    "score": 4,
+    "score": 13,
     "periods": [
-     4,
+     13,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 2,
-     "fga": 4,
+     "fgm": 4,
+     "fga": 11,
      "fg3m": 0,
-     "fg3a": 1,
-     "ftm": 0,
-     "fta": 0,
-     "oreb": 0,
-     "dreb": 2,
-     "tov": 0,
+     "fg3a": 3,
+     "ftm": 5,
+     "fta": 5,
+     "oreb": 2,
+     "dreb": 6,
+     "tov": 1,
      "pf": 1,
      "ast": 2,
-     "stl": 0,
+     "stl": 1,
      "blk": 0,
-     "pts_paint": 4,
-     "pts_second_chance": 0,
-     "pts_fast_break": 0,
-     "pts_off_tov": 0,
+     "pts_paint": 8,
+     "pts_second_chance": 4,
+     "pts_fast_break": 2,
+     "pts_off_tov": 2,
      "pts_bench": 0,
      "biggest_lead": 4,
-     "lead_changes": 0
+     "lead_changes": 4
     },
     "leaders": [
      {
       "name": "Scottie Barnes",
-      "pts": 4,
-      "reb": 0,
+      "pts": 10,
+      "reb": 1,
       "ast": 0,
-      "min": "2:06"
+      "min": "5:41"
      },
      {
       "name": "Jamison Battle",
-      "pts": 0,
-      "reb": 1,
+      "pts": 2,
+      "reb": 3,
       "ast": 2,
-      "min": "2:06"
+      "min": "6:58"
      },
      {
-      "name": "Jakob Poeltl",
-      "pts": 0,
+      "name": "Ja'Kobe Walter",
+      "pts": 1,
       "reb": 1,
       "ast": 0,
-      "min": "2:06"
+      "min": "6:58"
      }
     ]
    },
@@ -123,6 +123,10 @@
     {
      "t": 2.1,
      "m": -2
+    },
+    {
+     "t": 7.0,
+     "m": -1
     }
    ]
   },
@@ -130,14 +134,270 @@
    "game_id": "0022600356",
    "tip_utc": "2026-12-15T00:00:00Z",
    "status": 2,
-   "status_text": "Q1 9:59",
+   "status_text": "Q1 6:32",
    "period": 1,
-   "clock": "9:59",
+   "clock": "6:32",
    "home": {
     "team": "DET",
-    "score": 2,
+    "score": 9,
     "periods": [
-     2,
+     9,
+     0,
+     0,
+     0
+    ],
+    "stats": {
+     "fgm": 3,
+     "fga": 8,
+     "fg3m": 0,
+     "fg3a": 1,
+     "ftm": 3,
+     "fta": 4,
+     "oreb": 1,
+     "dreb": 6,
+     "tov": 4,
+     "pf": 3,
+     "ast": 2,
+     "stl": 1,
+     "blk": 0,
+     "pts_paint": 6,
+     "pts_second_chance": 2,
+     "pts_fast_break": 0,
+     "pts_off_tov": 4,
+     "pts_bench": 0,
+     "biggest_lead": 3,
+     "lead_changes": 3
+    },
+    "leaders": [
+     {
+      "name": "Ausar Thompson",
+      "pts": 4,
+      "reb": 2,
+      "ast": 0,
+      "min": "5:28"
+     },
+     {
+      "name": "John Collins",
+      "pts": 3,
+      "reb": 0,
+      "ast": 1,
+      "min": "4:41"
+     },
+     {
+      "name": "Daniss Jenkins",
+      "pts": 2,
+      "reb": 0,
+      "ast": 0,
+      "min": "5:28"
+     }
+    ]
+   },
+   "away": {
+    "team": "BKN",
+    "score": 7,
+    "periods": [
+     7,
+     0,
+     0,
+     0
+    ],
+    "stats": {
+     "fgm": 1,
+     "fga": 9,
+     "fg3m": 0,
+     "fg3a": 5,
+     "ftm": 5,
+     "fta": 6,
+     "oreb": 3,
+     "dreb": 4,
+     "tov": 3,
+     "pf": 3,
+     "ast": 1,
+     "stl": 2,
+     "blk": 0,
+     "pts_paint": 2,
+     "pts_second_chance": 3,
+     "pts_fast_break": 0,
+     "pts_off_tov": 2,
+     "pts_bench": 0,
+     "biggest_lead": 2,
+     "lead_changes": 3
+    },
+    "leaders": [
+     {
+      "name": "Day'Ron Sharpe",
+      "pts": 3,
+      "reb": 4,
+      "ast": 0,
+      "min": "5:28"
+     },
+     {
+      "name": "Noah Clowney",
+      "pts": 2,
+      "reb": 1,
+      "ast": 0,
+      "min": "5:28"
+     },
+     {
+      "name": "Mikel Brown Jr.",
+      "pts": 2,
+      "reb": 0,
+      "ast": 1,
+      "min": "5:28"
+     }
+    ]
+   },
+   "history": [
+    {
+     "t": 2.0,
+     "m": 0
+    },
+    {
+     "t": 5.5,
+     "m": 2
+    }
+   ]
+  },
+  {
+   "game_id": "0022600357",
+   "tip_utc": "2026-12-15T00:00:00Z",
+   "status": 2,
+   "status_text": "Q1 4:18",
+   "period": 1,
+   "clock": "4:18",
+   "home": {
+    "team": "ORL",
+    "score": 18,
+    "periods": [
+     18,
+     0,
+     0,
+     0
+    ],
+    "stats": {
+     "fgm": 8,
+     "fga": 13,
+     "fg3m": 2,
+     "fg3a": 4,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 1,
+     "dreb": 6,
+     "tov": 4,
+     "pf": 1,
+     "ast": 7,
+     "stl": 2,
+     "blk": 1,
+     "pts_paint": 8,
+     "pts_second_chance": 2,
+     "pts_fast_break": 4,
+     "pts_off_tov": 2,
+     "pts_bench": 0,
+     "biggest_lead": 7,
+     "lead_changes": 5
+    },
+    "leaders": [
+     {
+      "name": "Wendell Carter Jr.",
+      "pts": 7,
+      "reb": 2,
+      "ast": 0,
+      "min": "7:42"
+     },
+     {
+      "name": "Jalen Suggs",
+      "pts": 4,
+      "reb": 3,
+      "ast": 3,
+      "min": "7:42"
+     },
+     {
+      "name": "Desmond Bane",
+      "pts": 3,
+      "reb": 0,
+      "ast": 1,
+      "min": "7:42"
+     }
+    ]
+   },
+   "away": {
+    "team": "PHI",
+    "score": 20,
+    "periods": [
+     20,
+     0,
+     0,
+     0
+    ],
+    "stats": {
+     "fgm": 8,
+     "fga": 14,
+     "fg3m": 4,
+     "fg3a": 7,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 3,
+     "tov": 2,
+     "pf": 0,
+     "ast": 5,
+     "stl": 2,
+     "blk": 0,
+     "pts_paint": 8,
+     "pts_second_chance": 0,
+     "pts_fast_break": 2,
+     "pts_off_tov": 4,
+     "pts_bench": 3,
+     "biggest_lead": 2,
+     "lead_changes": 5
+    },
+    "leaders": [
+     {
+      "name": "LeBron James",
+      "pts": 8,
+      "reb": 1,
+      "ast": 2,
+      "min": "7:42"
+     },
+     {
+      "name": "VJ Edgecombe",
+      "pts": 3,
+      "reb": 0,
+      "ast": 1,
+      "min": "6:52"
+     },
+     {
+      "name": "Anfernee Simons",
+      "pts": 3,
+      "reb": 0,
+      "ast": 0,
+      "min": "0:50"
+     }
+    ]
+   },
+   "history": [
+    {
+     "t": 3.9,
+     "m": 6
+    },
+    {
+     "t": 7.7,
+     "m": -2
+    }
+   ]
+  },
+  {
+   "game_id": "0022600358",
+   "tip_utc": "2026-12-15T00:30:00Z",
+   "status": 1,
+   "status_text": "pregame",
+   "period": 0,
+   "clock": "0:00",
+   "home": {
+    "team": "BOS",
+    "score": 0,
+    "periods": [
+     0,
      0,
      0,
      0
@@ -147,11 +407,11 @@
      "fga": 0,
      "fg3m": 0,
      "fg3a": 0,
-     "ftm": 2,
-     "fta": 2,
+     "ftm": 0,
+     "fta": 0,
      "oreb": 0,
-     "dreb": 2,
-     "tov": 2,
+     "dreb": 0,
+     "tov": 0,
      "pf": 0,
      "ast": 0,
      "stl": 0,
@@ -164,232 +424,7 @@
      "biggest_lead": 0,
      "lead_changes": 0
     },
-    "leaders": [
-     {
-      "name": "Ausar Thompson",
-      "pts": 2,
-      "reb": 0,
-      "ast": 0,
-      "min": "2:01"
-     },
-     {
-      "name": "Duncan Robinson",
-      "pts": 0,
-      "reb": 1,
-      "ast": 0,
-      "min": "2:01"
-     },
-     {
-      "name": "John Collins",
-      "pts": 0,
-      "reb": 0,
-      "ast": 0,
-      "min": "2:01"
-     }
-    ]
-   },
-   "away": {
-    "team": "BKN",
-    "score": 2,
-    "periods": [
-     2,
-     0,
-     0,
-     0
-    ],
-    "stats": {
-     "fgm": 1,
-     "fga": 3,
-     "fg3m": 0,
-     "fg3a": 2,
-     "ftm": 0,
-     "fta": 0,
-     "oreb": 0,
-     "dreb": 0,
-     "tov": 0,
-     "pf": 2,
-     "ast": 1,
-     "stl": 1,
-     "blk": 0,
-     "pts_paint": 2,
-     "pts_second_chance": 0,
-     "pts_fast_break": 0,
-     "pts_off_tov": 2,
-     "pts_bench": 0,
-     "biggest_lead": 2,
-     "lead_changes": 0
-    },
-    "leaders": [
-     {
-      "name": "Noah Clowney",
-      "pts": 2,
-      "reb": 0,
-      "ast": 0,
-      "min": "2:01"
-     },
-     {
-      "name": "Julius Randle",
-      "pts": 0,
-      "reb": 0,
-      "ast": 0,
-      "min": "2:01"
-     },
-     {
-      "name": "Day'Ron Sharpe",
-      "pts": 0,
-      "reb": 0,
-      "ast": 0,
-      "min": "2:01"
-     }
-    ]
-   },
-   "history": [
-    {
-     "t": 2.0,
-     "m": 0
-    }
-   ]
-  },
-  {
-   "game_id": "0022600357",
-   "tip_utc": "2026-12-15T00:00:00Z",
-   "status": 2,
-   "status_text": "Q1 8:07",
-   "period": 1,
-   "clock": "8:07",
-   "home": {
-    "team": "ORL",
-    "score": 12,
-    "periods": [
-     12,
-     0,
-     0,
-     0
-    ],
-    "stats": {
-     "fgm": 5,
-     "fga": 7,
-     "fg3m": 2,
-     "fg3a": 3,
-     "ftm": 0,
-     "fta": 0,
-     "oreb": 1,
-     "dreb": 4,
-     "tov": 2,
-     "pf": 1,
-     "ast": 4,
-     "stl": 0,
-     "blk": 0,
-     "pts_paint": 4,
-     "pts_second_chance": 2,
-     "pts_fast_break": 0,
-     "pts_off_tov": 0,
-     "pts_bench": 0,
-     "biggest_lead": 6,
-     "lead_changes": 2
-    },
-    "leaders": [
-     {
-      "name": "Wendell Carter Jr.",
-      "pts": 5,
-      "reb": 2,
-      "ast": 0,
-      "min": "3:51"
-     },
-     {
-      "name": "Desmond Bane",
-      "pts": 3,
-      "reb": 0,
-      "ast": 1,
-      "min": "3:51"
-     },
-     {
-      "name": "Goga Bitadze",
-      "pts": 2,
-      "reb": 1,
-      "ast": 1,
-      "min": "3:51"
-     }
-    ]
-   },
-   "away": {
-    "team": "PHI",
-    "score": 6,
-    "periods": [
-     6,
-     0,
-     0,
-     0
-    ],
-    "stats": {
-     "fgm": 3,
-     "fga": 7,
-     "fg3m": 0,
-     "fg3a": 2,
-     "ftm": 0,
-     "fta": 0,
-     "oreb": 0,
-     "dreb": 1,
-     "tov": 0,
-     "pf": 0,
-     "ast": 3,
-     "stl": 1,
-     "blk": 0,
-     "pts_paint": 6,
-     "pts_second_chance": 0,
-     "pts_fast_break": 2,
-     "pts_off_tov": 2,
-     "pts_bench": 0,
-     "biggest_lead": 1,
-     "lead_changes": 2
-    },
-    "leaders": [
-     {
-      "name": "Kentavious Caldwell-Pope",
-      "pts": 2,
-      "reb": 0,
-      "ast": 0,
-      "min": "3:51"
-     },
-     {
-      "name": "LeBron James",
-      "pts": 2,
-      "reb": 0,
-      "ast": 0,
-      "min": "3:51"
-     },
-     {
-      "name": "Tyrese Maxey",
-      "pts": 2,
-      "reb": 0,
-      "ast": 1,
-      "min": "3:51"
-     }
-    ]
-   },
-   "history": [
-    {
-     "t": 3.9,
-     "m": 6
-    }
-   ]
-  },
-  {
-   "game_id": "0022600358",
-   "tip_utc": "2026-12-15T00:30:00Z",
-   "status": 1,
-   "status_text": "7:30 pm ET",
-   "period": 0,
-   "clock": "",
-   "home": {
-    "team": "BOS",
-    "score": 0,
-    "periods": [
-     0,
-     0,
-     0,
-     0
-    ]
+    "leaders": []
    },
    "away": {
     "team": "WAS",
@@ -399,7 +434,30 @@
      0,
      0,
      0
-    ]
+    ],
+    "stats": {
+     "fgm": 0,
+     "fga": 0,
+     "fg3m": 0,
+     "fg3a": 0,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 0,
+     "tov": 0,
+     "pf": 0,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 0,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 0,
+     "lead_changes": 0
+    },
+    "leaders": []
    },
    "history": []
   },
