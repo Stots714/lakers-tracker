@@ -1,7 +1,131 @@
 {
- "updated": "2026-12-16T03:50:18+00:00",
+ "updated": "2026-12-16T04:15:17+00:00",
  "board_date": "2026-12-15",
  "games": [
+  {
+   "game_id": "0022600367",
+   "tip_utc": "2026-12-16T04:00:00Z",
+   "status": 2,
+   "status_text": "Q1 9:51",
+   "period": 1,
+   "clock": "9:51",
+   "home": {
+    "team": "POR",
+    "score": 5,
+    "periods": [
+     5,
+     0,
+     0,
+     0
+    ],
+    "stats": {
+     "fgm": 2,
+     "fga": 5,
+     "fg3m": 1,
+     "fg3a": 4,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 3,
+     "dreb": 0,
+     "tov": 0,
+     "pf": 0,
+     "ast": 2,
+     "stl": 0,
+     "blk": 1,
+     "pts_paint": 2,
+     "pts_second_chance": 5,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 3,
+     "lead_changes": 0
+    },
+    "leaders": [
+     {
+      "name": "Jayson Kent",
+      "pts": 3,
+      "reb": 1,
+      "ast": 0,
+      "min": "2:06"
+     },
+     {
+      "name": "Ja Morant",
+      "pts": 2,
+      "reb": 0,
+      "ast": 0,
+      "min": "2:06"
+     },
+     {
+      "name": "Toumani Camara",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "2:06"
+     }
+    ]
+   },
+   "away": {
+    "team": "DEN",
+    "score": 2,
+    "periods": [
+     2,
+     0,
+     0,
+     0
+    ],
+    "stats": {
+     "fgm": 1,
+     "fga": 5,
+     "fg3m": 0,
+     "fg3a": 2,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 3,
+     "dreb": 0,
+     "tov": 0,
+     "pf": 0,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 2,
+     "pts_second_chance": 2,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 0,
+     "lead_changes": 0
+    },
+    "leaders": [
+     {
+      "name": "Aaron Gordon",
+      "pts": 2,
+      "reb": 2,
+      "ast": 0,
+      "min": "2:06"
+     },
+     {
+      "name": "Cameron Johnson",
+      "pts": 0,
+      "reb": 1,
+      "ast": 0,
+      "min": "2:06"
+     },
+     {
+      "name": "Nikola Jokić",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "2:06"
+     }
+    ]
+   },
+   "history": [
+    {
+     "t": 2.2,
+     "m": 3
+    }
+   ]
+  },
   {
    "game_id": "0022600366",
    "tip_utc": "2026-12-16T01:00:00Z",
@@ -185,35 +309,6 @@
      "m": -4
     }
    ]
-  },
-  {
-   "game_id": "0022600367",
-   "tip_utc": "2026-12-16T04:00:00Z",
-   "status": 1,
-   "status_text": "11:00 pm ET",
-   "period": 0,
-   "clock": "",
-   "home": {
-    "team": "POR",
-    "score": 0,
-    "periods": [
-     0,
-     0,
-     0,
-     0
-    ]
-   },
-   "away": {
-    "team": "DEN",
-    "score": 0,
-    "periods": [
-     0,
-     0,
-     0,
-     0
-    ]
-   },
-   "history": []
   }
  ],
  "source": "NBA.com live data via nba_api (cdn.nba.com)"
