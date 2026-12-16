@@ -1,42 +1,42 @@
 {
- "updated": "2026-12-16T06:00:31+00:00",
+ "updated": "2026-12-16T06:10:22+00:00",
  "board_date": "2026-12-15",
  "games": [
   {
    "game_id": "0022600367",
    "tip_utc": "2026-12-16T04:00:00Z",
    "status": 2,
-   "status_text": "Q3 1:17",
-   "period": 3,
-   "clock": "1:17",
+   "status_text": "Q4 11:23",
+   "period": 4,
+   "clock": "11:23",
    "home": {
     "team": "POR",
-    "score": 68,
+    "score": 73,
     "periods": [
      26,
      19,
-     23,
+     28,
      0
     ],
     "stats": {
-     "fgm": 25,
-     "fga": 64,
-     "fg3m": 7,
-     "fg3a": 30,
-     "ftm": 11,
-     "fta": 14,
+     "fgm": 26,
+     "fga": 66,
+     "fg3m": 8,
+     "fg3a": 32,
+     "ftm": 13,
+     "fta": 16,
      "oreb": 14,
-     "dreb": 19,
-     "tov": 12,
-     "pf": 20,
-     "ast": 13,
+     "dreb": 22,
+     "tov": 14,
+     "pf": 21,
+     "ast": 14,
      "stl": 4,
      "blk": 1,
      "pts_paint": 34,
      "pts_second_chance": 12,
-     "pts_fast_break": 6,
-     "pts_off_tov": 7,
-     "pts_bench": 7,
+     "pts_fast_break": 8,
+     "pts_off_tov": 9,
+     "pts_bench": 12,
      "biggest_lead": 9,
      "lead_changes": 3
     },
@@ -45,53 +45,53 @@
       "name": "Deni Avdija",
       "pts": 17,
       "reb": 2,
-      "ast": 3,
-      "min": "25:48"
+      "ast": 4,
+      "min": "27:21"
      },
      {
       "name": "Ja Morant",
       "pts": 17,
       "reb": 7,
       "ast": 3,
-      "min": "25:01"
+      "min": "25:38"
      },
      {
       "name": "Donovan Clingan",
       "pts": 12,
       "reb": 7,
       "ast": 3,
-      "min": "20:37"
+      "min": "21:14"
      }
     ]
    },
    "away": {
     "team": "DEN",
-    "score": 90,
+    "score": 94,
     "periods": [
      24,
      32,
      34,
-     0
+     4
     ],
     "stats": {
-     "fgm": 30,
-     "fga": 54,
+     "fgm": 31,
+     "fga": 58,
      "fg3m": 7,
-     "fg3a": 19,
-     "ftm": 23,
-     "fta": 28,
+     "fg3a": 20,
+     "ftm": 25,
+     "fta": 30,
      "oreb": 4,
-     "dreb": 23,
-     "tov": 9,
-     "pf": 16,
-     "ast": 18,
-     "stl": 8,
+     "dreb": 24,
+     "tov": 10,
+     "pf": 18,
+     "ast": 19,
+     "stl": 10,
      "blk": 1,
-     "pts_paint": 34,
+     "pts_paint": 36,
      "pts_second_chance": 2,
-     "pts_fast_break": 9,
-     "pts_off_tov": 15,
-     "pts_bench": 31,
+     "pts_fast_break": 11,
+     "pts_off_tov": 17,
+     "pts_bench": 35,
      "biggest_lead": 24,
      "lead_changes": 3
     },
@@ -101,7 +101,7 @@
       "pts": 25,
       "reb": 4,
       "ast": 5,
-      "min": "27:37"
+      "min": "28:57"
      },
      {
       "name": "Jamal Murray",
@@ -115,7 +115,7 @@
       "pts": 17,
       "reb": 3,
       "ast": 1,
-      "min": "14:45"
+      "min": "16:42"
      }
     ]
    },
@@ -163,6 +163,10 @@
     {
      "t": 34.7,
      "m": -22
+    },
+    {
+     "t": 36.6,
+     "m": -21
     }
    ]
   },
