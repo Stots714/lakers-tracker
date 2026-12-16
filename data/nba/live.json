@@ -1,121 +1,121 @@
 {
- "updated": "2026-12-16T01:25:18+00:00",
+ "updated": "2026-12-16T01:35:16+00:00",
  "board_date": "2026-12-15",
  "games": [
   {
    "game_id": "0022600366",
    "tip_utc": "2026-12-16T01:00:00Z",
    "status": 2,
-   "status_text": "Q1 7:14",
+   "status_text": "Q1 2:59",
    "period": 1,
-   "clock": "7:14",
+   "clock": "2:59",
    "home": {
     "team": "CLE",
-    "score": 16,
+    "score": 24,
     "periods": [
-     16,
+     24,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 5,
-     "fga": 8,
+     "fgm": 8,
+     "fga": 15,
      "fg3m": 5,
-     "fg3a": 7,
-     "ftm": 1,
-     "fta": 1,
-     "oreb": 0,
-     "dreb": 3,
-     "tov": 1,
-     "pf": 3,
-     "ast": 4,
+     "fg3a": 9,
+     "ftm": 3,
+     "fta": 4,
+     "oreb": 1,
+     "dreb": 5,
+     "tov": 3,
+     "pf": 4,
+     "ast": 6,
      "stl": 0,
      "blk": 0,
-     "pts_paint": 0,
+     "pts_paint": 6,
      "pts_second_chance": 0,
      "pts_fast_break": 0,
-     "pts_off_tov": 0,
-     "pts_bench": 0,
+     "pts_off_tov": 2,
+     "pts_bench": 4,
      "biggest_lead": 5,
-     "lead_changes": 3
+     "lead_changes": 6
     },
     "leaders": [
      {
       "name": "Sam Merrill",
       "pts": 9,
       "reb": 0,
-      "ast": 0,
-      "min": "4:46"
+      "ast": 1,
+      "min": "7:16"
      },
      {
       "name": "James Harden",
-      "pts": 7,
+      "pts": 9,
       "reb": 1,
       "ast": 1,
-      "min": "4:46"
+      "min": "8:32"
      },
      {
-      "name": "Evan Mobley",
-      "pts": 0,
-      "reb": 2,
-      "ast": 0,
-      "min": "4:46"
+      "name": "Meleek Thomas",
+      "pts": 4,
+      "reb": 1,
+      "ast": 1,
+      "min": "4:12"
      }
     ]
    },
    "away": {
     "team": "SAS",
-    "score": 15,
+    "score": 27,
     "periods": [
-     15,
+     27,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 5,
-     "fga": 8,
-     "fg3m": 1,
-     "fg3a": 4,
+     "fgm": 10,
+     "fga": 17,
+     "fg3m": 3,
+     "fg3a": 8,
      "ftm": 4,
      "fta": 5,
-     "oreb": 0,
-     "dreb": 3,
-     "tov": 0,
-     "pf": 2,
-     "ast": 5,
-     "stl": 0,
+     "oreb": 2,
+     "dreb": 6,
+     "tov": 1,
+     "pf": 3,
+     "ast": 6,
+     "stl": 1,
      "blk": 0,
-     "pts_paint": 8,
-     "pts_second_chance": 0,
-     "pts_fast_break": 2,
-     "pts_off_tov": 0,
-     "pts_bench": 0,
-     "biggest_lead": 2,
-     "lead_changes": 3
+     "pts_paint": 14,
+     "pts_second_chance": 3,
+     "pts_fast_break": 4,
+     "pts_off_tov": 4,
+     "pts_bench": 7,
+     "biggest_lead": 3,
+     "lead_changes": 6
     },
     "leaders": [
+     {
+      "name": "Stephon Castle",
+      "pts": 8,
+      "reb": 2,
+      "ast": 4,
+      "min": "8:58"
+     },
      {
       "name": "Julian Champagnie",
       "pts": 6,
       "reb": 0,
       "ast": 0,
-      "min": "4:46"
+      "min": "6:15"
      },
      {
-      "name": "Devin Vassell",
-      "pts": 4,
+      "name": "Jordan McLaughlin",
+      "pts": 5,
       "reb": 0,
       "ast": 0,
-      "min": "4:46"
-     },
-     {
-      "name": "Stephon Castle",
-      "pts": 3,
-      "reb": 0,
-      "ast": 3,
-      "min": "4:46"
+      "min": "0:48"
      }
     ]
    },
@@ -127,6 +127,10 @@
     {
      "t": 4.8,
      "m": 1
+    },
+    {
+     "t": 9.0,
+     "m": -3
     }
    ]
   },
