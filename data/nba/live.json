@@ -1,35 +1,130 @@
 {
- "updated": "2026-12-15T17:05:18+00:00",
+ "updated": "2026-12-16T01:15:18+00:00",
  "board_date": "2026-12-15",
  "games": [
   {
    "game_id": "0022600366",
    "tip_utc": "2026-12-16T01:00:00Z",
-   "status": 1,
-   "status_text": "8:00 pm ET",
-   "period": 0,
-   "clock": "",
+   "status": 2,
+   "status_text": "Q1 10:28",
+   "period": 1,
+   "clock": "10:28",
    "home": {
     "team": "CLE",
-    "score": 0,
+    "score": 3,
     "periods": [
-     0,
+     3,
      0,
      0,
      0
+    ],
+    "stats": {
+     "fgm": 1,
+     "fga": 2,
+     "fg3m": 1,
+     "fg3a": 1,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 1,
+     "tov": 1,
+     "pf": 0,
+     "ast": 1,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 0,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 1,
+     "lead_changes": 2
+    },
+    "leaders": [
+     {
+      "name": "James Harden",
+      "pts": 3,
+      "reb": 1,
+      "ast": 0,
+      "min": "1:32"
+     },
+     {
+      "name": "Sam Merrill",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "1:32"
+     },
+     {
+      "name": "Evan Mobley",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "1:32"
+     }
     ]
    },
    "away": {
     "team": "SAS",
-    "score": 0,
+    "score": 4,
     "periods": [
-     0,
+     4,
      0,
      0,
      0
+    ],
+    "stats": {
+     "fgm": 2,
+     "fga": 3,
+     "fg3m": 0,
+     "fg3a": 1,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 1,
+     "tov": 0,
+     "pf": 1,
+     "ast": 2,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 4,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 2,
+     "lead_changes": 2
+    },
+    "leaders": [
+     {
+      "name": "Victor Wembanyama",
+      "pts": 2,
+      "reb": 1,
+      "ast": 0,
+      "min": "1:32"
+     },
+     {
+      "name": "Devin Vassell",
+      "pts": 2,
+      "reb": 0,
+      "ast": 0,
+      "min": "1:32"
+     },
+     {
+      "name": "Julian Champagnie",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "1:32"
+     }
     ]
    },
-   "history": []
+   "history": [
+    {
+     "t": 1.5,
+     "m": -1
+    }
+   ]
   },
   {
    "game_id": "0022600367",
