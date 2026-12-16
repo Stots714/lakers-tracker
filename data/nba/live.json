@@ -1,121 +1,121 @@
 {
- "updated": "2026-12-16T04:55:25+00:00",
+ "updated": "2026-12-16T05:05:17+00:00",
  "board_date": "2026-12-15",
  "games": [
   {
    "game_id": "0022600367",
    "tip_utc": "2026-12-16T04:00:00Z",
    "status": 2,
-   "status_text": "Q2 7:42",
+   "status_text": "Q2 2:35",
    "period": 2,
-   "clock": "7:42",
+   "clock": "2:35",
    "home": {
     "team": "POR",
-    "score": 33,
+    "score": 42,
     "periods": [
      26,
-     7,
+     16,
      0,
      0
     ],
     "stats": {
-     "fgm": 12,
-     "fga": 32,
+     "fgm": 16,
+     "fga": 39,
      "fg3m": 5,
-     "fg3a": 16,
-     "ftm": 4,
-     "fta": 4,
+     "fg3a": 18,
+     "ftm": 5,
+     "fta": 6,
      "oreb": 7,
-     "dreb": 8,
-     "tov": 4,
-     "pf": 7,
-     "ast": 8,
+     "dreb": 13,
+     "tov": 8,
+     "pf": 8,
+     "ast": 9,
      "stl": 4,
      "blk": 1,
-     "pts_paint": 14,
+     "pts_paint": 20,
      "pts_second_chance": 9,
-     "pts_fast_break": 4,
-     "pts_off_tov": 4,
-     "pts_bench": 6,
+     "pts_fast_break": 6,
+     "pts_off_tov": 5,
+     "pts_bench": 7,
      "biggest_lead": 9,
      "lead_changes": 3
     },
     "leaders": [
      {
       "name": "Deni Avdija",
-      "pts": 9,
+      "pts": 11,
       "reb": 1,
       "ast": 2,
-      "min": "13:53"
+      "min": "14:57"
      },
      {
       "name": "Jayson Kent",
       "pts": 8,
-      "reb": 2,
+      "reb": 3,
       "ast": 0,
-      "min": "12:28"
+      "min": "14:32"
      },
      {
       "name": "Donovan Clingan",
       "pts": 8,
-      "reb": 5,
-      "ast": 2,
-      "min": "12:58"
+      "reb": 6,
+      "ast": 3,
+      "min": "15:02"
      }
     ]
    },
    "away": {
     "team": "DEN",
-    "score": 41,
+    "score": 48,
     "periods": [
      24,
-     17,
+     24,
      0,
      0
     ],
     "stats": {
-     "fgm": 15,
-     "fga": 28,
+     "fgm": 18,
+     "fga": 36,
      "fg3m": 4,
-     "fg3a": 12,
-     "ftm": 7,
-     "fta": 8,
+     "fg3a": 14,
+     "ftm": 8,
+     "fta": 9,
      "oreb": 4,
-     "dreb": 10,
-     "tov": 5,
-     "pf": 5,
-     "ast": 8,
-     "stl": 3,
+     "dreb": 14,
+     "tov": 8,
+     "pf": 9,
+     "ast": 10,
+     "stl": 5,
      "blk": 1,
-     "pts_paint": 14,
+     "pts_paint": 18,
      "pts_second_chance": 2,
-     "pts_fast_break": 4,
-     "pts_off_tov": 6,
-     "pts_bench": 26,
-     "biggest_lead": 8,
+     "pts_fast_break": 6,
+     "pts_off_tov": 10,
+     "pts_bench": 31,
+     "biggest_lead": 10,
      "lead_changes": 3
     },
     "leaders": [
      {
       "name": "DeMar DeRozan",
-      "pts": 16,
-      "reb": 1,
+      "pts": 17,
+      "reb": 3,
       "ast": 1,
-      "min": "9:27"
+      "min": "14:34"
+     },
+     {
+      "name": "Julian Strawther",
+      "pts": 8,
+      "reb": 0,
+      "ast": 2,
+      "min": "10:14"
      },
      {
       "name": "Marvin Bagley III",
       "pts": 6,
       "reb": 0,
-      "ast": 0,
-      "min": "4:18"
-     },
-     {
-      "name": "Jamal Murray",
-      "pts": 5,
-      "reb": 0,
-      "ast": 0,
-      "min": "9:39"
+      "ast": 1,
+      "min": "7:01"
      }
     ]
    },
@@ -139,6 +139,10 @@
     {
      "t": 16.3,
      "m": -8
+    },
+    {
+     "t": 21.4,
+     "m": -6
     }
    ]
   },
