@@ -1,38 +1,38 @@
 {
- "updated": "2026-12-16T03:45:23+00:00",
+ "updated": "2026-12-16T03:50:18+00:00",
  "board_date": "2026-12-15",
  "games": [
   {
    "game_id": "0022600366",
    "tip_utc": "2026-12-16T01:00:00Z",
-   "status": 2,
-   "status_text": "Q4 :40.8",
+   "status": 3,
+   "status_text": "Final",
    "period": 4,
-   "clock": "0:41",
+   "clock": "0:00",
    "home": {
     "team": "CLE",
-    "score": 111,
+    "score": 113,
     "periods": [
      34,
      25,
      28,
-     24
+     26
     ],
     "stats": {
-     "fgm": 35,
-     "fga": 75,
+     "fgm": 36,
+     "fga": 77,
      "fg3m": 13,
-     "fg3a": 31,
+     "fg3a": 32,
      "ftm": 28,
      "fta": 34,
      "oreb": 8,
-     "dreb": 33,
+     "dreb": 35,
      "tov": 17,
-     "pf": 24,
+     "pf": 25,
      "ast": 25,
      "stl": 4,
      "blk": 4,
-     "pts_paint": 38,
+     "pts_paint": 40,
      "pts_second_chance": 5,
      "pts_fast_break": 7,
      "pts_off_tov": 12,
@@ -42,46 +42,46 @@
     },
     "leaders": [
      {
+      "name": "James Harden",
+      "pts": 24,
+      "reb": 5,
+      "ast": 9,
+      "min": "35:53"
+     },
+     {
       "name": "Donovan Mitchell",
       "pts": 23,
       "reb": 6,
       "ast": 7,
-      "min": "35:44"
-     },
-     {
-      "name": "James Harden",
-      "pts": 22,
-      "reb": 4,
-      "ast": 9,
-      "min": "35:12"
+      "min": "36:25"
      },
      {
       "name": "Jarrett Allen",
       "pts": 15,
       "reb": 12,
       "ast": 2,
-      "min": "31:14"
+      "min": "31:55"
      }
     ]
    },
    "away": {
     "team": "SAS",
-    "score": 116,
+    "score": 117,
     "periods": [
      34,
      31,
      24,
-     27
+     28
     ],
     "stats": {
      "fgm": 41,
-     "fga": 88,
+     "fga": 90,
      "fg3m": 12,
-     "fg3a": 31,
-     "ftm": 22,
-     "fta": 29,
+     "fg3a": 33,
+     "ftm": 23,
+     "fta": 31,
      "oreb": 10,
-     "dreb": 30,
+     "dreb": 31,
      "tov": 8,
      "pf": 22,
      "ast": 29,
@@ -101,21 +101,21 @@
       "pts": 39,
       "reb": 12,
       "ast": 1,
-      "min": "30:18"
+      "min": "30:59"
      },
      {
       "name": "Stephon Castle",
-      "pts": 22,
+      "pts": 23,
       "reb": 6,
       "ast": 14,
-      "min": "35:08"
+      "min": "35:49"
      },
      {
       "name": "Devin Vassell",
       "pts": 16,
       "reb": 2,
       "ast": 0,
-      "min": "35:25"
+      "min": "36:06"
      }
     ]
    },
@@ -179,6 +179,10 @@
     {
      "t": 47.3,
      "m": -5
+    },
+    {
+     "t": 48.0,
+     "m": -4
     }
    ]
   },
