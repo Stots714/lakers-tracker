@@ -1,41 +1,41 @@
 {
- "updated": "2026-12-16T02:15:19+00:00",
+ "updated": "2026-12-16T02:35:17+00:00",
  "board_date": "2026-12-15",
  "games": [
   {
    "game_id": "0022600366",
    "tip_utc": "2026-12-16T01:00:00Z",
    "status": 2,
-   "status_text": "Half",
-   "period": 2,
-   "clock": "0:00",
+   "status_text": "Q3 10:15",
+   "period": 3,
+   "clock": "10:15",
    "home": {
     "team": "CLE",
-    "score": 59,
+    "score": 67,
     "periods": [
      34,
      25,
-     0,
+     8,
      0
     ],
     "stats": {
-     "fgm": 18,
-     "fga": 37,
+     "fgm": 21,
+     "fga": 41,
      "fg3m": 8,
      "fg3a": 17,
-     "ftm": 15,
-     "fta": 19,
-     "oreb": 4,
-     "dreb": 17,
+     "ftm": 17,
+     "fta": 21,
+     "oreb": 5,
+     "dreb": 18,
      "tov": 10,
-     "pf": 12,
-     "ast": 14,
+     "pf": 13,
+     "ast": 16,
      "stl": 0,
      "blk": 2,
-     "pts_paint": 18,
-     "pts_second_chance": 0,
+     "pts_paint": 24,
+     "pts_second_chance": 2,
      "pts_fast_break": 3,
-     "pts_off_tov": 2,
+     "pts_off_tov": 4,
      "pts_bench": 17,
      "biggest_lead": 5,
      "lead_changes": 12
@@ -44,47 +44,47 @@
      {
       "name": "James Harden",
       "pts": 14,
-      "reb": 2,
-      "ast": 5,
-      "min": "18:34"
+      "reb": 3,
+      "ast": 6,
+      "min": "20:19"
      },
      {
-      "name": "Sam Merrill",
-      "pts": 9,
-      "reb": 1,
-      "ast": 1,
-      "min": "14:06"
+      "name": "Donovan Mitchell",
+      "pts": 13,
+      "reb": 3,
+      "ast": 5,
+      "min": "18:10"
      },
      {
       "name": "Jarrett Allen",
-      "pts": 8,
+      "pts": 10,
       "reb": 4,
       "ast": 0,
-      "min": "16:04"
+      "min": "17:49"
      }
     ]
    },
    "away": {
     "team": "SAS",
-    "score": 65,
+    "score": 67,
     "periods": [
      34,
      31,
-     0,
+     2,
      0
     ],
     "stats": {
-     "fgm": 23,
-     "fga": 49,
+     "fgm": 24,
+     "fga": 51,
      "fg3m": 8,
-     "fg3a": 20,
+     "fg3a": 21,
      "ftm": 11,
      "fta": 15,
      "oreb": 6,
      "dreb": 17,
-     "tov": 1,
-     "pf": 10,
-     "ast": 15,
+     "tov": 2,
+     "pf": 11,
+     "ast": 16,
      "stl": 7,
      "blk": 1,
      "pts_paint": 28,
@@ -100,22 +100,22 @@
       "name": "Stephon Castle",
       "pts": 18,
       "reb": 5,
-      "ast": 7,
-      "min": "17:59"
+      "ast": 8,
+      "min": "19:44"
      },
      {
       "name": "Devin Vassell",
-      "pts": 12,
+      "pts": 14,
       "reb": 1,
       "ast": 0,
-      "min": "17:50"
+      "min": "19:35"
      },
      {
       "name": "Victor Wembanyama",
       "pts": 9,
       "reb": 5,
       "ast": 0,
-      "min": "12:35"
+      "min": "14:20"
      }
     ]
    },
@@ -147,6 +147,10 @@
     {
      "t": 24.0,
      "m": -6
+    },
+    {
+     "t": 25.8,
+     "m": 0
     }
    ]
   },
