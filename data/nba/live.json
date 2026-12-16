@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-16T01:45:26+00:00",
+ "updated": "2026-12-16T01:55:17+00:00",
  "board_date": "2026-12-15",
  "games": [
   {
    "game_id": "0022600366",
    "tip_utc": "2026-12-16T01:00:00Z",
    "status": 2,
-   "status_text": "Q2 11:31",
+   "status_text": "Q2 8:44",
    "period": 2,
-   "clock": "11:31",
+   "clock": "8:44",
    "home": {
     "team": "CLE",
-    "score": 37,
+    "score": 40,
     "periods": [
      34,
-     3,
+     6,
      0,
      0
     ],
     "stats": {
      "fgm": 12,
-     "fga": 22,
+     "fga": 24,
      "fg3m": 8,
-     "fg3a": 13,
-     "ftm": 5,
-     "fta": 6,
+     "fg3a": 14,
+     "ftm": 8,
+     "fta": 10,
      "oreb": 1,
-     "dreb": 7,
-     "tov": 3,
-     "pf": 6,
-     "ast": 10,
+     "dreb": 9,
+     "tov": 4,
+     "pf": 8,
+     "ast": 9,
      "stl": 0,
      "blk": 1,
      "pts_paint": 6,
      "pts_second_chance": 0,
-     "pts_fast_break": 0,
+     "pts_fast_break": 1,
      "pts_off_tov": 2,
      "pts_bench": 11,
      "biggest_lead": 5,
@@ -53,7 +53,7 @@
       "pts": 9,
       "reb": 1,
       "ast": 1,
-      "min": "8:32"
+      "min": "9:48"
      },
      {
       "name": "Meleek Thomas",
@@ -66,31 +66,31 @@
    },
    "away": {
     "team": "SAS",
-    "score": 34,
+    "score": 40,
     "periods": [
      34,
-     0,
+     6,
      0,
      0
     ],
     "stats": {
-     "fgm": 12,
-     "fga": 21,
-     "fg3m": 3,
-     "fg3a": 8,
-     "ftm": 7,
-     "fta": 9,
-     "oreb": 2,
-     "dreb": 9,
+     "fgm": 14,
+     "fga": 28,
+     "fg3m": 4,
+     "fg3a": 10,
+     "ftm": 8,
+     "fta": 11,
+     "oreb": 4,
+     "dreb": 12,
      "tov": 1,
-     "pf": 4,
-     "ast": 7,
-     "stl": 1,
+     "pf": 6,
+     "ast": 8,
+     "stl": 2,
      "blk": 0,
-     "pts_paint": 18,
-     "pts_second_chance": 3,
-     "pts_fast_break": 4,
-     "pts_off_tov": 4,
+     "pts_paint": 20,
+     "pts_second_chance": 4,
+     "pts_fast_break": 7,
+     "pts_off_tov": 7,
      "pts_bench": 12,
      "biggest_lead": 6,
      "lead_changes": 7
@@ -99,9 +99,16 @@
      {
       "name": "Stephon Castle",
       "pts": 10,
-      "reb": 3,
+      "reb": 4,
       "ast": 4,
-      "min": "10:41"
+      "min": "10:57"
+     },
+     {
+      "name": "Victor Wembanyama",
+      "pts": 7,
+      "reb": 4,
+      "ast": 0,
+      "min": "9:19"
      },
      {
       "name": "Julian Champagnie",
@@ -109,13 +116,6 @@
       "reb": 0,
       "ast": 0,
       "min": "9:17"
-     },
-     {
-      "name": "Jordan McLaughlin",
-      "pts": 5,
-      "reb": 1,
-      "ast": 1,
-      "min": "4:14"
      }
     ]
    },
@@ -135,6 +135,10 @@
     {
      "t": 12.5,
      "m": 3
+    },
+    {
+     "t": 15.3,
+     "m": 0
     }
    ]
   },
