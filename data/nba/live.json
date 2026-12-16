@@ -1,38 +1,38 @@
 {
- "updated": "2026-12-16T05:30:29+00:00",
+ "updated": "2026-12-16T05:40:18+00:00",
  "board_date": "2026-12-15",
  "games": [
   {
    "game_id": "0022600367",
    "tip_utc": "2026-12-16T04:00:00Z",
    "status": 2,
-   "status_text": "Q3 10:25",
+   "status_text": "Q3 8:24",
    "period": 3,
-   "clock": "10:25",
+   "clock": "8:24",
    "home": {
     "team": "POR",
-    "score": 49,
+    "score": 53,
     "periods": [
      26,
      19,
-     4,
+     8,
      0
     ],
     "stats": {
-     "fgm": 18,
-     "fga": 46,
+     "fgm": 19,
+     "fga": 49,
      "fg3m": 6,
-     "fg3a": 24,
-     "ftm": 7,
-     "fta": 8,
+     "fg3a": 25,
+     "ftm": 9,
+     "fta": 10,
      "oreb": 9,
      "dreb": 16,
      "tov": 9,
-     "pf": 12,
-     "ast": 10,
+     "pf": 16,
+     "ast": 11,
      "stl": 4,
      "blk": 1,
-     "pts_paint": 22,
+     "pts_paint": 24,
      "pts_second_chance": 9,
      "pts_fast_break": 6,
      "pts_off_tov": 5,
@@ -46,53 +46,53 @@
       "pts": 13,
       "reb": 1,
       "ast": 2,
-      "min": "19:01"
+      "min": "21:08"
      },
      {
       "name": "Donovan Clingan",
-      "pts": 10,
+      "pts": 12,
       "reb": 7,
       "ast": 3,
-      "min": "19:06"
+      "min": "20:37"
      },
      {
       "name": "Ja Morant",
       "pts": 9,
       "reb": 5,
       "ast": 3,
-      "min": "17:55"
+      "min": "20:02"
      }
     ]
    },
    "away": {
     "team": "DEN",
-    "score": 58,
+    "score": 68,
     "periods": [
      24,
      32,
-     2,
+     12,
      0
     ],
     "stats": {
-     "fgm": 22,
-     "fga": 43,
+     "fgm": 23,
+     "fga": 44,
      "fg3m": 4,
      "fg3a": 14,
-     "ftm": 10,
-     "fta": 11,
+     "ftm": 18,
+     "fta": 20,
      "oreb": 4,
-     "dreb": 17,
+     "dreb": 19,
      "tov": 8,
-     "pf": 11,
-     "ast": 14,
+     "pf": 12,
+     "ast": 15,
      "stl": 5,
      "blk": 1,
-     "pts_paint": 24,
+     "pts_paint": 26,
      "pts_second_chance": 2,
      "pts_fast_break": 6,
      "pts_off_tov": 12,
      "pts_bench": 31,
-     "biggest_lead": 12,
+     "biggest_lead": 15,
      "lead_changes": 3
     },
     "leaders": [
@@ -105,17 +105,17 @@
      },
      {
       "name": "Nikola Jokić",
-      "pts": 10,
+      "pts": 15,
       "reb": 3,
       "ast": 5,
-      "min": "18:26"
+      "min": "20:33"
      },
      {
-      "name": "Julian Strawther",
-      "pts": 8,
+      "name": "Jamal Murray",
+      "pts": 10,
       "reb": 0,
-      "ast": 2,
-      "min": "10:14"
+      "ast": 1,
+      "min": "18:14"
      }
     ]
    },
@@ -151,6 +151,10 @@
     {
      "t": 25.6,
      "m": -9
+    },
+    {
+     "t": 27.6,
+     "m": -15
     }
    ]
   },
