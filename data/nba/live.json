@@ -1,96 +1,96 @@
 {
- "updated": "2026-12-16T06:20:18+00:00",
+ "updated": "2026-12-16T06:30:25+00:00",
  "board_date": "2026-12-15",
  "games": [
   {
    "game_id": "0022600367",
    "tip_utc": "2026-12-16T04:00:00Z",
    "status": 2,
-   "status_text": "Q4 8:35",
+   "status_text": "Q4 5:19",
    "period": 4,
-   "clock": "8:35",
+   "clock": "5:19",
    "home": {
     "team": "POR",
-    "score": 85,
+    "score": 92,
     "periods": [
      26,
      19,
      28,
-     12
+     19
     ],
     "stats": {
-     "fgm": 28,
-     "fga": 69,
-     "fg3m": 10,
-     "fg3a": 34,
+     "fgm": 31,
+     "fga": 75,
+     "fg3m": 11,
+     "fg3a": 37,
      "ftm": 19,
      "fta": 23,
-     "oreb": 14,
-     "dreb": 23,
-     "tov": 15,
-     "pf": 21,
-     "ast": 16,
-     "stl": 4,
-     "blk": 1,
-     "pts_paint": 34,
-     "pts_second_chance": 12,
+     "oreb": 15,
+     "dreb": 25,
+     "tov": 17,
+     "pf": 25,
+     "ast": 18,
+     "stl": 5,
+     "blk": 2,
+     "pts_paint": 38,
+     "pts_second_chance": 14,
      "pts_fast_break": 8,
      "pts_off_tov": 12,
-     "pts_bench": 15,
+     "pts_bench": 17,
      "biggest_lead": 9,
      "lead_changes": 3
     },
     "leaders": [
      {
       "name": "Deni Avdija",
-      "pts": 20,
-      "reb": 2,
-      "ast": 5,
-      "min": "30:02"
+      "pts": 22,
+      "reb": 3,
+      "ast": 6,
+      "min": "33:25"
      },
      {
       "name": "Ja Morant",
       "pts": 19,
       "reb": 7,
-      "ast": 4,
-      "min": "28:19"
+      "ast": 5,
+      "min": "31:42"
      },
      {
-      "name": "Donovan Clingan",
+      "name": "Toumani Camara",
       "pts": 13,
-      "reb": 7,
-      "ast": 3,
-      "min": "23:55"
+      "reb": 3,
+      "ast": 2,
+      "min": "31:20"
      }
     ]
    },
    "away": {
     "team": "DEN",
-    "score": 103,
+    "score": 107,
     "periods": [
      24,
      32,
      34,
-     13
+     17
     ],
     "stats": {
-     "fgm": 35,
-     "fga": 65,
+     "fgm": 36,
+     "fga": 70,
      "fg3m": 8,
-     "fg3a": 21,
-     "ftm": 25,
-     "fta": 30,
-     "oreb": 5,
-     "dreb": 26,
-     "tov": 11,
+     "fg3a": 23,
+     "ftm": 27,
+     "fta": 32,
+     "oreb": 6,
+     "dreb": 27,
+     "tov": 12,
      "pf": 22,
      "ast": 22,
-     "stl": 11,
+     "stl": 13,
      "blk": 1,
-     "pts_paint": 40,
-     "pts_second_chance": 5,
-     "pts_fast_break": 11,
-     "pts_off_tov": 19,
+     "pts_paint": 42,
+     "pts_second_chance": 7,
+     "pts_fast_break": 13,
+     "pts_off_tov": 21,
      "pts_bench": 44,
      "biggest_lead": 24,
      "lead_changes": 3
@@ -98,24 +98,24 @@
     "leaders": [
      {
       "name": "Nikola Jokić",
-      "pts": 25,
-      "reb": 4,
+      "pts": 27,
+      "reb": 5,
       "ast": 6,
-      "min": "28:57"
+      "min": "31:30"
      },
      {
       "name": "Jamal Murray",
       "pts": 17,
       "reb": 0,
       "ast": 1,
-      "min": "25:18"
+      "min": "27:51"
      },
      {
       "name": "DeMar DeRozan",
       "pts": 17,
       "reb": 4,
       "ast": 1,
-      "min": "19:23"
+      "min": "21:43"
      }
     ]
    },
@@ -171,6 +171,10 @@
     {
      "t": 39.4,
      "m": -18
+    },
+    {
+     "t": 42.7,
+     "m": -15
     }
    ]
   },
