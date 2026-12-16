@@ -1,8 +1,10 @@
 {
- "updated": "2026-12-16T06:00:31+00:00",
- "ok": true,
+ "updated": "2026-12-16T08:05:22+00:00",
+ "ok": false,
  "feeds": 1,
- "failed": [],
+ "failed": [
+  "/feed: RemoteDisconnected: Remote end closed connection without response"
+ ],
  "new_reports": 0,
  "reports": 349,
  "all_teams_updated": "2026-12-15T15:35:24+00:00"
