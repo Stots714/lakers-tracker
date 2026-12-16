@@ -1,41 +1,41 @@
 {
- "updated": "2026-12-16T06:40:22+00:00",
+ "updated": "2026-12-16T06:50:20+00:00",
  "board_date": "2026-12-15",
  "games": [
   {
    "game_id": "0022600367",
    "tip_utc": "2026-12-16T04:00:00Z",
    "status": 2,
-   "status_text": "Q4 3:39",
+   "status_text": "Q4 1:29",
    "period": 4,
-   "clock": "3:39",
+   "clock": "1:29",
    "home": {
     "team": "POR",
-    "score": 99,
+    "score": 105,
     "periods": [
      26,
      19,
      28,
-     26
+     32
     ],
     "stats": {
-     "fgm": 31,
-     "fga": 75,
+     "fgm": 33,
+     "fga": 79,
      "fg3m": 11,
-     "fg3a": 37,
-     "ftm": 26,
-     "fta": 31,
+     "fg3a": 38,
+     "ftm": 28,
+     "fta": 34,
      "oreb": 15,
-     "dreb": 28,
+     "dreb": 29,
      "tov": 18,
-     "pf": 27,
+     "pf": 29,
      "ast": 19,
-     "stl": 6,
+     "stl": 8,
      "blk": 2,
-     "pts_paint": 38,
+     "pts_paint": 42,
      "pts_second_chance": 14,
-     "pts_fast_break": 12,
-     "pts_off_tov": 14,
+     "pts_fast_break": 16,
+     "pts_off_tov": 18,
      "pts_bench": 23,
      "biggest_lead": 9,
      "lead_changes": 3
@@ -43,47 +43,47 @@
     "leaders": [
      {
       "name": "Deni Avdija",
-      "pts": 23,
+      "pts": 25,
       "reb": 3,
       "ast": 6,
-      "min": "35:05"
+      "min": "36:51"
      },
      {
       "name": "Ja Morant",
-      "pts": 19,
+      "pts": 21,
       "reb": 7,
       "ast": 5,
-      "min": "33:22"
+      "min": "34:16"
      },
      {
       "name": "Toumani Camara",
       "pts": 13,
       "reb": 4,
       "ast": 2,
-      "min": "33:00"
+      "min": "34:46"
      }
     ]
    },
    "away": {
     "team": "DEN",
-    "score": 112,
+    "score": 116,
     "periods": [
      24,
      32,
      34,
-     22
+     26
     ],
     "stats": {
-     "fgm": 36,
-     "fga": 72,
-     "fg3m": 8,
-     "fg3a": 23,
-     "ftm": 32,
-     "fta": 38,
+     "fgm": 37,
+     "fga": 73,
+     "fg3m": 9,
+     "fg3a": 24,
+     "ftm": 33,
+     "fta": 40,
      "oreb": 6,
-     "dreb": 28,
-     "tov": 13,
-     "pf": 27,
+     "dreb": 30,
+     "tov": 15,
+     "pf": 28,
      "ast": 22,
      "stl": 14,
      "blk": 1,
@@ -101,14 +101,14 @@
       "pts": 30,
       "reb": 5,
       "ast": 6,
-      "min": "33:10"
+      "min": "34:04"
      },
      {
       "name": "Jamal Murray",
-      "pts": 17,
-      "reb": 0,
+      "pts": 20,
+      "reb": 1,
       "ast": 1,
-      "min": "29:31"
+      "min": "31:17"
      },
      {
       "name": "DeMar DeRozan",
@@ -179,6 +179,10 @@
     {
      "t": 44.4,
      "m": -13
+    },
+    {
+     "t": 46.5,
+     "m": -11
     }
    ]
   },
