@@ -1,42 +1,42 @@
 {
- "updated": "2026-12-17T04:45:24+00:00",
+ "updated": "2026-12-17T04:55:23+00:00",
  "board_date": "2026-12-16",
  "games": [
   {
    "game_id": "0022600380",
    "tip_utc": "2026-12-17T02:30:00Z",
    "status": 2,
-   "status_text": "Q4 7:57",
+   "status_text": "Q4 3:57",
    "period": 4,
-   "clock": "7:57",
+   "clock": "3:57",
    "home": {
     "team": "MIN",
-    "score": 103,
+    "score": 112,
     "periods": [
      30,
      27,
      36,
-     10
+     19
     ],
     "stats": {
-     "fgm": 40,
-     "fga": 77,
-     "fg3m": 13,
-     "fg3a": 31,
+     "fgm": 44,
+     "fga": 85,
+     "fg3m": 14,
+     "fg3a": 34,
      "ftm": 10,
      "fta": 16,
      "oreb": 10,
-     "dreb": 25,
-     "tov": 11,
-     "pf": 18,
-     "ast": 29,
-     "stl": 5,
-     "blk": 4,
-     "pts_paint": 50,
+     "dreb": 27,
+     "tov": 12,
+     "pf": 19,
+     "ast": 34,
+     "stl": 7,
+     "blk": 5,
+     "pts_paint": 56,
      "pts_second_chance": 17,
      "pts_fast_break": 15,
-     "pts_off_tov": 19,
-     "pts_bench": 28,
+     "pts_off_tov": 21,
+     "pts_bench": 30,
      "biggest_lead": 4,
      "lead_changes": 8
     },
@@ -46,76 +46,76 @@
       "pts": 28,
       "reb": 7,
       "ast": 2,
-      "min": "34:29"
+      "min": "38:29"
+     },
+     {
+      "name": "Trey Lyles",
+      "pts": 21,
+      "reb": 7,
+      "ast": 1,
+      "min": "21:51"
      },
      {
       "name": "LaMelo Ball",
       "pts": 19,
       "reb": 3,
-      "ast": 13,
-      "min": "31:23"
-     },
-     {
-      "name": "Trey Lyles",
-      "pts": 19,
-      "reb": 5,
-      "ast": 1,
-      "min": "20:38"
+      "ast": 17,
+      "min": "35:23"
      }
     ]
    },
    "away": {
     "team": "LAL",
-    "score": 105,
+    "score": 114,
     "periods": [
      49,
      18,
      28,
-     10
+     19
     ],
     "stats": {
-     "fgm": 37,
-     "fga": 77,
-     "fg3m": 15,
-     "fg3a": 36,
-     "ftm": 16,
-     "fta": 17,
-     "oreb": 8,
-     "dreb": 27,
-     "tov": 12,
-     "pf": 18,
-     "ast": 21,
-     "stl": 4,
+     "fgm": 40,
+     "fga": 83,
+     "fg3m": 17,
+     "fg3a": 38,
+     "ftm": 17,
+     "fta": 19,
+     "oreb": 9,
+     "dreb": 30,
+     "tov": 15,
+     "pf": 19,
+     "ast": 23,
+     "stl": 5,
      "blk": 4,
-     "pts_paint": 40,
-     "pts_second_chance": 16,
-     "pts_fast_break": 12,
+     "pts_paint": 42,
+     "pts_second_chance": 18,
+     "pts_fast_break": 17,
      "pts_off_tov": 14,
-     "pts_bench": 22,
+     "pts_bench": 28,
      "biggest_lead": 20,
      "lead_changes": 8
     },
     "leaders": [
      {
       "name": "Luka Dončić",
-      "pts": 39,
-      "reb": 3,
-      "ast": 3,
-      "min": "26:35"
+      "pts": 40,
+      "reb": 4,
+      "ast": 4,
+      "min": "30:35"
      },
      {
       "name": "Austin Reaves",
       "pts": 33,
       "reb": 10,
       "ast": 4,
-      "min": "33:46"
+      "min": "34:59"
      },
      {
-      "name": "Jake LaRavia",
-      "pts": 6,
-      "reb": 3,
-      "ast": 3,
-      "min": "25:06"
+      "name": "Quentin Grimes",
+      "pts": 11,
+      "reb": 4,
+      "ast": 1,
+      "min": "27:53"
      }
     ]
    },
@@ -170,6 +170,10 @@
     },
     {
      "t": 40.0,
+     "m": -2
+    },
+    {
+     "t": 44.0,
      "m": -2
     }
    ]
