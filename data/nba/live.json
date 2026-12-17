@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-17T03:55:32+00:00",
+ "updated": "2026-12-17T04:00:26+00:00",
  "board_date": "2026-12-16",
  "games": [
   {
    "game_id": "0022600377",
    "tip_utc": "2026-12-17T01:00:00Z",
-   "status": 2,
-   "status_text": "Q4 :00.0",
+   "status": 3,
+   "status_text": "Final",
    "period": 4,
    "clock": "0:00",
    "home": {
@@ -350,37 +350,37 @@
    "game_id": "0022600379",
    "tip_utc": "2026-12-17T01:30:00Z",
    "status": 2,
-   "status_text": "Q4 1:54",
+   "status_text": "Q4 :30.1",
    "period": 4,
-   "clock": "1:54",
+   "clock": "0:30",
    "home": {
     "team": "HOU",
-    "score": 112,
+    "score": 120,
     "periods": [
      35,
      34,
      33,
-     10
+     18
     ],
     "stats": {
-     "fgm": 42,
-     "fga": 82,
+     "fgm": 44,
+     "fga": 84,
      "fg3m": 10,
      "fg3a": 28,
-     "ftm": 18,
-     "fta": 26,
-     "oreb": 11,
+     "ftm": 22,
+     "fta": 32,
+     "oreb": 12,
      "dreb": 34,
-     "tov": 16,
-     "pf": 21,
-     "ast": 31,
-     "stl": 11,
+     "tov": 17,
+     "pf": 22,
+     "ast": 33,
+     "stl": 12,
      "blk": 8,
-     "pts_paint": 58,
-     "pts_second_chance": 8,
-     "pts_fast_break": 30,
-     "pts_off_tov": 22,
-     "pts_bench": 41,
+     "pts_paint": 62,
+     "pts_second_chance": 11,
+     "pts_fast_break": 32,
+     "pts_off_tov": 24,
+     "pts_bench": 49,
      "biggest_lead": 36,
      "lead_changes": 0
     },
@@ -410,49 +410,49 @@
    },
    "away": {
     "team": "MIL",
-    "score": 97,
+    "score": 108,
     "periods": [
      18,
      25,
      23,
-     31
+     42
     ],
     "stats": {
-     "fgm": 31,
-     "fga": 87,
-     "fg3m": 13,
-     "fg3a": 41,
-     "ftm": 22,
-     "fta": 26,
+     "fgm": 35,
+     "fga": 91,
+     "fg3m": 15,
+     "fg3a": 43,
+     "ftm": 23,
+     "fta": 27,
      "oreb": 16,
-     "dreb": 25,
-     "tov": 17,
-     "pf": 23,
-     "ast": 21,
+     "dreb": 26,
+     "tov": 18,
+     "pf": 25,
+     "ast": 24,
      "stl": 11,
      "blk": 5,
-     "pts_paint": 28,
+     "pts_paint": 32,
      "pts_second_chance": 17,
      "pts_fast_break": 14,
-     "pts_off_tov": 17,
-     "pts_bench": 47,
+     "pts_off_tov": 19,
+     "pts_bench": 58,
      "biggest_lead": 0,
      "lead_changes": 0
     },
     "leaders": [
+     {
+      "name": "Brayden Burries",
+      "pts": 18,
+      "reb": 3,
+      "ast": 5,
+      "min": "26:55"
+     },
      {
       "name": "Ryan Rollins",
       "pts": 16,
       "reb": 3,
       "ast": 4,
       "min": "22:45"
-     },
-     {
-      "name": "Brayden Burries",
-      "pts": 16,
-      "reb": 3,
-      "ast": 3,
-      "min": "25:32"
      },
      {
       "name": "Tyler Herro",
@@ -519,6 +519,10 @@
     {
      "t": 46.1,
      "m": 15
+    },
+    {
+     "t": 47.5,
+     "m": 12
     }
    ]
   },
