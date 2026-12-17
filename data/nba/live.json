@@ -1,121 +1,121 @@
 {
- "updated": "2026-12-17T04:05:22+00:00",
+ "updated": "2026-12-17T04:15:25+00:00",
  "board_date": "2026-12-16",
  "games": [
   {
    "game_id": "0022600380",
    "tip_utc": "2026-12-17T02:30:00Z",
    "status": 2,
-   "status_text": "Q3 11:12",
+   "status_text": "Q3 7:25",
    "period": 3,
-   "clock": "11:12",
+   "clock": "7:25",
    "home": {
     "team": "MIN",
-    "score": 59,
+    "score": 73,
     "periods": [
      30,
      27,
-     2,
+     16,
      0
     ],
     "stats": {
-     "fgm": 25,
-     "fga": 50,
-     "fg3m": 6,
-     "fg3a": 19,
-     "ftm": 3,
-     "fta": 6,
+     "fgm": 30,
+     "fga": 56,
+     "fg3m": 8,
+     "fg3a": 21,
+     "ftm": 5,
+     "fta": 9,
      "oreb": 7,
-     "dreb": 16,
+     "dreb": 19,
      "tov": 9,
-     "pf": 11,
-     "ast": 17,
+     "pf": 13,
+     "ast": 20,
      "stl": 5,
      "blk": 1,
-     "pts_paint": 38,
+     "pts_paint": 42,
      "pts_second_chance": 11,
-     "pts_fast_break": 13,
+     "pts_fast_break": 15,
      "pts_off_tov": 14,
      "pts_bench": 8,
-     "biggest_lead": 0,
-     "lead_changes": 0
+     "biggest_lead": 1,
+     "lead_changes": 2
     },
     "leaders": [
      {
       "name": "Ayo Dosunmu",
-      "pts": 22,
-      "reb": 3,
+      "pts": 24,
+      "reb": 5,
       "ast": 0,
-      "min": "21:59"
+      "min": "25:40"
+     },
+     {
+      "name": "LaMelo Ball",
+      "pts": 16,
+      "reb": 2,
+      "ast": 10,
+      "min": "22:14"
      },
      {
       "name": "Jonathan Kuminga",
-      "pts": 10,
+      "pts": 11,
       "reb": 4,
       "ast": 1,
-      "min": "17:41"
-     },
-     {
-      "name": "Jaden McDaniels",
-      "pts": 7,
-      "reb": 4,
-      "ast": 2,
-      "min": "19:49"
+      "min": "21:22"
      }
     ]
    },
    "away": {
     "team": "LAL",
-    "score": 67,
+    "score": 77,
     "periods": [
      49,
      18,
-     0,
+     10,
      0
     ],
     "stats": {
-     "fgm": 24,
-     "fga": 47,
-     "fg3m": 9,
-     "fg3a": 22,
-     "ftm": 10,
-     "fta": 11,
-     "oreb": 5,
-     "dreb": 18,
+     "fgm": 27,
+     "fga": 54,
+     "fg3m": 11,
+     "fg3a": 28,
+     "ftm": 12,
+     "fta": 13,
+     "oreb": 6,
+     "dreb": 19,
      "tov": 10,
-     "pf": 8,
-     "ast": 12,
+     "pf": 10,
+     "ast": 14,
      "stl": 3,
      "blk": 2,
-     "pts_paint": 26,
-     "pts_second_chance": 6,
+     "pts_paint": 28,
+     "pts_second_chance": 9,
      "pts_fast_break": 10,
      "pts_off_tov": 12,
      "pts_bench": 9,
      "biggest_lead": 20,
-     "lead_changes": 0
+     "lead_changes": 2
     },
     "leaders": [
      {
       "name": "Luka Dončić",
-      "pts": 34,
+      "pts": 37,
       "reb": 3,
       "ast": 2,
-      "min": "19:20"
+      "min": "23:01"
      },
      {
       "name": "Austin Reaves",
-      "pts": 17,
+      "pts": 22,
       "reb": 7,
       "ast": 2,
-      "min": "18:58"
+      "min": "22:39"
      },
      {
-      "name": "Jake LaRavia",
-      "pts": 4,
-      "reb": 2,
-      "ast": 1,
-      "min": "14:17"
+      "name": "Walker Kessler",
+      "pts": 5,
+      "reb": 5,
+      "ast": 4,
+      "min": "20:43"
      }
     ]
    },
@@ -155,190 +155,10 @@
     {
      "t": 24.8,
      "m": -8
-    }
-   ]
-  },
-  {
-   "game_id": "0022600379",
-   "tip_utc": "2026-12-17T01:30:00Z",
-   "status": 3,
-   "status_text": "Final",
-   "period": 4,
-   "clock": "0:00",
-   "home": {
-    "team": "HOU",
-    "score": 122,
-    "periods": [
-     35,
-     34,
-     33,
-     20
-    ],
-    "stats": {
-     "fgm": 45,
-     "fga": 85,
-     "fg3m": 10,
-     "fg3a": 28,
-     "ftm": 22,
-     "fta": 32,
-     "oreb": 12,
-     "dreb": 34,
-     "tov": 17,
-     "pf": 22,
-     "ast": 33,
-     "stl": 12,
-     "blk": 8,
-     "pts_paint": 64,
-     "pts_second_chance": 11,
-     "pts_fast_break": 32,
-     "pts_off_tov": 24,
-     "pts_bench": 51,
-     "biggest_lead": 36,
-     "lead_changes": 0
-    },
-    "leaders": [
-     {
-      "name": "Kevin Durant",
-      "pts": 21,
-      "reb": 1,
-      "ast": 3,
-      "min": "29:39"
-     },
-     {
-      "name": "Alperen Sengun",
-      "pts": 15,
-      "reb": 6,
-      "ast": 5,
-      "min": "25:43"
-     },
-     {
-      "name": "Tari Eason",
-      "pts": 15,
-      "reb": 5,
-      "ast": 3,
-      "min": "20:10"
-     }
-    ]
-   },
-   "away": {
-    "team": "MIL",
-    "score": 111,
-    "periods": [
-     18,
-     25,
-     23,
-     45
-    ],
-    "stats": {
-     "fgm": 36,
-     "fga": 92,
-     "fg3m": 16,
-     "fg3a": 44,
-     "ftm": 23,
-     "fta": 27,
-     "oreb": 16,
-     "dreb": 26,
-     "tov": 18,
-     "pf": 25,
-     "ast": 25,
-     "stl": 11,
-     "blk": 5,
-     "pts_paint": 32,
-     "pts_second_chance": 17,
-     "pts_fast_break": 14,
-     "pts_off_tov": 19,
-     "pts_bench": 61,
-     "biggest_lead": 0,
-     "lead_changes": 0
-    },
-    "leaders": [
-     {
-      "name": "Brayden Burries",
-      "pts": 18,
-      "reb": 3,
-      "ast": 6,
-      "min": "27:26"
-     },
-     {
-      "name": "Ryan Rollins",
-      "pts": 16,
-      "reb": 3,
-      "ast": 4,
-      "min": "22:45"
-     },
-     {
-      "name": "Tyler Herro",
-      "pts": 15,
-      "reb": 2,
-      "ast": 1,
-      "min": "27:49"
-     }
-    ]
-   },
-   "history": [
-    {
-     "t": 2.7,
-     "m": 4
     },
     {
-     "t": 7.3,
-     "m": 14
-    },
-    {
-     "t": 9.9,
-     "m": 14
-    },
-    {
-     "t": 13.5,
-     "m": 23
-    },
-    {
-     "t": 17.4,
-     "m": 28
-    },
-    {
-     "t": 18.4,
-     "m": 28
-    },
-    {
-     "t": 24.0,
-     "m": 26
-    },
-    {
-     "t": 26.1,
-     "m": 31
-    },
-    {
-     "t": 29.9,
-     "m": 30
-    },
-    {
-     "t": 33.3,
-     "m": 32
-    },
-    {
-     "t": 36.0,
-     "m": 36
-    },
-    {
-     "t": 37.9,
-     "m": 33
-    },
-    {
-     "t": 41.9,
-     "m": 23
-    },
-    {
-     "t": 46.1,
-     "m": 15
-    },
-    {
-     "t": 47.5,
-     "m": 12
-    },
-    {
-     "t": 48.0,
-     "m": 11
+     "t": 28.6,
+     "m": -4
     }
    ]
   },
@@ -2307,6 +2127,190 @@
     {
      "t": 44.3,
      "m": 19
+    },
+    {
+     "t": 48.0,
+     "m": 11
+    }
+   ]
+  },
+  {
+   "game_id": "0022600379",
+   "tip_utc": "2026-12-17T01:30:00Z",
+   "status": 3,
+   "status_text": "Final",
+   "period": 4,
+   "clock": "0:00",
+   "home": {
+    "team": "HOU",
+    "score": 122,
+    "periods": [
+     35,
+     34,
+     33,
+     20
+    ],
+    "stats": {
+     "fgm": 45,
+     "fga": 85,
+     "fg3m": 10,
+     "fg3a": 28,
+     "ftm": 22,
+     "fta": 32,
+     "oreb": 12,
+     "dreb": 34,
+     "tov": 17,
+     "pf": 22,
+     "ast": 33,
+     "stl": 12,
+     "blk": 8,
+     "pts_paint": 64,
+     "pts_second_chance": 11,
+     "pts_fast_break": 32,
+     "pts_off_tov": 24,
+     "pts_bench": 51,
+     "biggest_lead": 36,
+     "lead_changes": 0
+    },
+    "leaders": [
+     {
+      "name": "Kevin Durant",
+      "pts": 21,
+      "reb": 1,
+      "ast": 3,
+      "min": "29:39"
+     },
+     {
+      "name": "Alperen Sengun",
+      "pts": 15,
+      "reb": 6,
+      "ast": 5,
+      "min": "25:43"
+     },
+     {
+      "name": "Tari Eason",
+      "pts": 15,
+      "reb": 5,
+      "ast": 3,
+      "min": "20:10"
+     }
+    ]
+   },
+   "away": {
+    "team": "MIL",
+    "score": 111,
+    "periods": [
+     18,
+     25,
+     23,
+     45
+    ],
+    "stats": {
+     "fgm": 36,
+     "fga": 92,
+     "fg3m": 16,
+     "fg3a": 44,
+     "ftm": 23,
+     "fta": 27,
+     "oreb": 16,
+     "dreb": 26,
+     "tov": 18,
+     "pf": 25,
+     "ast": 25,
+     "stl": 11,
+     "blk": 5,
+     "pts_paint": 32,
+     "pts_second_chance": 17,
+     "pts_fast_break": 14,
+     "pts_off_tov": 19,
+     "pts_bench": 61,
+     "biggest_lead": 0,
+     "lead_changes": 0
+    },
+    "leaders": [
+     {
+      "name": "Brayden Burries",
+      "pts": 18,
+      "reb": 3,
+      "ast": 6,
+      "min": "27:26"
+     },
+     {
+      "name": "Ryan Rollins",
+      "pts": 16,
+      "reb": 3,
+      "ast": 4,
+      "min": "22:45"
+     },
+     {
+      "name": "Tyler Herro",
+      "pts": 15,
+      "reb": 2,
+      "ast": 1,
+      "min": "27:49"
+     }
+    ]
+   },
+   "history": [
+    {
+     "t": 2.7,
+     "m": 4
+    },
+    {
+     "t": 7.3,
+     "m": 14
+    },
+    {
+     "t": 9.9,
+     "m": 14
+    },
+    {
+     "t": 13.5,
+     "m": 23
+    },
+    {
+     "t": 17.4,
+     "m": 28
+    },
+    {
+     "t": 18.4,
+     "m": 28
+    },
+    {
+     "t": 24.0,
+     "m": 26
+    },
+    {
+     "t": 26.1,
+     "m": 31
+    },
+    {
+     "t": 29.9,
+     "m": 30
+    },
+    {
+     "t": 33.3,
+     "m": 32
+    },
+    {
+     "t": 36.0,
+     "m": 36
+    },
+    {
+     "t": 37.9,
+     "m": 33
+    },
+    {
+     "t": 41.9,
+     "m": 23
+    },
+    {
+     "t": 46.1,
+     "m": 15
+    },
+    {
+     "t": 47.5,
+     "m": 12
     },
     {
      "t": 48.0,
