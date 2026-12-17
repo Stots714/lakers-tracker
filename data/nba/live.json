@@ -1,121 +1,121 @@
 {
- "updated": "2026-12-17T04:15:25+00:00",
+ "updated": "2026-12-17T04:25:15+00:00",
  "board_date": "2026-12-16",
  "games": [
   {
    "game_id": "0022600380",
    "tip_utc": "2026-12-17T02:30:00Z",
    "status": 2,
-   "status_text": "Q3 7:25",
+   "status_text": "Q3 4:08",
    "period": 3,
-   "clock": "7:25",
+   "clock": "4:08",
    "home": {
     "team": "MIN",
-    "score": 73,
+    "score": 78,
     "periods": [
      30,
      27,
-     16,
+     21,
      0
     ],
     "stats": {
-     "fgm": 30,
-     "fga": 56,
-     "fg3m": 8,
-     "fg3a": 21,
+     "fgm": 32,
+     "fga": 64,
+     "fg3m": 9,
+     "fg3a": 25,
      "ftm": 5,
      "fta": 9,
-     "oreb": 7,
-     "dreb": 19,
-     "tov": 9,
-     "pf": 13,
-     "ast": 20,
+     "oreb": 9,
+     "dreb": 20,
+     "tov": 10,
+     "pf": 16,
+     "ast": 23,
      "stl": 5,
      "blk": 1,
-     "pts_paint": 42,
-     "pts_second_chance": 11,
+     "pts_paint": 44,
+     "pts_second_chance": 13,
      "pts_fast_break": 15,
-     "pts_off_tov": 14,
-     "pts_bench": 8,
+     "pts_off_tov": 16,
+     "pts_bench": 11,
      "biggest_lead": 1,
      "lead_changes": 2
     },
     "leaders": [
      {
       "name": "Ayo Dosunmu",
-      "pts": 24,
-      "reb": 5,
-      "ast": 0,
-      "min": "25:40"
+      "pts": 26,
+      "reb": 6,
+      "ast": 2,
+      "min": "28:59"
      },
      {
       "name": "LaMelo Ball",
       "pts": 16,
-      "reb": 2,
+      "reb": 3,
       "ast": 10,
-      "min": "22:14"
+      "min": "25:19"
      },
      {
       "name": "Jonathan Kuminga",
       "pts": 11,
-      "reb": 4,
-      "ast": 1,
-      "min": "21:22"
+      "reb": 5,
+      "ast": 2,
+      "min": "24:41"
      }
     ]
    },
    "away": {
     "team": "LAL",
-    "score": 77,
+    "score": 86,
     "periods": [
      49,
      18,
-     10,
+     19,
      0
     ],
     "stats": {
-     "fgm": 27,
-     "fga": 54,
-     "fg3m": 11,
-     "fg3a": 28,
-     "ftm": 12,
-     "fta": 13,
+     "fgm": 30,
+     "fga": 60,
+     "fg3m": 12,
+     "fg3a": 29,
+     "ftm": 14,
+     "fta": 15,
      "oreb": 6,
-     "dreb": 19,
-     "tov": 10,
-     "pf": 10,
-     "ast": 14,
+     "dreb": 22,
+     "tov": 11,
+     "pf": 12,
+     "ast": 15,
      "stl": 3,
-     "blk": 2,
-     "pts_paint": 28,
-     "pts_second_chance": 9,
+     "blk": 3,
+     "pts_paint": 32,
+     "pts_second_chance": 11,
      "pts_fast_break": 10,
-     "pts_off_tov": 12,
-     "pts_bench": 9,
+     "pts_off_tov": 14,
+     "pts_bench": 11,
      "biggest_lead": 20,
      "lead_changes": 2
     },
     "leaders": [
      {
       "name": "Luka Dončić",
-      "pts": 37,
+      "pts": 39,
       "reb": 3,
-      "ast": 2,
-      "min": "23:01"
+      "ast": 3,
+      "min": "26:20"
      },
      {
       "name": "Austin Reaves",
-      "pts": 22,
-      "reb": 7,
+      "pts": 27,
+      "reb": 9,
       "ast": 2,
-      "min": "22:39"
+      "min": "25:44"
      },
      {
       "name": "Walker Kessler",
       "pts": 5,
-      "reb": 5,
+      "reb": 6,
       "ast": 4,
-      "min": "20:43"
+      "min": "23:48"
      }
     ]
    },
@@ -159,6 +159,10 @@
     {
      "t": 28.6,
      "m": -4
+    },
+    {
+     "t": 31.9,
+     "m": -8
     }
    ]
   },
