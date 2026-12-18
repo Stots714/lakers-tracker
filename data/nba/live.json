@@ -1,127 +1,131 @@
 {
- "updated": "2026-12-18T00:15:18+00:00",
+ "updated": "2026-12-18T00:25:17+00:00",
  "board_date": "2026-12-17",
  "games": [
   {
    "game_id": "0022600382",
    "tip_utc": "2026-12-18T00:00:00Z",
    "status": 2,
-   "status_text": "Q1 9:09",
+   "status_text": "Q1 4:59",
    "period": 1,
-   "clock": "9:09",
+   "clock": "4:59",
    "home": {
     "team": "PHI",
-    "score": 9,
+    "score": 21,
     "periods": [
-     9,
+     21,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 4,
-     "fga": 5,
+     "fgm": 9,
+     "fga": 13,
      "fg3m": 1,
-     "fg3a": 1,
-     "ftm": 0,
-     "fta": 0,
-     "oreb": 0,
-     "dreb": 1,
+     "fg3a": 3,
+     "ftm": 2,
+     "fta": 2,
+     "oreb": 1,
+     "dreb": 3,
      "tov": 1,
-     "pf": 3,
-     "ast": 4,
-     "stl": 2,
+     "pf": 4,
+     "ast": 7,
+     "stl": 3,
      "blk": 0,
-     "pts_paint": 4,
+     "pts_paint": 14,
      "pts_second_chance": 0,
-     "pts_fast_break": 2,
-     "pts_off_tov": 4,
+     "pts_fast_break": 8,
+     "pts_off_tov": 6,
      "pts_bench": 0,
-     "biggest_lead": 5,
+     "biggest_lead": 6,
      "lead_changes": 1
     },
     "leaders": [
      {
       "name": "VJ Edgecombe",
-      "pts": 5,
-      "reb": 0,
+      "pts": 9,
+      "reb": 1,
       "ast": 0,
-      "min": "2:48"
+      "min": "6:01"
      },
      {
       "name": "Jaylen Brown",
       "pts": 4,
       "reb": 1,
       "ast": 2,
-      "min": "2:48"
+      "min": "6:01"
      },
      {
       "name": "LeBron James",
-      "pts": 0,
-      "reb": 0,
-      "ast": 0,
-      "min": "2:48"
+      "pts": 4,
+      "reb": 1,
+      "ast": 1,
+      "min": "6:56"
      }
     ]
    },
    "away": {
     "team": "DAL",
-    "score": 4,
+    "score": 16,
     "periods": [
-     4,
+     16,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 1,
-     "fga": 5,
-     "fg3m": 0,
-     "fg3a": 1,
-     "ftm": 2,
-     "fta": 2,
-     "oreb": 2,
-     "dreb": 1,
-     "tov": 2,
-     "pf": 0,
-     "ast": 1,
+     "fgm": 5,
+     "fga": 12,
+     "fg3m": 3,
+     "fg3a": 6,
+     "ftm": 3,
+     "fta": 4,
+     "oreb": 3,
+     "dreb": 3,
+     "tov": 3,
+     "pf": 1,
+     "ast": 4,
      "stl": 0,
      "blk": 0,
-     "pts_paint": 2,
-     "pts_second_chance": 2,
+     "pts_paint": 4,
+     "pts_second_chance": 4,
      "pts_fast_break": 0,
      "pts_off_tov": 2,
-     "pts_bench": 0,
+     "pts_bench": 3,
      "biggest_lead": 2,
      "lead_changes": 1
     },
     "leaders": [
      {
-      "name": "Daniel Gafford",
-      "pts": 2,
-      "reb": 0,
-      "ast": 0,
-      "min": "2:48"
+      "name": "Cooper Flagg",
+      "pts": 5,
+      "reb": 2,
+      "ast": 2,
+      "min": "6:56"
      },
      {
-      "name": "Cooper Flagg",
-      "pts": 2,
+      "name": "Daniel Gafford",
+      "pts": 4,
       "reb": 1,
-      "ast": 1,
-      "min": "2:48"
+      "ast": 0,
+      "min": "6:01"
      },
      {
       "name": "Zaccharie Risacher",
-      "pts": 0,
-      "reb": 0,
+      "pts": 3,
+      "reb": 1,
       "ast": 0,
-      "min": "2:48"
+      "min": "6:56"
      }
     ]
    },
    "history": [
     {
      "t": 2.8,
+     "m": 5
+    },
+    {
+     "t": 7.0,
      "m": 5
     }
    ]
@@ -130,116 +134,116 @@
    "game_id": "0022600381",
    "tip_utc": "2026-12-18T00:00:00Z",
    "status": 2,
-   "status_text": "Q1 10:13",
+   "status_text": "Q1 4:58",
    "period": 1,
-   "clock": "10:13",
+   "clock": "4:58",
    "home": {
     "team": "IND",
-    "score": 2,
+    "score": 12,
     "periods": [
-     2,
+     12,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 1,
-     "fga": 2,
+     "fgm": 6,
+     "fga": 12,
      "fg3m": 0,
-     "fg3a": 1,
+     "fg3a": 2,
      "ftm": 0,
-     "fta": 0,
-     "oreb": 0,
-     "dreb": 1,
-     "tov": 1,
+     "fta": 1,
+     "oreb": 1,
+     "dreb": 3,
+     "tov": 4,
      "pf": 0,
-     "ast": 1,
-     "stl": 0,
+     "ast": 4,
+     "stl": 2,
      "blk": 0,
-     "pts_paint": 0,
+     "pts_paint": 6,
      "pts_second_chance": 0,
      "pts_fast_break": 0,
-     "pts_off_tov": 0,
-     "pts_bench": 0,
+     "pts_off_tov": 2,
+     "pts_bench": 2,
      "biggest_lead": 0,
      "lead_changes": 0
     },
     "leaders": [
      {
       "name": "Aaron Nesmith",
-      "pts": 2,
+      "pts": 4,
       "reb": 0,
       "ast": 0,
-      "min": "1:47"
+      "min": "6:41"
      },
      {
       "name": "Pascal Siakam",
-      "pts": 0,
+      "pts": 4,
       "reb": 0,
       "ast": 0,
-      "min": "1:47"
+      "min": "5:03"
      },
      {
       "name": "Ivica Zubac",
-      "pts": 0,
-      "reb": 1,
-      "ast": 0,
-      "min": "1:47"
+      "pts": 2,
+      "reb": 2,
+      "ast": 2,
+      "min": "6:41"
      }
     ]
    },
    "away": {
     "team": "POR",
-    "score": 6,
+    "score": 20,
     "periods": [
-     6,
+     20,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 3,
-     "fga": 5,
-     "fg3m": 0,
-     "fg3a": 2,
+     "fgm": 9,
+     "fga": 13,
+     "fg3m": 2,
+     "fg3a": 6,
      "ftm": 0,
      "fta": 0,
      "oreb": 0,
-     "dreb": 1,
-     "tov": 0,
-     "pf": 0,
-     "ast": 2,
-     "stl": 1,
-     "blk": 0,
-     "pts_paint": 6,
+     "dreb": 5,
+     "tov": 3,
+     "pf": 3,
+     "ast": 7,
+     "stl": 2,
+     "blk": 1,
+     "pts_paint": 14,
      "pts_second_chance": 2,
-     "pts_fast_break": 0,
-     "pts_off_tov": 2,
-     "pts_bench": 0,
-     "biggest_lead": 4,
+     "pts_fast_break": 2,
+     "pts_off_tov": 4,
+     "pts_bench": 2,
+     "biggest_lead": 10,
      "lead_changes": 0
     },
     "leaders": [
      {
+      "name": "Toumani Camara",
+      "pts": 6,
+      "reb": 2,
+      "ast": 0,
+      "min": "7:02"
+     },
+     {
       "name": "Donovan Clingan",
       "pts": 4,
-      "reb": 0,
-      "ast": 0,
-      "min": "1:47"
+      "reb": 1,
+      "ast": 2,
+      "min": "6:08"
      },
      {
-      "name": "Ja Morant",
-      "pts": 2,
-      "reb": 0,
-      "ast": 1,
-      "min": "1:47"
-     },
-     {
-      "name": "Toumani Camara",
-      "pts": 0,
-      "reb": 0,
-      "ast": 0,
-      "min": "1:47"
+      "name": "Deni Avdija",
+      "pts": 4,
+      "reb": 2,
+      "ast": 2,
+      "min": "6:08"
      }
     ]
    },
@@ -247,6 +251,10 @@
     {
      "t": 1.8,
      "m": -4
+    },
+    {
+     "t": 7.0,
+     "m": -8
     }
    ]
   },
