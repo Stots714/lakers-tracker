@@ -1,59 +1,59 @@
 {
- "updated": "2026-12-18T04:15:38+00:00",
+ "updated": "2026-12-18T04:25:17+00:00",
  "board_date": "2026-12-17",
  "games": [
   {
    "game_id": "0022600383",
    "tip_utc": "2026-12-18T02:00:00Z",
    "status": 2,
-   "status_text": "Q4 3:56",
+   "status_text": "Q4 :33.1",
    "period": 4,
-   "clock": "3:56",
+   "clock": "0:33",
    "home": {
     "team": "DEN",
-    "score": 107,
+    "score": 115,
     "periods": [
      36,
      30,
      25,
-     16
+     24
     ],
     "stats": {
-     "fgm": 41,
-     "fga": 82,
-     "fg3m": 9,
-     "fg3a": 30,
-     "ftm": 16,
-     "fta": 19,
-     "oreb": 6,
-     "dreb": 34,
-     "tov": 16,
-     "pf": 22,
-     "ast": 29,
-     "stl": 7,
+     "fgm": 43,
+     "fga": 88,
+     "fg3m": 11,
+     "fg3a": 34,
+     "ftm": 18,
+     "fta": 21,
+     "oreb": 7,
+     "dreb": 35,
+     "tov": 17,
+     "pf": 24,
+     "ast": 31,
+     "stl": 9,
      "blk": 5,
      "pts_paint": 50,
-     "pts_second_chance": 12,
+     "pts_second_chance": 15,
      "pts_fast_break": 14,
-     "pts_off_tov": 13,
-     "pts_bench": 25,
+     "pts_off_tov": 16,
+     "pts_bench": 28,
      "biggest_lead": 19,
      "lead_changes": 3
     },
     "leaders": [
      {
-      "name": "Nikola Jokić",
-      "pts": 29,
-      "reb": 9,
-      "ast": 8,
-      "min": "34:48"
-     },
-     {
       "name": "Jamal Murray",
-      "pts": 28,
+      "pts": 33,
       "reb": 5,
       "ast": 10,
-      "min": "35:03"
+      "min": "38:34"
+     },
+     {
+      "name": "Nikola Jokić",
+      "pts": 29,
+      "reb": 10,
+      "ast": 9,
+      "min": "38:19"
      },
      {
       "name": "DeMar DeRozan",
@@ -66,31 +66,31 @@
    },
    "away": {
     "team": "ATL",
-    "score": 114,
+    "score": 121,
     "periods": [
      22,
      34,
      35,
-     23
+     30
     ],
     "stats": {
-     "fgm": 40,
-     "fga": 93,
+     "fgm": 43,
+     "fga": 98,
      "fg3m": 14,
-     "fg3a": 46,
-     "ftm": 20,
-     "fta": 26,
-     "oreb": 17,
-     "dreb": 30,
-     "tov": 12,
-     "pf": 18,
-     "ast": 25,
-     "stl": 13,
-     "blk": 6,
-     "pts_paint": 52,
+     "fg3a": 47,
+     "ftm": 21,
+     "fta": 27,
+     "oreb": 18,
+     "dreb": 33,
+     "tov": 14,
+     "pf": 19,
+     "ast": 26,
+     "stl": 14,
+     "blk": 7,
+     "pts_paint": 54,
      "pts_second_chance": 23,
-     "pts_fast_break": 26,
-     "pts_off_tov": 18,
+     "pts_fast_break": 28,
+     "pts_off_tov": 20,
      "pts_bench": 31,
      "biggest_lead": 10,
      "lead_changes": 3
@@ -98,24 +98,24 @@
     "leaders": [
      {
       "name": "Nickeil Alexander-Walker",
-      "pts": 26,
-      "reb": 3,
-      "ast": 3,
-      "min": "29:21"
+      "pts": 31,
+      "reb": 4,
+      "ast": 4,
+      "min": "32:52"
      },
      {
       "name": "Kingston Flemings",
       "pts": 19,
-      "reb": 4,
+      "reb": 6,
       "ast": 3,
-      "min": "30:26"
+      "min": "33:57"
      },
      {
       "name": "Onyeka Okongwu",
       "pts": 17,
       "reb": 8,
       "ast": 2,
-      "min": "24:58"
+      "min": "28:29"
      }
     ]
    },
@@ -175,6 +175,10 @@
     {
      "t": 44.1,
      "m": -7
+    },
+    {
+     "t": 47.4,
+     "m": -6
     }
    ]
   },
