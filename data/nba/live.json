@@ -1,94 +1,94 @@
 {
- "updated": "2026-12-20T00:00:32+00:00",
+ "updated": "2026-12-20T00:10:21+00:00",
  "board_date": "2026-12-19",
  "games": [
   {
    "game_id": "0022600396",
    "tip_utc": "2026-12-19T23:00:00Z",
    "status": 2,
-   "status_text": "Q2 2:18",
+   "status_text": "Half",
    "period": 2,
-   "clock": "2:18",
+   "clock": "0:00",
    "home": {
     "team": "CHA",
-    "score": 51,
+    "score": 56,
     "periods": [
      20,
-     31,
+     36,
      0,
      0
     ],
     "stats": {
-     "fgm": 19,
-     "fga": 42,
-     "fg3m": 5,
-     "fg3a": 16,
-     "ftm": 8,
-     "fta": 8,
+     "fgm": 20,
+     "fga": 46,
+     "fg3m": 6,
+     "fg3a": 18,
+     "ftm": 10,
+     "fta": 10,
      "oreb": 2,
-     "dreb": 14,
+     "dreb": 15,
      "tov": 5,
-     "pf": 8,
-     "ast": 12,
-     "stl": 6,
-     "blk": 2,
+     "pf": 9,
+     "ast": 13,
+     "stl": 7,
+     "blk": 3,
      "pts_paint": 26,
      "pts_second_chance": 9,
-     "pts_fast_break": 2,
-     "pts_off_tov": 14,
+     "pts_fast_break": 5,
+     "pts_off_tov": 16,
      "pts_bench": 14,
-     "biggest_lead": 8,
+     "biggest_lead": 10,
      "lead_changes": 3
     },
     "leaders": [
+     {
+      "name": "Coby White",
+      "pts": 14,
+      "reb": 1,
+      "ast": 2,
+      "min": "14:01"
+     },
      {
       "name": "Naz Reid",
       "pts": 11,
       "reb": 5,
       "ast": 2,
-      "min": "15:31"
+      "min": "17:51"
      },
      {
       "name": "Brandon Miller",
       "pts": 9,
-      "reb": 0,
-      "ast": 1,
-      "min": "13:54"
-     },
-     {
-      "name": "Coby White",
-      "pts": 9,
       "reb": 1,
       "ast": 2,
-      "min": "11:49"
+      "min": "16:07"
      }
     ]
    },
    "away": {
     "team": "POR",
-    "score": 43,
+    "score": 49,
     "periods": [
      26,
-     17,
+     23,
      0,
      0
     ],
     "stats": {
-     "fgm": 17,
-     "fga": 35,
-     "fg3m": 3,
-     "fg3a": 15,
+     "fgm": 19,
+     "fga": 40,
+     "fg3m": 5,
+     "fg3a": 18,
      "ftm": 6,
      "fta": 9,
-     "oreb": 5,
-     "dreb": 14,
-     "tov": 9,
-     "pf": 8,
+     "oreb": 6,
+     "dreb": 16,
+     "tov": 11,
+     "pf": 9,
      "ast": 13,
      "stl": 4,
      "blk": 0,
      "pts_paint": 24,
-     "pts_second_chance": 7,
+     "pts_second_chance": 10,
      "pts_fast_break": 4,
      "pts_off_tov": 0,
      "pts_bench": 24,
@@ -101,20 +101,20 @@
       "pts": 15,
       "reb": 0,
       "ast": 2,
-      "min": "14:42"
+      "min": "17:02"
      },
      {
       "name": "Scoot Henderson",
       "pts": 12,
       "reb": 0,
       "ast": 1,
-      "min": "14:02"
+      "min": "15:06"
      },
      {
       "name": "Robert Williams III",
       "pts": 8,
       "reb": 6,
-      "ast": 3,
+      "ast": 2,
       "min": "9:36"
      }
     ]
@@ -143,6 +143,10 @@
     {
      "t": 21.7,
      "m": 8
+    },
+    {
+     "t": 24.0,
+     "m": 7
     }
    ]
   },
