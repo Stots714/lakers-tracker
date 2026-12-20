@@ -1,41 +1,41 @@
 {
- "updated": "2026-12-20T20:55:20+00:00",
+ "updated": "2026-12-20T21:05:22+00:00",
  "board_date": "2026-12-20",
  "games": [
   {
    "game_id": "0022600400",
    "tip_utc": "2026-12-20T20:00:00Z",
    "status": 2,
-   "status_text": "Q2 6:20",
+   "status_text": "Q2 4:00",
    "period": 2,
-   "clock": "6:20",
+   "clock": "4:00",
    "home": {
     "team": "BKN",
-    "score": 33,
+    "score": 39,
     "periods": [
      28,
-     5,
+     11,
      0,
      0
     ],
     "stats": {
-     "fgm": 14,
-     "fga": 29,
-     "fg3m": 5,
-     "fg3a": 10,
+     "fgm": 16,
+     "fga": 34,
+     "fg3m": 7,
+     "fg3a": 13,
      "ftm": 0,
      "fta": 2,
      "oreb": 4,
-     "dreb": 10,
+     "dreb": 13,
      "tov": 12,
-     "pf": 9,
-     "ast": 8,
+     "pf": 11,
+     "ast": 10,
      "stl": 5,
-     "blk": 1,
+     "blk": 2,
      "pts_paint": 16,
      "pts_second_chance": 6,
      "pts_fast_break": 2,
-     "pts_off_tov": 5,
+     "pts_off_tov": 8,
      "pts_bench": 12,
      "biggest_lead": 1,
      "lead_changes": 4
@@ -45,48 +45,48 @@
       "name": "Julius Randle",
       "pts": 10,
       "reb": 2,
-      "ast": 1,
-      "min": "13:44"
+      "ast": 2,
+      "min": "16:04"
+     },
+     {
+      "name": "Trey Murphy III",
+      "pts": 8,
+      "reb": 0,
+      "ast": 0,
+      "min": "12:51"
      },
      {
       "name": "Mikel Brown Jr.",
       "pts": 5,
-      "reb": 0,
-      "ast": 1,
-      "min": "8:58"
-     },
-     {
-      "name": "Day'Ron Sharpe",
-      "pts": 4,
-      "reb": 2,
-      "ast": 1,
-      "min": "8:56"
+      "reb": 1,
+      "ast": 2,
+      "min": "11:18"
      }
     ]
    },
    "away": {
     "team": "WAS",
-    "score": 43,
+    "score": 45,
     "periods": [
      33,
-     10,
+     12,
      0,
      0
     ],
     "stats": {
      "fgm": 15,
-     "fga": 29,
+     "fga": 33,
      "fg3m": 5,
-     "fg3a": 11,
-     "ftm": 8,
-     "fta": 10,
+     "fg3a": 12,
+     "ftm": 10,
+     "fta": 12,
      "oreb": 1,
-     "dreb": 11,
+     "dreb": 13,
      "tov": 8,
      "pf": 6,
      "ast": 11,
      "stl": 7,
-     "blk": 3,
+     "blk": 4,
      "pts_paint": 18,
      "pts_second_chance": 2,
      "pts_fast_break": 9,
@@ -98,24 +98,24 @@
     "leaders": [
      {
       "name": "Anthony Davis",
-      "pts": 15,
+      "pts": 17,
       "reb": 2,
       "ast": 1,
-      "min": "12:24"
+      "min": "14:44"
      },
      {
       "name": "Trae Young",
       "pts": 7,
       "reb": 0,
       "ast": 5,
-      "min": "13:34"
+      "min": "13:50"
      },
      {
       "name": "AJ Dybantsa",
       "pts": 6,
-      "reb": 2,
+      "reb": 3,
       "ast": 3,
-      "min": "11:05"
+      "min": "13:25"
      }
     ]
    },
@@ -139,6 +139,10 @@
     {
      "t": 17.7,
      "m": -10
+    },
+    {
+     "t": 20.0,
+     "m": -6
     }
    ]
   },
@@ -146,116 +150,116 @@
    "game_id": "0022600401",
    "tip_utc": "2026-12-20T20:30:00Z",
    "status": 2,
-   "status_text": "Q1 5:25",
+   "status_text": "Q1 1:57",
    "period": 1,
-   "clock": "5:25",
+   "clock": "1:57",
    "home": {
     "team": "TOR",
-    "score": 16,
+    "score": 26,
     "periods": [
-     16,
+     26,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 7,
-     "fga": 13,
-     "fg3m": 2,
-     "fg3a": 7,
+     "fgm": 11,
+     "fga": 20,
+     "fg3m": 4,
+     "fg3a": 12,
      "ftm": 0,
      "fta": 0,
      "oreb": 1,
-     "dreb": 4,
-     "tov": 1,
-     "pf": 3,
-     "ast": 5,
-     "stl": 3,
+     "dreb": 5,
+     "tov": 2,
+     "pf": 6,
+     "ast": 9,
+     "stl": 4,
      "blk": 0,
-     "pts_paint": 10,
+     "pts_paint": 14,
      "pts_second_chance": 2,
      "pts_fast_break": 7,
      "pts_off_tov": 4,
-     "pts_bench": 3,
+     "pts_bench": 6,
      "biggest_lead": 6,
      "lead_changes": 0
     },
     "leaders": [
      {
       "name": "Immanuel Quickley",
-      "pts": 5,
+      "pts": 8,
       "reb": 1,
       "ast": 2,
-      "min": "6:32"
+      "min": "7:44"
      },
      {
       "name": "RJ Barrett",
-      "pts": 4,
+      "pts": 6,
       "reb": 1,
       "ast": 2,
-      "min": "6:32"
+      "min": "7:44"
      },
      {
       "name": "Collin Murray-Boyles",
       "pts": 4,
       "reb": 2,
-      "ast": 1,
-      "min": "6:32"
+      "ast": 2,
+      "min": "8:39"
      }
     ]
    },
    "away": {
     "team": "HOU",
-    "score": 16,
+    "score": 25,
     "periods": [
-     16,
+     25,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 5,
-     "fga": 11,
-     "fg3m": 2,
-     "fg3a": 7,
-     "ftm": 4,
-     "fta": 5,
-     "oreb": 2,
-     "dreb": 5,
-     "tov": 3,
-     "pf": 2,
-     "ast": 4,
-     "stl": 1,
-     "blk": 0,
-     "pts_paint": 4,
+     "fgm": 7,
+     "fga": 15,
+     "fg3m": 3,
+     "fg3a": 9,
+     "ftm": 8,
+     "fta": 9,
+     "oreb": 3,
+     "dreb": 7,
+     "tov": 5,
+     "pf": 4,
+     "ast": 5,
+     "stl": 2,
+     "blk": 1,
+     "pts_paint": 6,
      "pts_second_chance": 2,
-     "pts_fast_break": 0,
-     "pts_off_tov": 2,
-     "pts_bench": 0,
+     "pts_fast_break": 2,
+     "pts_off_tov": 4,
+     "pts_bench": 2,
      "biggest_lead": 0,
      "lead_changes": 0
     },
     "leaders": [
      {
+      "name": "Kevin Durant",
+      "pts": 6,
+      "reb": 0,
+      "ast": 2,
+      "min": "9:56"
+     },
+     {
+      "name": "Fred VanVleet",
+      "pts": 6,
+      "reb": 0,
+      "ast": 0,
+      "min": "8:39"
+     },
+     {
       "name": "Jabari Smith Jr.",
       "pts": 4,
       "reb": 2,
       "ast": 1,
-      "min": "6:32"
-     },
-     {
-      "name": "Alperen Sengun",
-      "pts": 4,
-      "reb": 1,
-      "ast": 2,
-      "min": "6:32"
-     },
-     {
-      "name": "Amen Thompson",
-      "pts": 3,
-      "reb": 4,
-      "ast": 0,
-      "min": "6:32"
+      "min": "7:44"
      }
     ]
    },
@@ -267,6 +271,10 @@
     {
      "t": 6.6,
      "m": 0
+    },
+    {
+     "t": 10.1,
+     "m": 1
     }
    ]
   },
