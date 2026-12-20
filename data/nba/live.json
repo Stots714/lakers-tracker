@@ -1,59 +1,59 @@
 {
- "updated": "2026-12-20T21:45:39+00:00",
+ "updated": "2026-12-20T21:55:22+00:00",
  "board_date": "2026-12-20",
  "games": [
   {
    "game_id": "0022600400",
    "tip_utc": "2026-12-20T20:00:00Z",
    "status": 2,
-   "status_text": "Q3 3:37",
-   "period": 3,
-   "clock": "3:37",
+   "status_text": "Q4 12:00",
+   "period": 4,
+   "clock": "12:00",
    "home": {
     "team": "BKN",
-    "score": 68,
+    "score": 79,
     "periods": [
      28,
      23,
-     17,
+     28,
      0
     ],
     "stats": {
-     "fgm": 26,
-     "fga": 58,
-     "fg3m": 13,
-     "fg3a": 24,
-     "ftm": 3,
-     "fta": 6,
-     "oreb": 6,
-     "dreb": 21,
-     "tov": 13,
-     "pf": 15,
-     "ast": 17,
+     "fgm": 29,
+     "fga": 65,
+     "fg3m": 15,
+     "fg3a": 29,
+     "ftm": 6,
+     "fta": 10,
+     "oreb": 8,
+     "dreb": 22,
+     "tov": 14,
+     "pf": 18,
+     "ast": 20,
      "stl": 10,
-     "blk": 2,
-     "pts_paint": 24,
-     "pts_second_chance": 10,
+     "blk": 3,
+     "pts_paint": 26,
+     "pts_second_chance": 12,
      "pts_fast_break": 5,
      "pts_off_tov": 18,
-     "pts_bench": 14,
+     "pts_bench": 21,
      "biggest_lead": 9,
      "lead_changes": 7
     },
     "leaders": [
      {
       "name": "Trey Murphy III",
-      "pts": 17,
+      "pts": 19,
       "reb": 0,
       "ast": 2,
-      "min": "25:03"
+      "min": "26:08"
      },
      {
       "name": "Julius Randle",
-      "pts": 12,
+      "pts": 14,
       "reb": 4,
-      "ast": 4,
-      "min": "25:25"
+      "ast": 5,
+      "min": "28:12"
      },
      {
       "name": "Mikel Brown Jr.",
@@ -66,32 +66,32 @@
    },
    "away": {
     "team": "WAS",
-    "score": 63,
+    "score": 75,
     "periods": [
      33,
      16,
-     14,
+     26,
      0
     ],
     "stats": {
-     "fgm": 22,
-     "fga": 51,
-     "fg3m": 8,
-     "fg3a": 23,
-     "ftm": 11,
-     "fta": 14,
+     "fgm": 25,
+     "fga": 55,
+     "fg3m": 9,
+     "fg3a": 24,
+     "ftm": 16,
+     "fta": 20,
      "oreb": 2,
-     "dreb": 26,
+     "dreb": 27,
      "tov": 15,
-     "pf": 11,
-     "ast": 14,
-     "stl": 8,
+     "pf": 13,
+     "ast": 17,
+     "stl": 9,
      "blk": 6,
-     "pts_paint": 26,
+     "pts_paint": 30,
      "pts_second_chance": 4,
-     "pts_fast_break": 15,
-     "pts_off_tov": 12,
-     "pts_bench": 10,
+     "pts_fast_break": 17,
+     "pts_off_tov": 14,
+     "pts_bench": 17,
      "biggest_lead": 10,
      "lead_changes": 7
     },
@@ -101,21 +101,21 @@
       "pts": 23,
       "reb": 7,
       "ast": 2,
-      "min": "27:07"
+      "min": "28:13"
      },
      {
       "name": "Trae Young",
-      "pts": 13,
+      "pts": 16,
       "reb": 0,
-      "ast": 6,
-      "min": "24:42"
+      "ast": 7,
+      "min": "26:55"
      },
      {
-      "name": "Alex Sarr",
-      "pts": 8,
+      "name": "AJ Dybantsa",
+      "pts": 9,
       "reb": 7,
-      "ast": 1,
-      "min": "17:42"
+      "ast": 5,
+      "min": "27:28"
      }
     ]
    },
@@ -155,6 +155,10 @@
     {
      "t": 32.4,
      "m": 5
+    },
+    {
+     "t": 36.0,
+     "m": 4
     }
    ]
   },
@@ -162,9 +166,9 @@
    "game_id": "0022600401",
    "tip_utc": "2026-12-20T20:30:00Z",
    "status": 2,
-   "status_text": "Half",
-   "period": 2,
-   "clock": "0:00",
+   "status_text": "Q3 12:00",
+   "period": 3,
+   "clock": "12:00",
    "home": {
     "team": "TOR",
     "score": 51,
@@ -310,38 +314,38 @@
    "game_id": "0022600402",
    "tip_utc": "2026-12-20T21:00:00Z",
    "status": 2,
-   "status_text": "Q2 9:43",
+   "status_text": "Q2 5:26",
    "period": 2,
-   "clock": "9:43",
+   "clock": "5:26",
    "home": {
     "team": "MEM",
-    "score": 29,
+    "score": 38,
     "periods": [
      23,
-     6,
+     15,
      0,
      0
     ],
     "stats": {
-     "fgm": 11,
-     "fga": 26,
-     "fg3m": 3,
-     "fg3a": 9,
-     "ftm": 4,
-     "fta": 4,
+     "fgm": 13,
+     "fga": 31,
+     "fg3m": 4,
+     "fg3a": 12,
+     "ftm": 8,
+     "fta": 8,
      "oreb": 3,
-     "dreb": 13,
-     "tov": 6,
-     "pf": 6,
-     "ast": 6,
-     "stl": 0,
+     "dreb": 17,
+     "tov": 7,
+     "pf": 9,
+     "ast": 7,
+     "stl": 2,
      "blk": 2,
-     "pts_paint": 16,
+     "pts_paint": 18,
      "pts_second_chance": 4,
-     "pts_fast_break": 2,
-     "pts_off_tov": 0,
-     "pts_bench": 15,
-     "biggest_lead": 7,
+     "pts_fast_break": 5,
+     "pts_off_tov": 6,
+     "pts_bench": 24,
+     "biggest_lead": 12,
      "lead_changes": 4
     },
     "leaders": [
@@ -350,76 +354,76 @@
       "pts": 10,
       "reb": 2,
       "ast": 0,
-      "min": "5:47"
+      "min": "6:43"
+     },
+     {
+      "name": "Jerami Grant",
+      "pts": 9,
+      "reb": 2,
+      "ast": 0,
+      "min": "8:36"
      },
      {
       "name": "Zach Edey",
       "pts": 4,
       "reb": 3,
       "ast": 0,
-      "min": "8:30"
-     },
-     {
-      "name": "Cam Spencer",
-      "pts": 4,
-      "reb": 1,
-      "ast": 2,
-      "min": "10:12"
+      "min": "11:00"
      }
     ]
    },
    "away": {
     "team": "PHX",
-    "score": 24,
+    "score": 31,
     "periods": [
      22,
-     2,
+     9,
      0,
      0
     ],
     "stats": {
-     "fgm": 8,
-     "fga": 26,
-     "fg3m": 1,
-     "fg3a": 7,
-     "ftm": 7,
-     "fta": 8,
-     "oreb": 4,
-     "dreb": 8,
-     "tov": 2,
-     "pf": 6,
-     "ast": 3,
+     "fgm": 10,
+     "fga": 33,
+     "fg3m": 2,
+     "fg3a": 10,
+     "ftm": 9,
+     "fta": 11,
+     "oreb": 6,
+     "dreb": 10,
+     "tov": 4,
+     "pf": 9,
+     "ast": 5,
      "stl": 4,
      "blk": 1,
-     "pts_paint": 14,
-     "pts_second_chance": 2,
+     "pts_paint": 16,
+     "pts_second_chance": 4,
      "pts_fast_break": 4,
      "pts_off_tov": 8,
-     "pts_bench": 7,
+     "pts_bench": 12,
      "biggest_lead": 2,
      "lead_changes": 4
     },
     "leaders": [
      {
       "name": "Devin Booker",
-      "pts": 8,
-      "reb": 1,
-      "ast": 1,
-      "min": "12:00"
+      "pts": 10,
+      "reb": 2,
+      "ast": 2,
+      "min": "13:47"
      },
      {
       "name": "Miles Bridges",
       "pts": 5,
       "reb": 2,
       "ast": 0,
-      "min": "12:17"
+      "min": "14:47"
      },
      {
-      "name": "Dejounte Murray",
-      "pts": 4,
-      "reb": 0,
-      "ast": 1,
-      "min": "7:43"
+      "name": "Rasheer Fleming",
+      "pts": 5,
+      "reb": 2,
+      "ast": 0,
+      "min": "8:34"
      }
     ]
    },
@@ -439,6 +443,10 @@
     {
      "t": 14.3,
      "m": 5
+    },
+    {
+     "t": 18.6,
+     "m": 7
     }
    ]
   },
