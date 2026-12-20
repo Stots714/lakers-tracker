@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:10:26+00:00",
+ "updated": "2026-12-20T23:30:45+00:00",
  "source": "cdn.nba.com (GitHub job tools/cloud/nba_data.py)",
  "league": {
   "nba_results": "league_results.csv",
@@ -18,8 +18,8 @@
   "SAS"
  ],
  "games": 1230,
- "finals": 416,
- "read_this_run": 6,
+ "finals": 417,
+ "read_this_run": 7,
  "held_back": [],
  "steps": {
   "schedule": {
@@ -28,13 +28,13 @@
   },
   "box scores": {
    "ok": true,
-   "read": 6,
+   "read": 7,
    "held_back": 0
   },
   "injury report": {
    "ok": true,
-   "report": "Dec 20, 6:00 PM ET",
-   "changed": true
+   "report": "Dec 20, 6:15 PM ET",
+   "changed": false
   }
  }
 }
