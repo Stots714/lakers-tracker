@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-20T00:10:21+00:00",
+ "updated": "2026-12-20T00:20:29+00:00",
  "board_date": "2026-12-19",
  "games": [
   {
    "game_id": "0022600396",
    "tip_utc": "2026-12-19T23:00:00Z",
    "status": 2,
-   "status_text": "Half",
-   "period": 2,
-   "clock": "0:00",
+   "status_text": "Q3 12:00",
+   "period": 3,
+   "clock": "12:00",
    "home": {
     "team": "CHA",
     "score": 56,
@@ -153,77 +153,126 @@
   {
    "game_id": "0022600397",
    "tip_utc": "2026-12-20T00:00:00Z",
-   "status": 1,
-   "status_text": "pregame",
-   "period": 0,
-   "clock": "0:00",
+   "status": 2,
+   "status_text": "Q1 7:07",
+   "period": 1,
+   "clock": "7:07",
    "home": {
     "team": "ATL",
-    "score": 0,
+    "score": 4,
     "periods": [
-     0,
+     4,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 0,
-     "fga": 0,
+     "fgm": 2,
+     "fga": 10,
      "fg3m": 0,
-     "fg3a": 0,
+     "fg3a": 4,
      "ftm": 0,
      "fta": 0,
-     "oreb": 0,
-     "dreb": 0,
-     "tov": 0,
-     "pf": 0,
-     "ast": 0,
-     "stl": 0,
+     "oreb": 1,
+     "dreb": 4,
+     "tov": 2,
+     "pf": 1,
+     "ast": 1,
+     "stl": 1,
      "blk": 0,
-     "pts_paint": 0,
+     "pts_paint": 4,
      "pts_second_chance": 0,
      "pts_fast_break": 0,
      "pts_off_tov": 0,
      "pts_bench": 0,
-     "biggest_lead": 0,
-     "lead_changes": 0
+     "biggest_lead": 2,
+     "lead_changes": 3
     },
-    "leaders": []
+    "leaders": [
+     {
+      "name": "Dyson Daniels",
+      "pts": 2,
+      "reb": 1,
+      "ast": 0,
+      "min": "4:53"
+     },
+     {
+      "name": "Kingston Flemings",
+      "pts": 2,
+      "reb": 0,
+      "ast": 0,
+      "min": "4:53"
+     },
+     {
+      "name": "Luguentz Dort",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "4:53"
+     }
+    ]
    },
    "away": {
     "team": "ORL",
-    "score": 0,
+    "score": 9,
     "periods": [
-     0,
+     9,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 0,
-     "fga": 0,
-     "fg3m": 0,
-     "fg3a": 0,
-     "ftm": 0,
-     "fta": 0,
-     "oreb": 0,
-     "dreb": 0,
-     "tov": 0,
-     "pf": 0,
-     "ast": 0,
+     "fgm": 3,
+     "fga": 9,
+     "fg3m": 2,
+     "fg3a": 6,
+     "ftm": 1,
+     "fta": 2,
+     "oreb": 1,
+     "dreb": 6,
+     "tov": 3,
+     "pf": 3,
+     "ast": 2,
      "stl": 0,
      "blk": 0,
-     "pts_paint": 0,
+     "pts_paint": 2,
      "pts_second_chance": 0,
-     "pts_fast_break": 0,
-     "pts_off_tov": 0,
+     "pts_fast_break": 3,
+     "pts_off_tov": 2,
      "pts_bench": 0,
-     "biggest_lead": 0,
-     "lead_changes": 0
+     "biggest_lead": 5,
+     "lead_changes": 3
     },
-    "leaders": []
+    "leaders": [
+     {
+      "name": "Tristan da Silva",
+      "pts": 5,
+      "reb": 0,
+      "ast": 0,
+      "min": "4:53"
+     },
+     {
+      "name": "Desmond Bane",
+      "pts": 3,
+      "reb": 1,
+      "ast": 0,
+      "min": "4:53"
+     },
+     {
+      "name": "Jalen Suggs",
+      "pts": 1,
+      "reb": 2,
+      "ast": 2,
+      "min": "4:53"
+     }
+    ]
    },
-   "history": []
+   "history": [
+    {
+     "t": 4.9,
+     "m": -5
+    }
+   ]
   },
   {
    "game_id": "0022600398",
