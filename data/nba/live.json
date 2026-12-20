@@ -1,127 +1,131 @@
 {
- "updated": "2026-12-20T20:15:24+00:00",
+ "updated": "2026-12-20T20:25:23+00:00",
  "board_date": "2026-12-20",
  "games": [
   {
    "game_id": "0022600400",
    "tip_utc": "2026-12-20T20:00:00Z",
    "status": 2,
-   "status_text": "Q1 8:44",
+   "status_text": "Q1 4:44",
    "period": 1,
-   "clock": "8:44",
+   "clock": "4:44",
    "home": {
     "team": "BKN",
-    "score": 8,
+    "score": 15,
     "periods": [
-     8,
+     15,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 3,
-     "fga": 4,
-     "fg3m": 2,
-     "fg3a": 2,
+     "fgm": 6,
+     "fga": 9,
+     "fg3m": 3,
+     "fg3a": 4,
      "ftm": 0,
      "fta": 0,
      "oreb": 1,
-     "dreb": 2,
-     "tov": 3,
-     "pf": 0,
-     "ast": 2,
+     "dreb": 5,
+     "tov": 5,
+     "pf": 3,
+     "ast": 4,
      "stl": 0,
      "blk": 0,
-     "pts_paint": 2,
+     "pts_paint": 6,
      "pts_second_chance": 2,
      "pts_fast_break": 0,
-     "pts_off_tov": 0,
+     "pts_off_tov": 3,
      "pts_bench": 0,
-     "biggest_lead": 0,
-     "lead_changes": 0
+     "biggest_lead": 1,
+     "lead_changes": 4
     },
     "leaders": [
      {
       "name": "Julius Randle",
       "pts": 6,
       "reb": 2,
-      "ast": 0,
-      "min": "3:16"
+      "ast": 1,
+      "min": "6:35"
+     },
+     {
+      "name": "Mikel Brown Jr.",
+      "pts": 5,
+      "reb": 0,
+      "ast": 1,
+      "min": "7:15"
      },
      {
       "name": "Day'Ron Sharpe",
-      "pts": 2,
-      "reb": 1,
+      "pts": 4,
+      "reb": 2,
       "ast": 1,
-      "min": "3:16"
-     },
-     {
-      "name": "Trey Murphy III",
-      "pts": 0,
-      "reb": 0,
-      "ast": 0,
-      "min": "3:16"
+      "min": "7:15"
      }
     ]
    },
    "away": {
     "team": "WAS",
-    "score": 9,
+    "score": 16,
     "periods": [
-     9,
+     16,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 4,
-     "fga": 7,
-     "fg3m": 1,
-     "fg3a": 1,
+     "fgm": 7,
+     "fga": 14,
+     "fg3m": 2,
+     "fg3a": 4,
      "ftm": 0,
-     "fta": 0,
+     "fta": 1,
      "oreb": 0,
-     "dreb": 0,
-     "tov": 0,
-     "pf": 0,
-     "ast": 4,
+     "dreb": 2,
+     "tov": 2,
+     "pf": 2,
+     "ast": 5,
      "stl": 2,
-     "blk": 0,
-     "pts_paint": 6,
+     "blk": 1,
+     "pts_paint": 10,
      "pts_second_chance": 0,
-     "pts_fast_break": 2,
+     "pts_fast_break": 5,
      "pts_off_tov": 5,
      "pts_bench": 0,
      "biggest_lead": 5,
-     "lead_changes": 0
+     "lead_changes": 4
     },
     "leaders": [
      {
       "name": "Anthony Davis",
       "pts": 4,
+      "reb": 1,
+      "ast": 1,
+      "min": "7:15"
+     },
+     {
+      "name": "AJ Dybantsa",
+      "pts": 4,
       "reb": 0,
-      "ast": 0,
-      "min": "3:16"
+      "ast": 1,
+      "min": "7:15"
      },
      {
       "name": "Alex Sarr",
       "pts": 3,
-      "reb": 0,
+      "reb": 1,
       "ast": 0,
-      "min": "3:16"
-     },
-     {
-      "name": "AJ Dybantsa",
-      "pts": 2,
-      "reb": 0,
-      "ast": 1,
-      "min": "3:16"
+      "min": "5:34"
      }
     ]
    },
    "history": [
     {
      "t": 3.3,
+     "m": -1
+    },
+    {
+     "t": 7.3,
      "m": -1
     }
    ]
@@ -130,9 +134,9 @@
    "game_id": "0022600401",
    "tip_utc": "2026-12-20T20:30:00Z",
    "status": 1,
-   "status_text": "3:30 pm ET",
+   "status_text": "pregame",
    "period": 0,
-   "clock": "",
+   "clock": "0:00",
    "home": {
     "team": "TOR",
     "score": 0,
@@ -141,7 +145,30 @@
      0,
      0,
      0
-    ]
+    ],
+    "stats": {
+     "fgm": 0,
+     "fga": 0,
+     "fg3m": 0,
+     "fg3a": 0,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 0,
+     "tov": 0,
+     "pf": 0,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 0,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 0,
+     "lead_changes": 0
+    },
+    "leaders": []
    },
    "away": {
     "team": "HOU",
@@ -151,7 +178,30 @@
      0,
      0,
      0
-    ]
+    ],
+    "stats": {
+     "fgm": 0,
+     "fga": 0,
+     "fg3m": 0,
+     "fg3a": 0,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 0,
+     "tov": 0,
+     "pf": 0,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 0,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 0,
+     "lead_changes": 0
+    },
+    "leaders": []
    },
    "history": []
   },
