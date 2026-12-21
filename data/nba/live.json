@@ -1,97 +1,97 @@
 {
- "updated": "2026-12-21T03:55:27+00:00",
+ "updated": "2026-12-21T04:05:20+00:00",
  "board_date": "2026-12-20",
  "games": [
   {
    "game_id": "0022600409",
    "tip_utc": "2026-12-21T03:00:00Z",
    "status": 2,
-   "status_text": "Q2 6:09",
+   "status_text": "Q2 1:28",
    "period": 2,
-   "clock": "6:09",
+   "clock": "1:28",
    "home": {
     "team": "LAC",
-    "score": 47,
+    "score": 64,
     "periods": [
      35,
-     12,
+     29,
      0,
      0
     ],
     "stats": {
-     "fgm": 18,
-     "fga": 37,
-     "fg3m": 4,
-     "fg3a": 14,
-     "ftm": 7,
-     "fta": 8,
-     "oreb": 5,
-     "dreb": 11,
-     "tov": 2,
-     "pf": 5,
-     "ast": 8,
+     "fgm": 24,
+     "fga": 48,
+     "fg3m": 6,
+     "fg3a": 18,
+     "ftm": 10,
+     "fta": 12,
+     "oreb": 8,
+     "dreb": 15,
+     "tov": 4,
+     "pf": 8,
+     "ast": 10,
      "stl": 4,
      "blk": 1,
-     "pts_paint": 20,
-     "pts_second_chance": 3,
-     "pts_fast_break": 4,
+     "pts_paint": 26,
+     "pts_second_chance": 8,
+     "pts_fast_break": 6,
      "pts_off_tov": 2,
-     "pts_bench": 9,
+     "pts_bench": 11,
      "biggest_lead": 2,
      "lead_changes": 10
     },
     "leaders": [
      {
       "name": "Brandon Ingram",
-      "pts": 17,
-      "reb": 1,
+      "pts": 19,
+      "reb": 2,
       "ast": 1,
-      "min": "13:30"
+      "min": "16:14"
      },
      {
       "name": "Darius Garland",
-      "pts": 14,
-      "reb": 1,
-      "ast": 2,
-      "min": "11:08"
+      "pts": 16,
+      "reb": 3,
+      "ast": 5,
+      "min": "15:44"
      },
      {
       "name": "Kobe Sanders",
-      "pts": 5,
+      "pts": 9,
       "reb": 0,
       "ast": 0,
-      "min": "9:03"
+      "min": "13:39"
      }
     ]
    },
    "away": {
     "team": "IND",
-    "score": 50,
+    "score": 64,
     "periods": [
      38,
-     12,
+     26,
      0,
      0
     ],
     "stats": {
-     "fgm": 20,
-     "fga": 35,
-     "fg3m": 5,
-     "fg3a": 12,
-     "ftm": 5,
-     "fta": 5,
+     "fgm": 24,
+     "fga": 43,
+     "fg3m": 6,
+     "fg3a": 16,
+     "ftm": 10,
+     "fta": 11,
      "oreb": 3,
-     "dreb": 13,
+     "dreb": 15,
      "tov": 4,
-     "pf": 6,
-     "ast": 13,
-     "stl": 1,
+     "pf": 8,
+     "ast": 15,
+     "stl": 3,
      "blk": 1,
-     "pts_paint": 24,
+     "pts_paint": 30,
      "pts_second_chance": 11,
      "pts_fast_break": 0,
-     "pts_off_tov": 4,
-     "pts_bench": 19,
+     "pts_off_tov": 8,
+     "pts_bench": 30,
      "biggest_lead": 5,
      "lead_changes": 10
     },
@@ -100,22 +100,22 @@
       "name": "Andrew Nembhard",
       "pts": 11,
       "reb": 2,
-      "ast": 5,
-      "min": "11:17"
+      "ast": 6,
+      "min": "13:09"
      },
      {
       "name": "Aaron Nesmith",
       "pts": 10,
       "reb": 0,
       "ast": 0,
-      "min": "12:38"
+      "min": "13:06"
      },
      {
       "name": "Pascal Siakam",
       "pts": 8,
       "reb": 1,
       "ast": 2,
-      "min": "11:56"
+      "min": "15:34"
      }
     ]
    },
@@ -135,6 +135,10 @@
     {
      "t": 17.9,
      "m": -3
+    },
+    {
+     "t": 22.5,
+     "m": 0
     }
    ]
   },
