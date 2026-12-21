@@ -1,44 +1,44 @@
 {
- "updated": "2026-12-21T04:05:20+00:00",
+ "updated": "2026-12-21T04:15:41+00:00",
  "board_date": "2026-12-20",
  "games": [
   {
    "game_id": "0022600409",
    "tip_utc": "2026-12-21T03:00:00Z",
    "status": 2,
-   "status_text": "Q2 1:28",
+   "status_text": "Half",
    "period": 2,
-   "clock": "1:28",
+   "clock": "0:00",
    "home": {
     "team": "LAC",
-    "score": 64,
+    "score": 67,
     "periods": [
      35,
-     29,
+     32,
      0,
      0
     ],
     "stats": {
-     "fgm": 24,
-     "fga": 48,
+     "fgm": 25,
+     "fga": 51,
      "fg3m": 6,
      "fg3a": 18,
-     "ftm": 10,
-     "fta": 12,
-     "oreb": 8,
-     "dreb": 15,
+     "ftm": 11,
+     "fta": 14,
+     "oreb": 9,
+     "dreb": 17,
      "tov": 4,
      "pf": 8,
      "ast": 10,
      "stl": 4,
      "blk": 1,
-     "pts_paint": 26,
+     "pts_paint": 28,
      "pts_second_chance": 8,
      "pts_fast_break": 6,
      "pts_off_tov": 2,
      "pts_bench": 11,
      "biggest_lead": 2,
-     "lead_changes": 10
+     "lead_changes": 12
     },
     "leaders": [
      {
@@ -53,37 +53,37 @@
       "pts": 16,
       "reb": 3,
       "ast": 5,
-      "min": "15:44"
+      "min": "17:17"
      },
      {
       "name": "Kobe Sanders",
       "pts": 9,
       "reb": 0,
       "ast": 0,
-      "min": "13:39"
+      "min": "15:12"
      }
     ]
    },
    "away": {
     "team": "IND",
-    "score": 64,
+    "score": 67,
     "periods": [
      38,
-     26,
+     29,
      0,
      0
     ],
     "stats": {
-     "fgm": 24,
-     "fga": 43,
-     "fg3m": 6,
-     "fg3a": 16,
+     "fgm": 25,
+     "fga": 46,
+     "fg3m": 7,
+     "fg3a": 18,
      "ftm": 10,
      "fta": 11,
      "oreb": 3,
      "dreb": 15,
      "tov": 4,
-     "pf": 8,
+     "pf": 9,
      "ast": 15,
      "stl": 3,
      "blk": 1,
@@ -93,29 +93,29 @@
      "pts_off_tov": 8,
      "pts_bench": 30,
      "biggest_lead": 5,
-     "lead_changes": 10
+     "lead_changes": 12
     },
     "leaders": [
+     {
+      "name": "Pascal Siakam",
+      "pts": 11,
+      "reb": 1,
+      "ast": 2,
+      "min": "17:07"
+     },
      {
       "name": "Andrew Nembhard",
       "pts": 11,
       "reb": 2,
       "ast": 6,
-      "min": "13:09"
+      "min": "14:42"
      },
      {
       "name": "Aaron Nesmith",
       "pts": 10,
       "reb": 0,
       "ast": 0,
-      "min": "13:06"
-     },
-     {
-      "name": "Pascal Siakam",
-      "pts": 8,
-      "reb": 1,
-      "ast": 2,
-      "min": "15:34"
+      "min": "14:39"
      }
     ]
    },
@@ -138,6 +138,10 @@
     },
     {
      "t": 22.5,
+     "m": 0
+    },
+    {
+     "t": 24.0,
      "m": 0
     }
    ]
