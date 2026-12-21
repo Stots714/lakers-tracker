@@ -1,38 +1,38 @@
 {
- "updated": "2026-12-21T05:15:25+00:00",
+ "updated": "2026-12-21T05:25:23+00:00",
  "board_date": "2026-12-20",
  "games": [
   {
    "game_id": "0022600409",
    "tip_utc": "2026-12-21T03:00:00Z",
    "status": 2,
-   "status_text": "Q4 3:18",
+   "status_text": "Q4 1:21",
    "period": 4,
-   "clock": "3:18",
+   "clock": "1:21",
    "home": {
     "team": "LAC",
-    "score": 114,
+    "score": 116,
     "periods": [
      35,
      32,
      31,
-     16
+     18
     ],
     "stats": {
-     "fgm": 43,
-     "fga": 89,
+     "fgm": 44,
+     "fga": 92,
      "fg3m": 15,
-     "fg3a": 36,
+     "fg3a": 37,
      "ftm": 13,
      "fta": 17,
      "oreb": 12,
      "dreb": 26,
      "tov": 8,
      "pf": 14,
-     "ast": 23,
+     "ast": 24,
      "stl": 6,
-     "blk": 2,
-     "pts_paint": 46,
+     "blk": 3,
+     "pts_paint": 48,
      "pts_second_chance": 14,
      "pts_fast_break": 11,
      "pts_off_tov": 5,
@@ -46,76 +46,76 @@
       "pts": 22,
       "reb": 3,
       "ast": 2,
-      "min": "28:36"
+      "min": "30:20"
      },
      {
       "name": "Max Strus",
       "pts": 22,
       "reb": 5,
       "ast": 2,
-      "min": "32:20"
+      "min": "34:17"
      },
      {
       "name": "Brook Lopez",
       "pts": 21,
       "reb": 8,
       "ast": 1,
-      "min": "26:12"
+      "min": "28:09"
      }
     ]
    },
    "away": {
     "team": "IND",
-    "score": 119,
+    "score": 126,
     "periods": [
      38,
      29,
      38,
-     14
+     21
     ],
     "stats": {
-     "fgm": 46,
-     "fga": 90,
-     "fg3m": 14,
-     "fg3a": 34,
+     "fgm": 49,
+     "fga": 95,
+     "fg3m": 15,
+     "fg3a": 36,
      "ftm": 13,
      "fta": 15,
-     "oreb": 13,
-     "dreb": 28,
+     "oreb": 15,
+     "dreb": 30,
      "tov": 8,
      "pf": 14,
-     "ast": 29,
+     "ast": 30,
      "stl": 5,
      "blk": 4,
-     "pts_paint": 56,
-     "pts_second_chance": 24,
+     "pts_paint": 58,
+     "pts_second_chance": 27,
      "pts_fast_break": 8,
      "pts_off_tov": 18,
      "pts_bench": 51,
-     "biggest_lead": 11,
+     "biggest_lead": 12,
      "lead_changes": 12
     },
     "leaders": [
+     {
+      "name": "Pascal Siakam",
+      "pts": 22,
+      "reb": 4,
+      "ast": 3,
+      "min": "34:11"
+     },
      {
       "name": "Andrew Nembhard",
       "pts": 21,
       "reb": 5,
       "ast": 10,
-      "min": "29:49"
-     },
-     {
-      "name": "Pascal Siakam",
-      "pts": 18,
-      "reb": 3,
-      "ast": 2,
-      "min": "32:14"
+      "min": "31:46"
      },
      {
       "name": "Ivica Zubac",
       "pts": 16,
-      "reb": 11,
+      "reb": 13,
       "ast": 1,
-      "min": "26:46"
+      "min": "28:43"
      }
     ]
    },
@@ -167,6 +167,10 @@
     {
      "t": 44.7,
      "m": -5
+    },
+    {
+     "t": 46.6,
+     "m": -10
     }
    ]
   },
