@@ -1,121 +1,121 @@
 {
- "updated": "2026-12-21T04:35:39+00:00",
+ "updated": "2026-12-21T04:45:21+00:00",
  "board_date": "2026-12-20",
  "games": [
   {
    "game_id": "0022600409",
    "tip_utc": "2026-12-21T03:00:00Z",
    "status": 2,
-   "status_text": "Q3 6:41",
+   "status_text": "Q3 2:28",
    "period": 3,
-   "clock": "6:41",
+   "clock": "2:28",
    "home": {
     "team": "LAC",
-    "score": 75,
+    "score": 91,
     "periods": [
      35,
      32,
-     8,
+     24,
      0
     ],
     "stats": {
-     "fgm": 28,
-     "fga": 59,
-     "fg3m": 7,
-     "fg3a": 21,
+     "fgm": 34,
+     "fga": 67,
+     "fg3m": 11,
+     "fg3a": 26,
      "ftm": 12,
      "fta": 15,
      "oreb": 11,
-     "dreb": 17,
-     "tov": 6,
+     "dreb": 20,
+     "tov": 7,
      "pf": 9,
-     "ast": 13,
-     "stl": 4,
+     "ast": 18,
+     "stl": 5,
      "blk": 1,
-     "pts_paint": 32,
-     "pts_second_chance": 11,
+     "pts_paint": 36,
+     "pts_second_chance": 14,
      "pts_fast_break": 6,
-     "pts_off_tov": 2,
-     "pts_bench": 11,
+     "pts_off_tov": 5,
+     "pts_bench": 17,
      "biggest_lead": 2,
      "lead_changes": 12
     },
     "leaders": [
      {
       "name": "Brandon Ingram",
-      "pts": 19,
+      "pts": 22,
       "reb": 2,
       "ast": 1,
-      "min": "21:27"
+      "min": "22:39"
+     },
+     {
+      "name": "Brook Lopez",
+      "pts": 16,
+      "reb": 6,
+      "ast": 1,
+      "min": "22:01"
      },
      {
       "name": "Darius Garland",
       "pts": 16,
       "reb": 3,
-      "ast": 6,
-      "min": "22:30"
-     },
-     {
-      "name": "Brook Lopez",
-      "pts": 13,
-      "reb": 5,
-      "ast": 1,
-      "min": "19:16"
+      "ast": 9,
+      "min": "26:49"
      }
     ]
    },
    "away": {
     "team": "IND",
-    "score": 83,
+    "score": 95,
     "periods": [
      38,
      29,
-     16,
+     28,
      0
     ],
     "stats": {
-     "fgm": 32,
-     "fga": 59,
-     "fg3m": 9,
-     "fg3a": 22,
+     "fgm": 37,
+     "fga": 70,
+     "fg3m": 11,
+     "fg3a": 27,
      "ftm": 10,
      "fta": 11,
-     "oreb": 6,
-     "dreb": 18,
-     "tov": 4,
-     "pf": 10,
-     "ast": 22,
-     "stl": 3,
-     "blk": 1,
-     "pts_paint": 38,
-     "pts_second_chance": 16,
+     "oreb": 9,
+     "dreb": 19,
+     "tov": 5,
+     "pf": 13,
+     "ast": 24,
+     "stl": 4,
+     "blk": 2,
+     "pts_paint": 44,
+     "pts_second_chance": 18,
      "pts_fast_break": 0,
-     "pts_off_tov": 13,
-     "pts_bench": 30,
+     "pts_off_tov": 15,
+     "pts_bench": 39,
      "biggest_lead": 11,
      "lead_changes": 12
     },
     "leaders": [
      {
       "name": "Andrew Nembhard",
-      "pts": 14,
+      "pts": 17,
       "reb": 2,
       "ast": 10,
-      "min": "19:55"
+      "min": "21:07"
      },
      {
       "name": "Pascal Siakam",
       "pts": 13,
       "reb": 2,
       "ast": 2,
-      "min": "22:20"
+      "min": "23:32"
      },
      {
       "name": "Ivica Zubac",
       "pts": 13,
       "reb": 7,
       "ast": 1,
-      "min": "20:13"
+      "min": "21:25"
      }
     ]
    },
@@ -151,6 +151,10 @@
     {
      "t": 29.3,
      "m": -8
+    },
+    {
+     "t": 33.5,
+     "m": -4
     }
    ]
   },
