@@ -1,42 +1,42 @@
 {
- "updated": "2026-12-22T05:40:23+00:00",
+ "updated": "2026-12-22T05:50:20+00:00",
  "board_date": "2026-12-21",
  "games": [
   {
    "game_id": "0022600419",
    "tip_utc": "2026-12-22T03:30:00Z",
-   "status": 2,
-   "status_text": "Q4 3:44",
+   "status": 3,
+   "status_text": "Final",
    "period": 4,
-   "clock": "3:44",
+   "clock": "0:00",
    "home": {
     "team": "LAC",
-    "score": 80,
+    "score": 88,
     "periods": [
      20,
      26,
      16,
-     18
+     26
     ],
     "stats": {
-     "fgm": 27,
-     "fga": 81,
-     "fg3m": 9,
-     "fg3a": 36,
+     "fgm": 30,
+     "fga": 90,
+     "fg3m": 11,
+     "fg3a": 39,
      "ftm": 17,
      "fta": 23,
-     "oreb": 11,
-     "dreb": 27,
-     "tov": 18,
-     "pf": 21,
-     "ast": 17,
+     "oreb": 12,
+     "dreb": 34,
+     "tov": 19,
+     "pf": 24,
+     "ast": 20,
      "stl": 5,
-     "blk": 2,
-     "pts_paint": 30,
+     "blk": 3,
+     "pts_paint": 32,
      "pts_second_chance": 10,
-     "pts_fast_break": 5,
+     "pts_fast_break": 8,
      "pts_off_tov": 11,
-     "pts_bench": 38,
+     "pts_bench": 46,
      "biggest_lead": 0,
      "lead_changes": 0
     },
@@ -56,42 +56,42 @@
       "min": "19:50"
      },
      {
-      "name": "Yanic Konan Niederhäuser",
-      "pts": 10,
-      "reb": 6,
-      "ast": 0,
-      "min": "19:05"
+      "name": "Cam Christie",
+      "pts": 11,
+      "reb": 3,
+      "ast": 1,
+      "min": "9:20"
      }
     ]
    },
    "away": {
     "team": "DEN",
-    "score": 122,
+    "score": 126,
     "periods": [
      32,
      29,
      33,
-     28
+     32
     ],
     "stats": {
-     "fgm": 45,
-     "fga": 83,
-     "fg3m": 13,
-     "fg3a": 35,
-     "ftm": 19,
-     "fta": 22,
+     "fgm": 46,
+     "fga": 89,
+     "fg3m": 14,
+     "fg3a": 36,
+     "ftm": 20,
+     "fta": 26,
      "oreb": 7,
-     "dreb": 41,
-     "tov": 10,
+     "dreb": 46,
+     "tov": 11,
      "pf": 21,
-     "ast": 36,
+     "ast": 37,
      "stl": 13,
      "blk": 7,
      "pts_paint": 58,
      "pts_second_chance": 10,
      "pts_fast_break": 24,
-     "pts_off_tov": 24,
-     "pts_bench": 55,
+     "pts_off_tov": 25,
+     "pts_bench": 59,
      "biggest_lead": 46,
      "lead_changes": 0
     },
@@ -167,6 +167,10 @@
     {
      "t": 44.3,
      "m": -42
+    },
+    {
+     "t": 48.0,
+     "m": -38
     }
    ]
   },
