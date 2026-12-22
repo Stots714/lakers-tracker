@@ -1,42 +1,42 @@
 {
- "updated": "2026-12-22T05:15:24+00:00",
+ "updated": "2026-12-22T05:25:24+00:00",
  "board_date": "2026-12-21",
  "games": [
   {
    "game_id": "0022600419",
    "tip_utc": "2026-12-22T03:30:00Z",
    "status": 2,
-   "status_text": "Q3 :51.8",
-   "period": 3,
-   "clock": "0:52",
+   "status_text": "Q4 9:58",
+   "period": 4,
+   "clock": "9:58",
    "home": {
     "team": "LAC",
-    "score": 56,
+    "score": 64,
     "periods": [
      20,
      26,
-     10,
-     0
+     16,
+     2
     ],
     "stats": {
-     "fgm": 19,
-     "fga": 66,
+     "fgm": 21,
+     "fga": 69,
      "fg3m": 8,
      "fg3a": 32,
-     "ftm": 10,
-     "fta": 14,
+     "ftm": 14,
+     "fta": 19,
      "oreb": 10,
-     "dreb": 21,
-     "tov": 14,
-     "pf": 16,
-     "ast": 12,
+     "dreb": 24,
+     "tov": 17,
+     "pf": 17,
+     "ast": 13,
      "stl": 5,
      "blk": 2,
-     "pts_paint": 22,
+     "pts_paint": 24,
      "pts_second_chance": 10,
-     "pts_fast_break": 0,
+     "pts_fast_break": 3,
      "pts_off_tov": 6,
-     "pts_bench": 19,
+     "pts_bench": 25,
      "biggest_lead": 0,
      "lead_changes": 0
     },
@@ -58,41 +58,41 @@
      {
       "name": "Yanic Konan Niederhäuser",
       "pts": 10,
-      "reb": 5,
+      "reb": 6,
       "ast": 0,
-      "min": "13:18"
+      "min": "16:12"
      }
     ]
    },
    "away": {
     "team": "DEN",
-    "score": 92,
+    "score": 103,
     "periods": [
      32,
      29,
-     31,
-     0
+     33,
+     9
     ],
     "stats": {
-     "fgm": 35,
-     "fga": 65,
-     "fg3m": 10,
-     "fg3a": 28,
-     "ftm": 12,
-     "fta": 15,
-     "oreb": 6,
-     "dreb": 35,
+     "fgm": 39,
+     "fga": 74,
+     "fg3m": 11,
+     "fg3a": 30,
+     "ftm": 14,
+     "fta": 17,
+     "oreb": 7,
+     "dreb": 36,
      "tov": 8,
-     "pf": 14,
-     "ast": 28,
-     "stl": 9,
+     "pf": 16,
+     "ast": 31,
+     "stl": 12,
      "blk": 7,
-     "pts_paint": 44,
+     "pts_paint": 50,
      "pts_second_chance": 10,
-     "pts_fast_break": 18,
-     "pts_off_tov": 18,
-     "pts_bench": 25,
-     "biggest_lead": 36,
+     "pts_fast_break": 22,
+     "pts_off_tov": 22,
+     "pts_bench": 36,
+     "biggest_lead": 39,
      "lead_changes": 0
     },
     "leaders": [
@@ -113,9 +113,9 @@
      {
       "name": "Nikola Jokić",
       "pts": 13,
-      "reb": 8,
+      "reb": 9,
       "ast": 12,
-      "min": "28:14"
+      "min": "29:06"
      }
     ]
    },
@@ -155,6 +155,10 @@
     {
      "t": 35.1,
      "m": -36
+    },
+    {
+     "t": 38.0,
+     "m": -39
     }
    ]
   },
@@ -162,94 +166,94 @@
    "game_id": "0022600418",
    "tip_utc": "2026-12-22T03:00:00Z",
    "status": 2,
-   "status_text": "Q4 3:29",
+   "status_text": "END Q4",
    "period": 4,
-   "clock": "3:29",
+   "clock": "0:00",
    "home": {
     "team": "LAL",
-    "score": 102,
+    "score": 109,
     "periods": [
      32,
      23,
      29,
-     18
+     25
     ],
     "stats": {
-     "fgm": 38,
-     "fga": 78,
+     "fgm": 41,
+     "fga": 85,
      "fg3m": 11,
-     "fg3a": 36,
-     "ftm": 15,
-     "fta": 22,
-     "oreb": 12,
-     "dreb": 30,
-     "tov": 13,
-     "pf": 18,
-     "ast": 22,
+     "fg3a": 39,
+     "ftm": 16,
+     "fta": 24,
+     "oreb": 14,
+     "dreb": 33,
+     "tov": 16,
+     "pf": 20,
+     "ast": 23,
      "stl": 5,
-     "blk": 5,
-     "pts_paint": 48,
-     "pts_second_chance": 17,
-     "pts_fast_break": 6,
+     "blk": 6,
+     "pts_paint": 54,
+     "pts_second_chance": 19,
+     "pts_fast_break": 9,
      "pts_off_tov": 10,
      "pts_bench": 25,
      "biggest_lead": 16,
-     "lead_changes": 7
+     "lead_changes": 8
     },
     "leaders": [
      {
       "name": "Luka Dončić",
-      "pts": 34,
-      "reb": 3,
+      "pts": 39,
+      "reb": 6,
       "ast": 7,
-      "min": "32:51"
+      "min": "36:22"
      },
      {
       "name": "Walker Kessler",
       "pts": 17,
-      "reb": 18,
-      "ast": 2,
-      "min": "30:42"
+      "reb": 20,
+      "ast": 3,
+      "min": "34:13"
      },
      {
       "name": "Austin Reaves",
-      "pts": 14,
+      "pts": 16,
       "reb": 2,
       "ast": 6,
-      "min": "33:49"
+      "min": "37:20"
      }
     ]
    },
    "away": {
     "team": "IND",
-    "score": 103,
+    "score": 108,
     "periods": [
      20,
      35,
      26,
-     22
+     27
     ],
     "stats": {
-     "fgm": 37,
-     "fga": 79,
-     "fg3m": 14,
-     "fg3a": 34,
-     "ftm": 15,
-     "fta": 21,
-     "oreb": 8,
-     "dreb": 28,
+     "fgm": 38,
+     "fga": 85,
+     "fg3m": 15,
+     "fg3a": 38,
+     "ftm": 17,
+     "fta": 23,
+     "oreb": 9,
+     "dreb": 29,
      "tov": 12,
-     "pf": 18,
-     "ast": 27,
+     "pf": 20,
+     "ast": 28,
      "stl": 8,
      "blk": 5,
      "pts_paint": 42,
-     "pts_second_chance": 10,
+     "pts_second_chance": 12,
      "pts_fast_break": 13,
      "pts_off_tov": 16,
-     "pts_bench": 35,
+     "pts_bench": 37,
      "biggest_lead": 6,
-     "lead_changes": 7
+     "lead_changes": 8
     },
     "leaders": [
      {
@@ -257,21 +261,21 @@
       "pts": 23,
       "reb": 4,
       "ast": 5,
-      "min": "29:49"
+      "min": "33:20"
      },
      {
       "name": "Pascal Siakam",
       "pts": 22,
-      "reb": 4,
-      "ast": 2,
-      "min": "32:15"
-     },
-     {
-      "name": "Obi Toppin",
-      "pts": 12,
       "reb": 5,
       "ast": 2,
-      "min": "17:19"
+      "min": "35:46"
+     },
+     {
+      "name": "Andrew Nembhard",
+      "pts": 12,
+      "reb": 2,
+      "ast": 9,
+      "min": "36:42"
      }
     ]
    },
@@ -327,6 +331,10 @@
     {
      "t": 44.5,
      "m": -1
+    },
+    {
+     "t": 48.0,
+     "m": 1
     }
    ]
   },
