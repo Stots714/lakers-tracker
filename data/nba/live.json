@@ -1,46 +1,53 @@
 {
- "updated": "2026-12-22T04:15:22+00:00",
+ "updated": "2026-12-22T04:25:25+00:00",
  "board_date": "2026-12-21",
  "games": [
   {
    "game_id": "0022600419",
    "tip_utc": "2026-12-22T03:30:00Z",
    "status": 2,
-   "status_text": "Q2 7:09",
+   "status_text": "Q2 4:20",
    "period": 2,
-   "clock": "7:09",
+   "clock": "4:20",
    "home": {
     "team": "LAC",
-    "score": 28,
+    "score": 36,
     "periods": [
      20,
-     8,
+     16,
      0,
      0
     ],
     "stats": {
-     "fgm": 11,
-     "fga": 35,
-     "fg3m": 5,
-     "fg3a": 18,
-     "ftm": 1,
-     "fta": 2,
+     "fgm": 13,
+     "fga": 42,
+     "fg3m": 7,
+     "fg3a": 22,
+     "ftm": 3,
+     "fta": 4,
      "oreb": 8,
-     "dreb": 12,
-     "tov": 5,
+     "dreb": 15,
+     "tov": 7,
      "pf": 6,
-     "ast": 9,
-     "stl": 2,
+     "ast": 11,
+     "stl": 3,
      "blk": 1,
      "pts_paint": 12,
-     "pts_second_chance": 3,
+     "pts_second_chance": 6,
      "pts_fast_break": 0,
-     "pts_off_tov": 4,
+     "pts_off_tov": 5,
      "pts_bench": 16,
      "biggest_lead": 0,
      "lead_changes": 0
     },
     "leaders": [
+     {
+      "name": "Brook Lopez",
+      "pts": 9,
+      "reb": 0,
+      "ast": 1,
+      "min": "10:21"
+     },
      {
       "name": "Yanic Konan Niederhäuser",
       "pts": 9,
@@ -51,71 +58,64 @@
      {
       "name": "Aaron Gordon",
       "pts": 6,
-      "reb": 2,
-      "ast": 0,
-      "min": "9:32"
-     },
-     {
-      "name": "Brandon Ingram",
-      "pts": 3,
-      "reb": 2,
-      "ast": 0,
-      "min": "8:16"
+      "reb": 3,
+      "ast": 1,
+      "min": "12:21"
      }
     ]
    },
    "away": {
     "team": "DEN",
-    "score": 40,
+    "score": 47,
     "periods": [
      32,
-     8,
+     15,
      0,
      0
     ],
     "stats": {
-     "fgm": 16,
-     "fga": 33,
-     "fg3m": 5,
-     "fg3a": 13,
-     "ftm": 3,
-     "fta": 4,
+     "fgm": 18,
+     "fga": 38,
+     "fg3m": 7,
+     "fg3a": 18,
+     "ftm": 4,
+     "fta": 5,
      "oreb": 3,
-     "dreb": 16,
-     "tov": 4,
-     "pf": 3,
-     "ast": 11,
-     "stl": 4,
-     "blk": 4,
+     "dreb": 19,
+     "tov": 5,
+     "pf": 6,
+     "ast": 13,
+     "stl": 5,
+     "blk": 6,
      "pts_paint": 20,
-     "pts_second_chance": 4,
-     "pts_fast_break": 5,
-     "pts_off_tov": 3,
-     "pts_bench": 14,
-     "biggest_lead": 15,
+     "pts_second_chance": 5,
+     "pts_fast_break": 11,
+     "pts_off_tov": 7,
+     "pts_bench": 15,
+     "biggest_lead": 19,
      "lead_changes": 0
     },
     "leaders": [
      {
       "name": "Rui Hachimura",
-      "pts": 13,
+      "pts": 16,
       "reb": 2,
       "ast": 0,
-      "min": "9:32"
+      "min": "12:21"
+     },
+     {
+      "name": "Jamal Murray",
+      "pts": 7,
+      "reb": 2,
+      "ast": 3,
+      "min": "13:19"
      },
      {
       "name": "DeMar DeRozan",
       "pts": 6,
-      "reb": 2,
+      "reb": 3,
       "ast": 1,
-      "min": "8:35"
-     },
-     {
-      "name": "Nikola Jokić",
-      "pts": 5,
-      "reb": 1,
-      "ast": 5,
-      "min": "12:00"
+      "min": "10:38"
      }
     ]
    },
@@ -135,6 +135,10 @@
     {
      "t": 16.9,
      "m": -12
+    },
+    {
+     "t": 19.7,
+     "m": -11
     }
    ]
   },
