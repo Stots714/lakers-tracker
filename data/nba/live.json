@@ -1,41 +1,41 @@
 {
- "updated": "2026-12-22T04:25:25+00:00",
+ "updated": "2026-12-22T04:35:21+00:00",
  "board_date": "2026-12-21",
  "games": [
   {
    "game_id": "0022600419",
    "tip_utc": "2026-12-22T03:30:00Z",
    "status": 2,
-   "status_text": "Q2 4:20",
+   "status_text": "Half",
    "period": 2,
-   "clock": "4:20",
+   "clock": "0:00",
    "home": {
     "team": "LAC",
-    "score": 36,
+    "score": 46,
     "periods": [
      20,
-     16,
+     26,
      0,
      0
     ],
     "stats": {
-     "fgm": 13,
-     "fga": 42,
-     "fg3m": 7,
-     "fg3a": 22,
-     "ftm": 3,
-     "fta": 4,
-     "oreb": 8,
-     "dreb": 15,
-     "tov": 7,
-     "pf": 6,
-     "ast": 11,
-     "stl": 3,
+     "fgm": 16,
+     "fga": 49,
+     "fg3m": 8,
+     "fg3a": 24,
+     "ftm": 6,
+     "fta": 7,
+     "oreb": 9,
+     "dreb": 16,
+     "tov": 8,
+     "pf": 10,
+     "ast": 12,
+     "stl": 4,
      "blk": 1,
-     "pts_paint": 12,
-     "pts_second_chance": 6,
+     "pts_paint": 16,
+     "pts_second_chance": 8,
      "pts_fast_break": 0,
-     "pts_off_tov": 5,
+     "pts_off_tov": 6,
      "pts_bench": 16,
      "biggest_lead": 0,
      "lead_changes": 0
@@ -43,54 +43,54 @@
     "leaders": [
      {
       "name": "Brook Lopez",
-      "pts": 9,
+      "pts": 12,
       "reb": 0,
       "ast": 1,
-      "min": "10:21"
+      "min": "13:42"
+     },
+     {
+      "name": "Aaron Gordon",
+      "pts": 10,
+      "reb": 5,
+      "ast": 1,
+      "min": "16:41"
      },
      {
       "name": "Yanic Konan Niederhäuser",
       "pts": 9,
       "reb": 4,
       "ast": 0,
-      "min": "7:19"
-     },
-     {
-      "name": "Aaron Gordon",
-      "pts": 6,
-      "reb": 3,
-      "ast": 1,
-      "min": "12:21"
+      "min": "8:18"
      }
     ]
    },
    "away": {
     "team": "DEN",
-    "score": 47,
+    "score": 61,
     "periods": [
      32,
-     15,
+     29,
      0,
      0
     ],
     "stats": {
-     "fgm": 18,
-     "fga": 38,
-     "fg3m": 7,
-     "fg3a": 18,
-     "ftm": 4,
-     "fta": 5,
+     "fgm": 22,
+     "fga": 43,
+     "fg3m": 9,
+     "fg3a": 21,
+     "ftm": 8,
+     "fta": 9,
      "oreb": 3,
-     "dreb": 19,
-     "tov": 5,
-     "pf": 6,
-     "ast": 13,
-     "stl": 5,
+     "dreb": 22,
+     "tov": 6,
+     "pf": 7,
+     "ast": 17,
+     "stl": 6,
      "blk": 6,
-     "pts_paint": 20,
+     "pts_paint": 24,
      "pts_second_chance": 5,
      "pts_fast_break": 11,
-     "pts_off_tov": 7,
+     "pts_off_tov": 9,
      "pts_bench": 15,
      "biggest_lead": 19,
      "lead_changes": 0
@@ -98,24 +98,24 @@
     "leaders": [
      {
       "name": "Rui Hachimura",
-      "pts": 16,
+      "pts": 21,
       "reb": 2,
       "ast": 0,
-      "min": "12:21"
+      "min": "15:42"
+     },
+     {
+      "name": "Nikola Jokić",
+      "pts": 9,
+      "reb": 2,
+      "ast": 6,
+      "min": "17:06"
      },
      {
       "name": "Jamal Murray",
-      "pts": 7,
+      "pts": 9,
       "reb": 2,
-      "ast": 3,
-      "min": "13:19"
-     },
-     {
-      "name": "DeMar DeRozan",
-      "pts": 6,
-      "reb": 3,
-      "ast": 1,
-      "min": "10:38"
+      "ast": 5,
+      "min": "17:39"
      }
     ]
    },
@@ -139,6 +139,10 @@
     {
      "t": 19.7,
      "m": -11
+    },
+    {
+     "t": 24.0,
+     "m": -15
     }
    ]
   },
@@ -146,116 +150,116 @@
    "game_id": "0022600418",
    "tip_utc": "2026-12-22T03:00:00Z",
    "status": 2,
-   "status_text": "Half",
-   "period": 2,
-   "clock": "0:00",
+   "status_text": "Q3 6:36",
+   "period": 3,
+   "clock": "6:36",
    "home": {
     "team": "LAL",
-    "score": 55,
+    "score": 68,
     "periods": [
      32,
      23,
-     0,
+     13,
      0
     ],
     "stats": {
-     "fgm": 19,
-     "fga": 38,
-     "fg3m": 9,
-     "fg3a": 24,
-     "ftm": 8,
-     "fta": 14,
-     "oreb": 6,
-     "dreb": 16,
+     "fgm": 24,
+     "fga": 48,
+     "fg3m": 10,
+     "fg3a": 28,
+     "ftm": 10,
+     "fta": 16,
+     "oreb": 7,
+     "dreb": 20,
      "tov": 9,
-     "pf": 10,
-     "ast": 11,
+     "pf": 12,
+     "ast": 13,
      "stl": 3,
      "blk": 4,
-     "pts_paint": 18,
-     "pts_second_chance": 4,
+     "pts_paint": 24,
+     "pts_second_chance": 6,
      "pts_fast_break": 0,
      "pts_off_tov": 7,
      "pts_bench": 12,
      "biggest_lead": 16,
-     "lead_changes": 3
+     "lead_changes": 4
     },
     "leaders": [
      {
       "name": "Luka Dončić",
-      "pts": 23,
+      "pts": 30,
       "reb": 1,
-      "ast": 2,
-      "min": "18:49"
-     },
-     {
-      "name": "Collin Sexton",
-      "pts": 8,
-      "reb": 1,
-      "ast": 0,
-      "min": "5:45"
+      "ast": 3,
+      "min": "24:13"
      },
      {
       "name": "Walker Kessler",
-      "pts": 6,
-      "reb": 9,
+      "pts": 10,
+      "reb": 13,
       "ast": 1,
-      "min": "18:06"
+      "min": "23:30"
+     },
+     {
+      "name": "Austin Reaves",
+      "pts": 8,
+      "reb": 1,
+      "ast": 5,
+      "min": "23:30"
      }
     ]
    },
    "away": {
     "team": "IND",
-    "score": 55,
+    "score": 66,
     "periods": [
      20,
      35,
-     0,
+     11,
      0
     ],
     "stats": {
-     "fgm": 19,
-     "fga": 43,
-     "fg3m": 7,
-     "fg3a": 20,
+     "fgm": 24,
+     "fga": 53,
+     "fg3m": 8,
+     "fg3a": 24,
      "ftm": 10,
      "fta": 11,
      "oreb": 5,
-     "dreb": 15,
-     "tov": 7,
-     "pf": 11,
-     "ast": 14,
+     "dreb": 19,
+     "tov": 8,
+     "pf": 13,
+     "ast": 18,
      "stl": 4,
      "blk": 1,
-     "pts_paint": 22,
+     "pts_paint": 30,
      "pts_second_chance": 8,
      "pts_fast_break": 9,
      "pts_off_tov": 11,
      "pts_bench": 13,
      "biggest_lead": 2,
-     "lead_changes": 3
+     "lead_changes": 4
     },
     "leaders": [
      {
       "name": "Pascal Siakam",
-      "pts": 14,
-      "reb": 1,
+      "pts": 16,
+      "reb": 2,
       "ast": 1,
-      "min": "16:48"
+      "min": "22:12"
      },
      {
       "name": "Aaron Nesmith",
       "pts": 14,
       "reb": 4,
-      "ast": 3,
-      "min": "15:32"
+      "ast": 4,
+      "min": "20:56"
      },
      {
       "name": "Andrew Nembhard",
-      "pts": 7,
+      "pts": 9,
       "reb": 2,
-      "ast": 5,
-      "min": "19:18"
+      "ast": 7,
+      "min": "24:42"
      }
     ]
    },
@@ -291,6 +295,10 @@
     {
      "t": 24.0,
      "m": 0
+    },
+    {
+     "t": 29.4,
+     "m": 2
     }
    ]
   },
