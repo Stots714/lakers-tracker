@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-22T05:25:24+00:00",
+ "updated": "2026-12-22T05:30:28+00:00",
  "board_date": "2026-12-21",
  "games": [
   {
    "game_id": "0022600419",
    "tip_utc": "2026-12-22T03:30:00Z",
    "status": 2,
-   "status_text": "Q4 9:58",
+   "status_text": "Q4 8:24",
    "period": 4,
-   "clock": "9:58",
+   "clock": "8:24",
    "home": {
     "team": "LAC",
     "score": 64,
@@ -20,15 +20,15 @@
     ],
     "stats": {
      "fgm": 21,
-     "fga": 69,
+     "fga": 73,
      "fg3m": 8,
-     "fg3a": 32,
+     "fg3a": 34,
      "ftm": 14,
      "fta": 19,
-     "oreb": 10,
-     "dreb": 24,
+     "oreb": 11,
+     "dreb": 25,
      "tov": 17,
-     "pf": 17,
+     "pf": 19,
      "ast": 13,
      "stl": 5,
      "blk": 2,
@@ -66,33 +66,33 @@
    },
    "away": {
     "team": "DEN",
-    "score": 103,
+    "score": 107,
     "periods": [
      32,
      29,
      33,
-     9
+     13
     ],
     "stats": {
-     "fgm": 39,
-     "fga": 74,
+     "fgm": 40,
+     "fga": 76,
      "fg3m": 11,
-     "fg3a": 30,
-     "ftm": 14,
-     "fta": 17,
+     "fg3a": 31,
+     "ftm": 16,
+     "fta": 19,
      "oreb": 7,
-     "dreb": 36,
+     "dreb": 39,
      "tov": 8,
-     "pf": 16,
-     "ast": 31,
+     "pf": 18,
+     "ast": 32,
      "stl": 12,
      "blk": 7,
-     "pts_paint": 50,
+     "pts_paint": 52,
      "pts_second_chance": 10,
      "pts_fast_break": 22,
      "pts_off_tov": 22,
-     "pts_bench": 36,
-     "biggest_lead": 39,
+     "pts_bench": 40,
+     "biggest_lead": 43,
      "lead_changes": 0
     },
     "leaders": [
@@ -113,7 +113,7 @@
      {
       "name": "Nikola Jokić",
       "pts": 13,
-      "reb": 9,
+      "reb": 8,
       "ast": 12,
       "min": "29:06"
      }
@@ -159,14 +159,18 @@
     {
      "t": 38.0,
      "m": -39
+    },
+    {
+     "t": 39.6,
+     "m": -43
     }
    ]
   },
   {
    "game_id": "0022600418",
    "tip_utc": "2026-12-22T03:00:00Z",
-   "status": 2,
-   "status_text": "END Q4",
+   "status": 3,
+   "status_text": "Final",
    "period": 4,
    "clock": "0:00",
    "home": {
