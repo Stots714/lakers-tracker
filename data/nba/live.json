@@ -1,41 +1,41 @@
 {
- "updated": "2026-12-23T05:25:21+00:00",
+ "updated": "2026-12-23T05:35:25+00:00",
  "board_date": "2026-12-22",
  "games": [
   {
    "game_id": "0022600422",
    "tip_utc": "2026-12-23T03:30:00Z",
    "status": 2,
-   "status_text": "Q3 2:01",
-   "period": 3,
-   "clock": "2:01",
+   "status_text": "Q4 11:34",
+   "period": 4,
+   "clock": "11:34",
    "home": {
     "team": "GSW",
-    "score": 86,
+    "score": 90,
     "periods": [
      32,
      26,
-     28,
+     32,
      0
     ],
     "stats": {
-     "fgm": 32,
-     "fga": 71,
+     "fgm": 34,
+     "fga": 78,
      "fg3m": 9,
-     "fg3a": 27,
+     "fg3a": 29,
      "ftm": 13,
      "fta": 16,
-     "oreb": 14,
-     "dreb": 14,
-     "tov": 9,
-     "pf": 13,
-     "ast": 23,
-     "stl": 11,
+     "oreb": 15,
+     "dreb": 15,
+     "tov": 10,
+     "pf": 14,
+     "ast": 24,
+     "stl": 12,
      "blk": 3,
-     "pts_paint": 40,
-     "pts_second_chance": 26,
+     "pts_paint": 44,
+     "pts_second_chance": 28,
      "pts_fast_break": 7,
-     "pts_off_tov": 18,
+     "pts_off_tov": 20,
      "pts_bench": 30,
      "biggest_lead": 4,
      "lead_changes": 7
@@ -46,52 +46,52 @@
       "pts": 17,
       "reb": 2,
       "ast": 9,
-      "min": "22:36"
+      "min": "22:57"
      },
      {
       "name": "Gui Santos",
       "pts": 15,
-      "reb": 1,
-      "ast": 0,
-      "min": "16:13"
+      "reb": 3,
+      "ast": 1,
+      "min": "18:14"
      },
      {
-      "name": "Will Richard",
+      "name": "Yaxel Lendeborg",
       "pts": 13,
       "reb": 2,
-      "ast": 0,
-      "min": "15:44"
+      "ast": 4,
+      "min": "24:56"
      }
     ]
    },
    "away": {
     "team": "DAL",
-    "score": 98,
+    "score": 103,
     "periods": [
      34,
      32,
-     32,
+     37,
      0
     ],
     "stats": {
-     "fgm": 35,
-     "fga": 63,
-     "fg3m": 16,
-     "fg3a": 34,
-     "ftm": 12,
-     "fta": 17,
-     "oreb": 14,
-     "dreb": 22,
-     "tov": 14,
+     "fgm": 36,
+     "fga": 65,
+     "fg3m": 17,
+     "fg3a": 35,
+     "ftm": 14,
+     "fta": 19,
+     "oreb": 13,
+     "dreb": 25,
+     "tov": 16,
      "pf": 9,
-     "ast": 23,
+     "ast": 24,
      "stl": 6,
-     "blk": 6,
+     "blk": 7,
      "pts_paint": 36,
      "pts_second_chance": 19,
      "pts_fast_break": 12,
      "pts_off_tov": 9,
-     "pts_bench": 24,
+     "pts_bench": 27,
      "biggest_lead": 16,
      "lead_changes": 7
     },
@@ -99,23 +99,23 @@
      {
       "name": "Cooper Flagg",
       "pts": 23,
-      "reb": 6,
-      "ast": 4,
-      "min": "29:44"
+      "reb": 7,
+      "ast": 5,
+      "min": "31:45"
      },
      {
       "name": "Caleb Martin",
       "pts": 16,
-      "reb": 2,
+      "reb": 1,
       "ast": 4,
       "min": "20:19"
      },
      {
-      "name": "Zaccharie Risacher",
-      "pts": 14,
-      "reb": 2,
-      "ast": 1,
-      "min": "21:19"
+      "name": "Max Christie",
+      "pts": 15,
+      "reb": 1,
+      "ast": 2,
+      "min": "18:25"
      }
     ]
    },
@@ -159,6 +159,10 @@
     {
      "t": 34.0,
      "m": -12
+    },
+    {
+     "t": 36.4,
+     "m": -13
     }
    ]
   },
