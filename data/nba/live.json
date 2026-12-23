@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-23T02:35:24+00:00",
+ "updated": "2026-12-23T02:45:27+00:00",
  "board_date": "2026-12-22",
  "games": [
   {
    "game_id": "0022600420",
    "tip_utc": "2026-12-23T00:00:00Z",
-   "status": 2,
-   "status_text": "Q4 :50.6",
+   "status": 3,
+   "status_text": "Final",
    "period": 4,
-   "clock": "0:51",
+   "clock": "0:00",
    "home": {
     "team": "WAS",
-    "score": 105,
+    "score": 109,
     "periods": [
      29,
      25,
      24,
-     27
+     31
     ],
     "stats": {
      "fgm": 41,
      "fga": 77,
      "fg3m": 10,
      "fg3a": 26,
-     "ftm": 13,
-     "fta": 19,
+     "ftm": 17,
+     "fta": 24,
      "oreb": 7,
-     "dreb": 38,
+     "dreb": 39,
      "tov": 18,
      "pf": 23,
      "ast": 23,
@@ -35,60 +35,60 @@
      "pts_paint": 56,
      "pts_second_chance": 6,
      "pts_fast_break": 14,
-     "pts_off_tov": 15,
-     "pts_bench": 23,
+     "pts_off_tov": 16,
+     "pts_bench": 24,
      "biggest_lead": 16,
      "lead_changes": 4
     },
     "leaders": [
      {
+      "name": "Kyshawn George",
+      "pts": 23,
+      "reb": 5,
+      "ast": 3,
+      "min": "36:42"
+     },
+     {
       "name": "AJ Dybantsa",
       "pts": 23,
       "reb": 6,
       "ast": 5,
-      "min": "34:34"
-     },
-     {
-      "name": "Kyshawn George",
-      "pts": 21,
-      "reb": 5,
-      "ast": 3,
-      "min": "35:51"
+      "min": "35:25"
      },
      {
       "name": "Anthony Davis",
       "pts": 15,
       "reb": 16,
       "ast": 1,
-      "min": "32:18"
+      "min": "33:09"
      }
     ]
    },
    "away": {
     "team": "TOR",
-    "score": 97,
+    "score": 102,
     "periods": [
      21,
      35,
      27,
-     14
+     19
     ],
     "stats": {
-     "fgm": 32,
-     "fga": 88,
-     "fg3m": 10,
-     "fg3a": 32,
+     "fgm": 34,
+     "fga": 92,
+     "fg3m": 11,
+     "fg3a": 33,
      "ftm": 23,
      "fta": 24,
-     "oreb": 14,
+     "oreb": 15,
      "dreb": 28,
      "tov": 12,
-     "pf": 18,
-     "ast": 18,
+     "pf": 20,
+     "ast": 19,
      "stl": 10,
      "blk": 4,
-     "pts_paint": 36,
-     "pts_second_chance": 15,
+     "pts_paint": 38,
+     "pts_second_chance": 17,
      "pts_fast_break": 15,
      "pts_off_tov": 24,
      "pts_bench": 21,
@@ -98,24 +98,24 @@
     "leaders": [
      {
       "name": "Immanuel Quickley",
-      "pts": 37,
+      "pts": 40,
       "reb": 3,
       "ast": 6,
-      "min": "34:37"
+      "min": "35:28"
      },
      {
       "name": "Collin Murray-Boyles",
-      "pts": 20,
-      "reb": 10,
-      "ast": 3,
-      "min": "34:38"
+      "pts": 22,
+      "reb": 11,
+      "ast": 4,
+      "min": "35:29"
      },
      {
       "name": "Jamison Battle",
       "pts": 11,
       "reb": 3,
       "ast": 0,
-      "min": "23:45"
+      "min": "24:17"
      }
     ]
    },
@@ -179,6 +179,10 @@
     {
      "t": 47.2,
      "m": 8
+    },
+    {
+     "t": 48.0,
+     "m": 7
     }
    ]
   },
@@ -186,116 +190,116 @@
    "game_id": "0022600421",
    "tip_utc": "2026-12-23T01:00:00Z",
    "status": 2,
-   "status_text": "Q3 9:56",
+   "status_text": "Q3 5:43",
    "period": 3,
-   "clock": "9:56",
+   "clock": "5:43",
    "home": {
     "team": "OKC",
-    "score": 65,
+    "score": 78,
     "periods": [
      32,
      28,
-     5,
+     18,
      0
     ],
     "stats": {
-     "fgm": 23,
-     "fga": 45,
-     "fg3m": 8,
-     "fg3a": 14,
-     "ftm": 11,
-     "fta": 14,
-     "oreb": 9,
+     "fgm": 28,
+     "fga": 52,
+     "fg3m": 9,
+     "fg3a": 15,
+     "ftm": 13,
+     "fta": 16,
+     "oreb": 10,
      "dreb": 17,
-     "tov": 12,
-     "pf": 8,
-     "ast": 13,
-     "stl": 4,
+     "tov": 14,
+     "pf": 10,
+     "ast": 14,
+     "stl": 5,
      "blk": 5,
-     "pts_paint": 28,
-     "pts_second_chance": 10,
+     "pts_paint": 32,
+     "pts_second_chance": 12,
      "pts_fast_break": 4,
-     "pts_off_tov": 7,
-     "pts_bench": 13,
+     "pts_off_tov": 12,
+     "pts_bench": 18,
      "biggest_lead": 6,
      "lead_changes": 7
     },
     "leaders": [
      {
       "name": "Shai Gilgeous-Alexander",
-      "pts": 14,
+      "pts": 20,
       "reb": 0,
       "ast": 2,
-      "min": "18:53"
+      "min": "23:12"
      },
      {
       "name": "Jared McCain",
       "pts": 13,
       "reb": 3,
       "ast": 2,
-      "min": "17:48"
+      "min": "18:14"
      },
      {
-      "name": "Kenrich Williams",
-      "pts": 10,
-      "reb": 2,
-      "ast": 0,
-      "min": "15:17"
+      "name": "Isaiah Hartenstein",
+      "pts": 12,
+      "reb": 10,
+      "ast": 2,
+      "min": "23:53"
      }
     ]
    },
    "away": {
     "team": "DET",
-    "score": 75,
+    "score": 90,
     "periods": [
      32,
      37,
-     6,
+     21,
      0
     ],
     "stats": {
-     "fgm": 27,
-     "fga": 52,
-     "fg3m": 12,
-     "fg3a": 25,
+     "fgm": 33,
+     "fga": 58,
+     "fg3m": 15,
+     "fg3a": 28,
      "ftm": 9,
      "fta": 10,
      "oreb": 7,
-     "dreb": 14,
-     "tov": 5,
-     "pf": 10,
-     "ast": 22,
+     "dreb": 15,
+     "tov": 8,
+     "pf": 12,
+     "ast": 28,
      "stl": 5,
      "blk": 5,
-     "pts_paint": 26,
+     "pts_paint": 32,
      "pts_second_chance": 4,
      "pts_fast_break": 14,
-     "pts_off_tov": 11,
+     "pts_off_tov": 13,
      "pts_bench": 29,
-     "biggest_lead": 12,
+     "biggest_lead": 14,
      "lead_changes": 7
     },
     "leaders": [
      {
       "name": "Daniss Jenkins",
-      "pts": 14,
+      "pts": 17,
       "reb": 3,
-      "ast": 4,
-      "min": "18:12"
-     },
-     {
-      "name": "Duncan Robinson",
-      "pts": 11,
-      "reb": 2,
-      "ast": 1,
-      "min": "18:02"
+      "ast": 5,
+      "min": "22:31"
      },
      {
       "name": "Isaiah Joe",
-      "pts": 11,
+      "pts": 14,
       "reb": 0,
-      "ast": 6,
-      "min": "16:37"
+      "ast": 8,
+      "min": "20:56"
+     },
+     {
+      "name": "Duncan Robinson",
+      "pts": 13,
+      "reb": 3,
+      "ast": 1,
+      "min": "21:37"
      }
     ]
    },
@@ -335,6 +339,10 @@
     {
      "t": 26.1,
      "m": -10
+    },
+    {
+     "t": 30.3,
+     "m": -12
     }
    ]
   },
