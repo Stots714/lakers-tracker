@@ -1,42 +1,42 @@
 {
- "updated": "2026-12-23T05:15:26+00:00",
+ "updated": "2026-12-23T05:25:21+00:00",
  "board_date": "2026-12-22",
  "games": [
   {
    "game_id": "0022600422",
    "tip_utc": "2026-12-23T03:30:00Z",
    "status": 2,
-   "status_text": "Q3 4:44",
+   "status_text": "Q3 2:01",
    "period": 3,
-   "clock": "4:44",
+   "clock": "2:01",
    "home": {
     "team": "GSW",
-    "score": 79,
+    "score": 86,
     "periods": [
      32,
      26,
-     21,
+     28,
      0
     ],
     "stats": {
-     "fgm": 29,
-     "fga": 64,
-     "fg3m": 8,
-     "fg3a": 23,
+     "fgm": 32,
+     "fga": 71,
+     "fg3m": 9,
+     "fg3a": 27,
      "ftm": 13,
      "fta": 16,
-     "oreb": 12,
-     "dreb": 12,
-     "tov": 8,
-     "pf": 10,
-     "ast": 22,
-     "stl": 10,
+     "oreb": 14,
+     "dreb": 14,
+     "tov": 9,
+     "pf": 13,
+     "ast": 23,
+     "stl": 11,
      "blk": 3,
-     "pts_paint": 36,
-     "pts_second_chance": 22,
+     "pts_paint": 40,
+     "pts_second_chance": 26,
      "pts_fast_break": 7,
-     "pts_off_tov": 15,
-     "pts_bench": 28,
+     "pts_off_tov": 18,
+     "pts_bench": 30,
      "biggest_lead": 4,
      "lead_changes": 7
     },
@@ -53,62 +53,62 @@
       "pts": 15,
       "reb": 1,
       "ast": 0,
-      "min": "14:51"
+      "min": "16:13"
      },
      {
       "name": "Will Richard",
-      "pts": 11,
-      "reb": 1,
+      "pts": 13,
+      "reb": 2,
       "ast": 0,
-      "min": "13:01"
+      "min": "15:44"
      }
     ]
    },
    "away": {
     "team": "DAL",
-    "score": 94,
+    "score": 98,
     "periods": [
      34,
      32,
-     28,
+     32,
      0
     ],
     "stats": {
      "fgm": 35,
-     "fga": 61,
+     "fga": 63,
      "fg3m": 16,
-     "fg3a": 32,
-     "ftm": 8,
-     "fta": 11,
-     "oreb": 13,
-     "dreb": 21,
-     "tov": 12,
+     "fg3a": 34,
+     "ftm": 12,
+     "fta": 17,
+     "oreb": 14,
+     "dreb": 22,
+     "tov": 14,
      "pf": 9,
      "ast": 23,
-     "stl": 5,
+     "stl": 6,
      "blk": 6,
      "pts_paint": 36,
      "pts_second_chance": 19,
-     "pts_fast_break": 11,
-     "pts_off_tov": 8,
-     "pts_bench": 23,
+     "pts_fast_break": 12,
+     "pts_off_tov": 9,
+     "pts_bench": 24,
      "biggest_lead": 16,
      "lead_changes": 7
     },
     "leaders": [
      {
       "name": "Cooper Flagg",
-      "pts": 21,
+      "pts": 23,
       "reb": 6,
       "ast": 4,
-      "min": "27:01"
+      "min": "29:44"
      },
      {
       "name": "Caleb Martin",
       "pts": 16,
-      "reb": 1,
+      "reb": 2,
       "ast": 4,
-      "min": "18:58"
+      "min": "20:19"
      },
      {
       "name": "Zaccharie Risacher",
@@ -155,6 +155,10 @@
     {
      "t": 31.3,
      "m": -15
+    },
+    {
+     "t": 34.0,
+     "m": -12
     }
    ]
   },
