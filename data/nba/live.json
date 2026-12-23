@@ -1,42 +1,42 @@
 {
- "updated": "2026-12-23T01:45:24+00:00",
+ "updated": "2026-12-23T01:55:25+00:00",
  "board_date": "2026-12-22",
  "games": [
   {
    "game_id": "0022600420",
    "tip_utc": "2026-12-23T00:00:00Z",
    "status": 2,
-   "status_text": "Q3 6:33",
+   "status_text": "Q3 3:00",
    "period": 3,
-   "clock": "6:33",
+   "clock": "3:00",
    "home": {
     "team": "WAS",
-    "score": 63,
+    "score": 73,
     "periods": [
      29,
      25,
-     9,
+     19,
      0
     ],
     "stats": {
-     "fgm": 25,
-     "fga": 49,
-     "fg3m": 6,
-     "fg3a": 16,
-     "ftm": 7,
-     "fta": 10,
-     "oreb": 3,
-     "dreb": 23,
-     "tov": 10,
-     "pf": 13,
-     "ast": 17,
+     "fgm": 29,
+     "fga": 55,
+     "fg3m": 7,
+     "fg3a": 18,
+     "ftm": 8,
+     "fta": 11,
+     "oreb": 4,
+     "dreb": 26,
+     "tov": 12,
+     "pf": 14,
+     "ast": 19,
      "stl": 2,
      "blk": 5,
-     "pts_paint": 34,
+     "pts_paint": 38,
      "pts_second_chance": 2,
      "pts_fast_break": 6,
-     "pts_off_tov": 6,
-     "pts_bench": 6,
+     "pts_off_tov": 8,
+     "pts_bench": 11,
      "biggest_lead": 16,
      "lead_changes": 3
     },
@@ -44,54 +44,54 @@
      {
       "name": "AJ Dybantsa",
       "pts": 17,
-      "reb": 4,
-      "ast": 4,
-      "min": "22:57"
+      "reb": 5,
+      "ast": 5,
+      "min": "26:30"
      },
      {
       "name": "Anthony Davis",
-      "pts": 13,
-      "reb": 12,
+      "pts": 15,
+      "reb": 14,
       "ast": 1,
-      "min": "21:59"
+      "min": "25:32"
      },
      {
-      "name": "Alex Sarr",
-      "pts": 10,
+      "name": "Kyshawn George",
+      "pts": 12,
       "reb": 3,
       "ast": 1,
-      "min": "18:58"
+      "min": "26:33"
      }
     ]
    },
    "away": {
     "team": "TOR",
-    "score": 68,
+    "score": 74,
     "periods": [
      21,
      35,
-     12,
+     18,
      0
     ],
     "stats": {
-     "fgm": 23,
-     "fga": 60,
-     "fg3m": 8,
-     "fg3a": 25,
-     "ftm": 14,
-     "fta": 14,
+     "fgm": 25,
+     "fga": 64,
+     "fg3m": 9,
+     "fg3a": 26,
+     "ftm": 15,
+     "fta": 16,
      "oreb": 9,
-     "dreb": 20,
-     "tov": 5,
-     "pf": 7,
-     "ast": 14,
-     "stl": 6,
+     "dreb": 21,
+     "tov": 7,
+     "pf": 12,
+     "ast": 15,
+     "stl": 7,
      "blk": 4,
-     "pts_paint": 28,
+     "pts_paint": 30,
      "pts_second_chance": 13,
      "pts_fast_break": 13,
      "pts_off_tov": 17,
-     "pts_bench": 13,
+     "pts_bench": 16,
      "biggest_lead": 6,
      "lead_changes": 3
     },
@@ -101,21 +101,21 @@
       "pts": 23,
       "reb": 3,
       "ast": 5,
-      "min": "22:48"
+      "min": "22:59"
      },
      {
       "name": "Collin Murray-Boyles",
-      "pts": 17,
-      "reb": 5,
+      "pts": 18,
+      "reb": 6,
       "ast": 2,
-      "min": "22:39"
+      "min": "26:12"
      },
      {
       "name": "Jamison Battle",
       "pts": 11,
       "reb": 2,
       "ast": 0,
-      "min": "10:38"
+      "min": "13:28"
      }
     ]
    },
@@ -159,6 +159,10 @@
     {
      "t": 29.4,
      "m": -5
+    },
+    {
+     "t": 33.0,
+     "m": -1
     }
    ]
   },
@@ -166,41 +170,48 @@
    "game_id": "0022600421",
    "tip_utc": "2026-12-23T01:00:00Z",
    "status": 2,
-   "status_text": "Q2 10:03",
+   "status_text": "Q2 7:35",
    "period": 2,
-   "clock": "10:03",
+   "clock": "7:35",
    "home": {
     "team": "OKC",
-    "score": 35,
+    "score": 42,
     "periods": [
      32,
-     3,
+     10,
      0,
      0
     ],
     "stats": {
-     "fgm": 13,
-     "fga": 25,
-     "fg3m": 3,
-     "fg3a": 7,
-     "ftm": 6,
-     "fta": 7,
+     "fgm": 15,
+     "fga": 27,
+     "fg3m": 4,
+     "fg3a": 8,
+     "ftm": 8,
+     "fta": 9,
      "oreb": 7,
-     "dreb": 8,
-     "tov": 7,
-     "pf": 2,
-     "ast": 7,
+     "dreb": 11,
+     "tov": 10,
+     "pf": 4,
+     "ast": 9,
      "stl": 3,
-     "blk": 2,
-     "pts_paint": 18,
+     "blk": 4,
+     "pts_paint": 20,
      "pts_second_chance": 8,
      "pts_fast_break": 4,
      "pts_off_tov": 7,
-     "pts_bench": 9,
+     "pts_bench": 11,
      "biggest_lead": 6,
-     "lead_changes": 5
+     "lead_changes": 6
     },
     "leaders": [
+     {
+      "name": "Jared McCain",
+      "pts": 10,
+      "reb": 2,
+      "ast": 1,
+      "min": "11:41"
+     },
      {
       "name": "Shai Gilgeous-Alexander",
       "pts": 9,
@@ -214,46 +225,39 @@
       "reb": 2,
       "ast": 0,
       "min": "7:56"
-     },
-     {
-      "name": "Jared McCain",
-      "pts": 5,
-      "reb": 1,
-      "ast": 1,
-      "min": "9:17"
      }
     ]
    },
    "away": {
     "team": "DET",
-    "score": 37,
+    "score": 40,
     "periods": [
      32,
-     5,
+     8,
      0,
      0
     ],
     "stats": {
      "fgm": 15,
-     "fga": 27,
+     "fga": 34,
      "fg3m": 4,
-     "fg3a": 10,
-     "ftm": 3,
-     "fta": 3,
-     "oreb": 3,
+     "fg3a": 12,
+     "ftm": 6,
+     "fta": 6,
+     "oreb": 6,
      "dreb": 5,
-     "tov": 3,
-     "pf": 5,
+     "tov": 4,
+     "pf": 8,
      "ast": 10,
-     "stl": 2,
+     "stl": 3,
      "blk": 4,
      "pts_paint": 18,
      "pts_second_chance": 2,
      "pts_fast_break": 7,
-     "pts_off_tov": 8,
-     "pts_bench": 13,
+     "pts_off_tov": 9,
+     "pts_bench": 16,
      "biggest_lead": 4,
-     "lead_changes": 5
+     "lead_changes": 6
     },
     "leaders": [
      {
@@ -275,7 +279,7 @@
       "pts": 6,
       "reb": 0,
       "ast": 0,
-      "min": "5:56"
+      "min": "7:46"
      }
     ]
    },
@@ -295,6 +299,10 @@
     {
      "t": 13.9,
      "m": -2
+    },
+    {
+     "t": 16.4,
+     "m": 2
     }
    ]
   },
