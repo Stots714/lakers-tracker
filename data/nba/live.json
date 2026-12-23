@@ -1,97 +1,97 @@
 {
- "updated": "2026-12-23T02:55:22+00:00",
+ "updated": "2026-12-23T03:05:22+00:00",
  "board_date": "2026-12-22",
  "games": [
   {
    "game_id": "0022600421",
    "tip_utc": "2026-12-23T01:00:00Z",
    "status": 2,
-   "status_text": "Q3 1:36",
-   "period": 3,
-   "clock": "1:36",
+   "status_text": "Q4 11:26",
+   "period": 4,
+   "clock": "11:26",
    "home": {
     "team": "OKC",
-    "score": 91,
+    "score": 95,
     "periods": [
      32,
      28,
-     31,
+     35,
      0
     ],
     "stats": {
-     "fgm": 33,
-     "fga": 58,
+     "fgm": 35,
+     "fga": 62,
      "fg3m": 9,
-     "fg3a": 15,
+     "fg3a": 17,
      "ftm": 16,
      "fta": 19,
-     "oreb": 10,
-     "dreb": 18,
-     "tov": 14,
-     "pf": 10,
-     "ast": 18,
+     "oreb": 11,
+     "dreb": 20,
+     "tov": 16,
+     "pf": 12,
+     "ast": 20,
      "stl": 5,
      "blk": 5,
-     "pts_paint": 40,
-     "pts_second_chance": 12,
+     "pts_paint": 44,
+     "pts_second_chance": 14,
      "pts_fast_break": 4,
      "pts_off_tov": 16,
-     "pts_bench": 24,
+     "pts_bench": 26,
      "biggest_lead": 6,
      "lead_changes": 7
     },
     "leaders": [
      {
       "name": "Shai Gilgeous-Alexander",
-      "pts": 25,
-      "reb": 0,
+      "pts": 27,
+      "reb": 1,
       "ast": 3,
-      "min": "27:09"
+      "min": "28:55"
      },
      {
       "name": "Isaiah Hartenstein",
       "pts": 14,
       "reb": 10,
       "ast": 2,
-      "min": "25:08"
+      "min": "25:59"
      },
      {
-      "name": "Jared McCain",
-      "pts": 13,
-      "reb": 3,
-      "ast": 2,
-      "min": "18:49"
+      "name": "Aday Mara",
+      "pts": 14,
+      "reb": 6,
+      "ast": 4,
+      "min": "20:47"
      }
     ]
    },
    "away": {
     "team": "DET",
-    "score": 102,
+    "score": 104,
     "periods": [
      32,
      37,
-     33,
+     35,
      0
     ],
     "stats": {
      "fgm": 38,
-     "fga": 64,
+     "fga": 68,
      "fg3m": 17,
-     "fg3a": 30,
-     "ftm": 9,
-     "fta": 10,
-     "oreb": 7,
+     "fg3a": 34,
+     "ftm": 11,
+     "fta": 12,
+     "oreb": 8,
      "dreb": 16,
      "tov": 9,
      "pf": 13,
-     "ast": 32,
-     "stl": 5,
+     "ast": 33,
+     "stl": 6,
      "blk": 5,
      "pts_paint": 36,
-     "pts_second_chance": 4,
+     "pts_second_chance": 6,
      "pts_fast_break": 16,
      "pts_off_tov": 13,
-     "pts_bench": 35,
+     "pts_bench": 37,
      "biggest_lead": 16,
      "lead_changes": 7
     },
@@ -101,7 +101,7 @@
       "pts": 17,
       "reb": 3,
       "ast": 5,
-      "min": "23:46"
+      "min": "24:37"
      },
      {
       "name": "Isaiah Joe",
@@ -115,7 +115,7 @@
       "pts": 13,
       "reb": 3,
       "ast": 2,
-      "min": "22:12"
+      "min": "23:39"
      }
     ]
    },
@@ -163,6 +163,10 @@
     {
      "t": 34.4,
      "m": -11
+    },
+    {
+     "t": 36.6,
+     "m": -9
     }
    ]
   },
