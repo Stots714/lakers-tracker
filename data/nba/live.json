@@ -1,39 +1,39 @@
 {
- "updated": "2026-12-23T04:40:22+00:00",
+ "updated": "2026-12-23T04:50:21+00:00",
  "board_date": "2026-12-22",
  "games": [
   {
    "game_id": "0022600422",
    "tip_utc": "2026-12-23T03:30:00Z",
    "status": 2,
-   "status_text": "Q2 2:14",
+   "status_text": "Half",
    "period": 2,
-   "clock": "2:14",
+   "clock": "0:00",
    "home": {
     "team": "GSW",
-    "score": 52,
+    "score": 58,
     "periods": [
      32,
-     20,
+     26,
      0,
      0
     ],
     "stats": {
-     "fgm": 19,
-     "fga": 44,
+     "fgm": 22,
+     "fga": 48,
      "fg3m": 5,
      "fg3a": 17,
      "ftm": 9,
      "fta": 12,
-     "oreb": 8,
-     "dreb": 8,
-     "tov": 6,
+     "oreb": 9,
+     "dreb": 10,
+     "tov": 7,
      "pf": 8,
-     "ast": 16,
+     "ast": 18,
      "stl": 9,
-     "blk": 2,
-     "pts_paint": 24,
-     "pts_second_chance": 11,
+     "blk": 3,
+     "pts_paint": 28,
+     "pts_second_chance": 13,
      "pts_fast_break": 5,
      "pts_off_tov": 13,
      "pts_bench": 19,
@@ -43,10 +43,10 @@
     "leaders": [
      {
       "name": "Brandin Podziemski",
-      "pts": 12,
+      "pts": 14,
       "reb": 1,
-      "ast": 7,
-      "min": "14:05"
+      "ast": 8,
+      "min": "16:21"
      },
      {
       "name": "Gui Santos",
@@ -56,66 +56,66 @@
       "min": "10:39"
      },
      {
-      "name": "Georges Niang",
-      "pts": 7,
+      "name": "Yaxel Lendeborg",
+      "pts": 8,
       "reb": 1,
-      "ast": 1,
-      "min": "9:19"
+      "ast": 2,
+      "min": "15:39"
      }
     ]
    },
    "away": {
     "team": "DAL",
-    "score": 57,
+    "score": 66,
     "periods": [
      34,
-     23,
+     32,
      0,
      0
     ],
     "stats": {
-     "fgm": 22,
-     "fga": 39,
-     "fg3m": 9,
-     "fg3a": 21,
+     "fgm": 25,
+     "fga": 46,
+     "fg3m": 12,
+     "fg3a": 27,
      "ftm": 4,
      "fta": 7,
-     "oreb": 8,
+     "oreb": 10,
      "dreb": 17,
      "tov": 11,
      "pf": 6,
-     "ast": 14,
-     "stl": 3,
+     "ast": 16,
+     "stl": 4,
      "blk": 5,
      "pts_paint": 24,
-     "pts_second_chance": 10,
+     "pts_second_chance": 13,
      "pts_fast_break": 4,
-     "pts_off_tov": 5,
-     "pts_bench": 15,
+     "pts_off_tov": 8,
+     "pts_bench": 21,
      "biggest_lead": 11,
      "lead_changes": 7
     },
     "leaders": [
      {
+      "name": "Cooper Flagg",
+      "pts": 14,
+      "reb": 4,
+      "ast": 2,
+      "min": "19:45"
+     },
+     {
       "name": "Zaccharie Risacher",
       "pts": 12,
-      "reb": 1,
+      "reb": 2,
       "ast": 1,
-      "min": "12:48"
+      "min": "15:04"
      },
      {
-      "name": "Cooper Flagg",
-      "pts": 11,
-      "reb": 4,
-      "ast": 1,
-      "min": "17:29"
-     },
-     {
-      "name": "Caleb Martin",
-      "pts": 10,
+      "name": "Max Christie",
+      "pts": 12,
       "reb": 0,
-      "ast": 1,
-      "min": "11:42"
+      "ast": 2,
+      "min": "14:41"
      }
     ]
    },
@@ -143,6 +143,10 @@
     {
      "t": 21.8,
      "m": -5
+    },
+    {
+     "t": 24.0,
+     "m": -8
     }
    ]
   },
