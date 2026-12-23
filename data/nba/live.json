@@ -1,97 +1,97 @@
 {
- "updated": "2026-12-23T00:25:19+00:00",
+ "updated": "2026-12-23T00:35:32+00:00",
  "board_date": "2026-12-22",
  "games": [
   {
    "game_id": "0022600420",
    "tip_utc": "2026-12-23T00:00:00Z",
    "status": 2,
-   "status_text": "Q1 5:42",
+   "status_text": "Q1 2:55",
    "period": 1,
-   "clock": "5:42",
+   "clock": "2:55",
    "home": {
     "team": "WAS",
-    "score": 18,
+    "score": 24,
     "periods": [
-     18,
+     24,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 8,
-     "fga": 10,
+     "fgm": 11,
+     "fga": 14,
      "fg3m": 0,
      "fg3a": 0,
      "ftm": 2,
      "fta": 2,
      "oreb": 0,
-     "dreb": 8,
-     "tov": 2,
-     "pf": 0,
-     "ast": 8,
+     "dreb": 11,
+     "tov": 4,
+     "pf": 1,
+     "ast": 9,
      "stl": 0,
-     "blk": 1,
-     "pts_paint": 14,
+     "blk": 2,
+     "pts_paint": 20,
      "pts_second_chance": 0,
      "pts_fast_break": 4,
-     "pts_off_tov": 0,
-     "pts_bench": 0,
-     "biggest_lead": 12,
+     "pts_off_tov": 2,
+     "pts_bench": 2,
+     "biggest_lead": 16,
      "lead_changes": 0
     },
     "leaders": [
      {
       "name": "Anthony Davis",
-      "pts": 6,
-      "reb": 5,
+      "pts": 8,
+      "reb": 7,
       "ast": 1,
-      "min": "6:18"
+      "min": "8:55"
+     },
+     {
+      "name": "AJ Dybantsa",
+      "pts": 6,
+      "reb": 1,
+      "ast": 2,
+      "min": "8:55"
      },
      {
       "name": "Kyshawn George",
       "pts": 4,
       "reb": 1,
       "ast": 0,
-      "min": "6:18"
-     },
-     {
-      "name": "Alex Sarr",
-      "pts": 4,
-      "reb": 1,
-      "ast": 1,
-      "min": "6:01"
+      "min": "7:48"
      }
     ]
    },
    "away": {
     "team": "TOR",
-    "score": 6,
+    "score": 12,
     "periods": [
-     6,
+     12,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 3,
-     "fga": 15,
-     "fg3m": 0,
-     "fg3a": 5,
+     "fgm": 5,
+     "fga": 20,
+     "fg3m": 2,
+     "fg3a": 9,
      "ftm": 0,
      "fta": 0,
-     "oreb": 2,
-     "dreb": 2,
-     "tov": 1,
+     "oreb": 1,
+     "dreb": 3,
+     "tov": 2,
      "pf": 1,
-     "ast": 3,
-     "stl": 2,
+     "ast": 5,
+     "stl": 4,
      "blk": 0,
      "pts_paint": 6,
      "pts_second_chance": 2,
-     "pts_fast_break": 2,
-     "pts_off_tov": 2,
-     "pts_bench": 0,
+     "pts_fast_break": 5,
+     "pts_off_tov": 8,
+     "pts_bench": 6,
      "biggest_lead": 0,
      "lead_changes": 0
     },
@@ -99,23 +99,23 @@
      {
       "name": "Collin Murray-Boyles",
       "pts": 6,
-      "reb": 2,
+      "reb": 1,
       "ast": 0,
-      "min": "6:18"
+      "min": "7:48"
+     },
+     {
+      "name": "Jamison Battle",
+      "pts": 6,
+      "reb": 0,
+      "ast": 0,
+      "min": "3:01"
      },
      {
       "name": "RJ Barrett",
       "pts": 0,
       "reb": 1,
       "ast": 1,
-      "min": "6:18"
-     },
-     {
-      "name": "Allen Graves",
-      "pts": 0,
-      "reb": 0,
-      "ast": 0,
-      "min": "6:01"
+      "min": "7:48"
      }
     ]
    },
@@ -126,6 +126,10 @@
     },
     {
      "t": 6.3,
+     "m": 12
+    },
+    {
+     "t": 9.1,
      "m": 12
     }
    ]
