@@ -1,99 +1,99 @@
 {
- "updated": "2026-12-23T04:00:31+00:00",
+ "updated": "2026-12-23T04:10:25+00:00",
  "board_date": "2026-12-22",
  "games": [
   {
    "game_id": "0022600422",
    "tip_utc": "2026-12-23T03:30:00Z",
    "status": 2,
-   "status_text": "Q1 5:23",
+   "status_text": "Q1 1:43",
    "period": 1,
-   "clock": "5:23",
+   "clock": "1:43",
    "home": {
     "team": "GSW",
-    "score": 20,
+    "score": 26,
     "periods": [
-     20,
+     26,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 7,
-     "fga": 12,
+     "fgm": 10,
+     "fga": 20,
      "fg3m": 2,
-     "fg3a": 2,
+     "fg3a": 5,
      "ftm": 4,
      "fta": 5,
-     "oreb": 2,
-     "dreb": 1,
-     "tov": 2,
-     "pf": 1,
-     "ast": 6,
-     "stl": 0,
-     "blk": 0,
-     "pts_paint": 8,
-     "pts_second_chance": 6,
+     "oreb": 4,
+     "dreb": 3,
+     "tov": 5,
+     "pf": 4,
+     "ast": 9,
+     "stl": 3,
+     "blk": 2,
+     "pts_paint": 14,
+     "pts_second_chance": 8,
      "pts_fast_break": 0,
-     "pts_off_tov": 2,
-     "pts_bench": 4,
+     "pts_off_tov": 4,
+     "pts_bench": 10,
      "biggest_lead": 4,
-     "lead_changes": 6
+     "lead_changes": 7
     },
     "leaders": [
      {
       "name": "Brandin Podziemski",
       "pts": 8,
       "reb": 0,
-      "ast": 2,
-      "min": "5:11"
+      "ast": 4,
+      "min": "6:49"
      },
      {
       "name": "Charles Bassey",
       "pts": 4,
-      "reb": 1,
+      "reb": 2,
       "ast": 1,
-      "min": "3:53"
+      "min": "6:49"
      },
      {
-      "name": "Gui Santos",
-      "pts": 2,
+      "name": "Will Richard",
+      "pts": 4,
       "reb": 0,
       "ast": 0,
-      "min": "3:53"
+      "min": "4:43"
      }
     ]
    },
    "away": {
     "team": "DAL",
-    "score": 19,
+    "score": 31,
     "periods": [
-     19,
+     31,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 8,
-     "fga": 12,
-     "fg3m": 3,
-     "fg3a": 5,
-     "ftm": 0,
-     "fta": 0,
-     "oreb": 1,
-     "dreb": 2,
-     "tov": 1,
+     "fgm": 12,
+     "fga": 21,
+     "fg3m": 4,
+     "fg3a": 9,
+     "ftm": 3,
+     "fta": 5,
+     "oreb": 5,
+     "dreb": 5,
+     "tov": 4,
      "pf": 3,
-     "ast": 6,
-     "stl": 1,
-     "blk": 1,
-     "pts_paint": 10,
-     "pts_second_chance": 2,
-     "pts_fast_break": 2,
-     "pts_off_tov": 2,
-     "pts_bench": 0,
-     "biggest_lead": 3,
-     "lead_changes": 6
+     "ast": 7,
+     "stl": 3,
+     "blk": 3,
+     "pts_paint": 16,
+     "pts_second_chance": 8,
+     "pts_fast_break": 4,
+     "pts_off_tov": 3,
+     "pts_bench": 3,
+     "biggest_lead": 5,
+     "lead_changes": 7
     },
     "leaders": [
      {
@@ -101,21 +101,21 @@
       "pts": 8,
       "reb": 0,
       "ast": 1,
-      "min": "6:35"
+      "min": "7:18"
      },
      {
       "name": "Caleb Martin",
-      "pts": 5,
-      "reb": 0,
+      "pts": 6,
+      "reb": 1,
       "ast": 1,
       "min": "5:11"
      },
      {
-      "name": "Daniel Gafford",
-      "pts": 4,
+      "name": "Cooper Flagg",
+      "pts": 6,
       "reb": 3,
-      "ast": 3,
-      "min": "6:35"
+      "ast": 0,
+      "min": "10:14"
      }
     ]
    },
@@ -127,6 +127,10 @@
     {
      "t": 6.6,
      "m": 1
+    },
+    {
+     "t": 10.3,
+     "m": -5
     }
    ]
   },
