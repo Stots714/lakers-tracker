@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-23T03:35:19+00:00",
+ "updated": "2026-12-23T03:40:27+00:00",
  "board_date": "2026-12-22",
  "games": [
   {
    "game_id": "0022600421",
    "tip_utc": "2026-12-23T01:00:00Z",
-   "status": 2,
-   "status_text": "Q4 1:42",
+   "status": 3,
+   "status_text": "Final",
    "period": 4,
-   "clock": "1:42",
+   "clock": "0:00",
    "home": {
     "team": "OKC",
-    "score": 114,
+    "score": 117,
     "periods": [
      32,
      28,
      35,
-     19
+     22
     ],
     "stats": {
-     "fgm": 43,
-     "fga": 77,
-     "fg3m": 10,
-     "fg3a": 20,
+     "fgm": 44,
+     "fga": 80,
+     "fg3m": 11,
+     "fg3a": 22,
      "ftm": 18,
      "fta": 21,
      "oreb": 14,
-     "dreb": 23,
+     "dreb": 24,
      "tov": 20,
      "pf": 16,
-     "ast": 23,
+     "ast": 24,
      "stl": 6,
      "blk": 5,
      "pts_paint": 54,
@@ -46,44 +46,44 @@
       "pts": 31,
       "reb": 2,
       "ast": 4,
-      "min": "34:17"
+      "min": "35:59"
      },
      {
       "name": "Isaiah Hartenstein",
-      "pts": 16,
-      "reb": 11,
+      "pts": 19,
+      "reb": 12,
       "ast": 2,
-      "min": "32:37"
+      "min": "34:19"
      },
      {
       "name": "Aday Mara",
       "pts": 16,
       "reb": 7,
-      "ast": 5,
-      "min": "28:10"
+      "ast": 6,
+      "min": "29:52"
      }
     ]
    },
    "away": {
     "team": "DET",
-    "score": 122,
+    "score": 127,
     "periods": [
      32,
      37,
      35,
-     18
+     23
     ],
     "stats": {
-     "fgm": 45,
-     "fga": 83,
-     "fg3m": 19,
-     "fg3a": 40,
-     "ftm": 13,
-     "fta": 14,
+     "fgm": 46,
+     "fga": 85,
+     "fg3m": 20,
+     "fg3a": 42,
+     "ftm": 15,
+     "fta": 16,
      "oreb": 13,
-     "dreb": 18,
+     "dreb": 20,
      "tov": 14,
-     "pf": 17,
+     "pf": 18,
      "ast": 36,
      "stl": 7,
      "blk": 6,
@@ -97,25 +97,25 @@
     },
     "leaders": [
      {
+      "name": "Duncan Robinson",
+      "pts": 22,
+      "reb": 5,
+      "ast": 2,
+      "min": "32:59"
+     },
+     {
       "name": "Daniss Jenkins",
       "pts": 21,
       "reb": 5,
       "ast": 6,
-      "min": "34:22"
-     },
-     {
-      "name": "Duncan Robinson",
-      "pts": 19,
-      "reb": 4,
-      "ast": 2,
-      "min": "31:17"
+      "min": "36:04"
      },
      {
       "name": "John Collins",
       "pts": 17,
       "reb": 5,
       "ast": 0,
-      "min": "29:41"
+      "min": "31:23"
      }
     ]
    },
@@ -179,6 +179,10 @@
     {
      "t": 46.3,
      "m": -8
+    },
+    {
+     "t": 48.0,
+     "m": -10
     }
    ]
   },
