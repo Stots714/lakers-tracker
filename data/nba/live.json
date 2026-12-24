@@ -1,97 +1,221 @@
 {
- "updated": "2026-12-24T00:35:23+00:00",
+ "updated": "2026-12-24T00:45:26+00:00",
  "board_date": "2026-12-23",
  "games": [
   {
-   "game_id": "0022600425",
-   "tip_utc": "2026-12-24T00:00:00Z",
+   "game_id": "0022600430",
+   "tip_utc": "2026-12-24T00:30:00Z",
    "status": 2,
-   "status_text": "Q1 1:01",
+   "status_text": "Q1 10:09",
    "period": 1,
-   "clock": "1:01",
+   "clock": "10:09",
    "home": {
-    "team": "WAS",
-    "score": 22,
+    "team": "PHI",
+    "score": 2,
     "periods": [
-     22,
+     2,
      0,
      0,
      0
     ],
     "stats": {
-     "fgm": 8,
-     "fga": 18,
-     "fg3m": 3,
-     "fg3a": 7,
-     "ftm": 3,
-     "fta": 3,
-     "oreb": 2,
-     "dreb": 4,
-     "tov": 6,
-     "pf": 4,
-     "ast": 3,
-     "stl": 2,
+     "fgm": 1,
+     "fga": 4,
+     "fg3m": 0,
+     "fg3a": 1,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 1,
+     "dreb": 2,
+     "tov": 0,
+     "pf": 1,
+     "ast": 1,
+     "stl": 0,
      "blk": 0,
-     "pts_paint": 6,
-     "pts_second_chance": 5,
+     "pts_paint": 2,
+     "pts_second_chance": 0,
+     "pts_fast_break": 2,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 2,
+     "lead_changes": 0
+    },
+    "leaders": [
+     {
+      "name": "VJ Edgecombe",
+      "pts": 2,
+      "reb": 0,
+      "ast": 0,
+      "min": "1:51"
+     },
+     {
+      "name": "Jaylen Brown",
+      "pts": 0,
+      "reb": 1,
+      "ast": 0,
+      "min": "1:51"
+     },
+     {
+      "name": "Dean Wade",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "1:51"
+     }
+    ]
+   },
+   "away": {
+    "team": "HOU",
+    "score": 1,
+    "periods": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "stats": {
+     "fgm": 0,
+     "fga": 2,
+     "fg3m": 0,
+     "fg3a": 0,
+     "ftm": 1,
+     "fta": 1,
+     "oreb": 0,
+     "dreb": 1,
+     "tov": 0,
+     "pf": 0,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 0,
+     "pts_second_chance": 0,
      "pts_fast_break": 0,
      "pts_off_tov": 0,
-     "pts_bench": 7,
+     "pts_bench": 0,
+     "biggest_lead": 0,
+     "lead_changes": 0
+    },
+    "leaders": [
+     {
+      "name": "Amen Thompson",
+      "pts": 1,
+      "reb": 0,
+      "ast": 0,
+      "min": "1:51"
+     },
+     {
+      "name": "Kevin Durant",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "1:51"
+     },
+     {
+      "name": "Alperen Sengun",
+      "pts": 0,
+      "reb": 1,
+      "ast": 0,
+      "min": "1:51"
+     }
+    ]
+   },
+   "history": [
+    {
+     "t": 1.8,
+     "m": 1
+    }
+   ]
+  },
+  {
+   "game_id": "0022600425",
+   "tip_utc": "2026-12-24T00:00:00Z",
+   "status": 2,
+   "status_text": "Q2 8:39",
+   "period": 2,
+   "clock": "8:39",
+   "home": {
+    "team": "WAS",
+    "score": 40,
+    "periods": [
+     25,
+     15,
+     0,
+     0
+    ],
+    "stats": {
+     "fgm": 14,
+     "fga": 28,
+     "fg3m": 8,
+     "fg3a": 15,
+     "ftm": 4,
+     "fta": 5,
+     "oreb": 3,
+     "dreb": 8,
+     "tov": 6,
+     "pf": 5,
+     "ast": 10,
+     "stl": 3,
+     "blk": 1,
+     "pts_paint": 8,
+     "pts_second_chance": 10,
+     "pts_fast_break": 0,
+     "pts_off_tov": 2,
+     "pts_bench": 10,
      "biggest_lead": 0,
      "lead_changes": 0
     },
     "leaders": [
      {
       "name": "Kyshawn George",
-      "pts": 7,
-      "reb": 0,
-      "ast": 0,
-      "min": "8:44"
-     },
-     {
-      "name": "Trae Young",
-      "pts": 6,
-      "reb": 0,
-      "ast": 1,
-      "min": "6:37"
+      "pts": 10,
+      "reb": 1,
+      "ast": 2,
+      "min": "12:05"
      },
      {
       "name": "Tre Johnson",
-      "pts": 5,
+      "pts": 8,
       "reb": 0,
-      "ast": 0,
-      "min": "4:49"
+      "ast": 1,
+      "min": "8:29"
+     },
+     {
+      "name": "Bilal Coulibaly",
+      "pts": 6,
+      "reb": 1,
+      "ast": 1,
+      "min": "6:11"
      }
     ]
    },
    "away": {
     "team": "CLE",
-    "score": 38,
+    "score": 46,
     "periods": [
-     38,
-     0,
+     40,
+     6,
      0,
      0
     ],
     "stats": {
-     "fgm": 15,
-     "fga": 19,
-     "fg3m": 4,
-     "fg3a": 7,
-     "ftm": 4,
-     "fta": 5,
-     "oreb": 0,
-     "dreb": 7,
-     "tov": 2,
-     "pf": 2,
-     "ast": 13,
+     "fgm": 17,
+     "fga": 27,
+     "fg3m": 6,
+     "fg3a": 13,
+     "ftm": 6,
+     "fta": 7,
+     "oreb": 2,
+     "dreb": 8,
+     "tov": 3,
+     "pf": 5,
+     "ast": 15,
      "stl": 6,
-     "blk": 1,
+     "blk": 2,
      "pts_paint": 20,
-     "pts_second_chance": 0,
+     "pts_second_chance": 2,
      "pts_fast_break": 6,
      "pts_off_tov": 6,
-     "pts_bench": 9,
+     "pts_bench": 17,
      "biggest_lead": 20,
      "lead_changes": 0
     },
@@ -107,8 +231,8 @@
       "name": "Donovan Mitchell",
       "pts": 9,
       "reb": 0,
-      "ast": 3,
-      "min": "8:06"
+      "ast": 4,
+      "min": "12:26"
      },
      {
       "name": "James Harden",
@@ -131,6 +255,382 @@
     {
      "t": 11.0,
      "m": -16
+    },
+    {
+     "t": 15.3,
+     "m": -6
+    }
+   ]
+  },
+  {
+   "game_id": "0022600427",
+   "tip_utc": "2026-12-24T00:30:00Z",
+   "status": 2,
+   "status_text": "Q1 9:53",
+   "period": 1,
+   "clock": "9:53",
+   "home": {
+    "team": "BKN",
+    "score": 5,
+    "periods": [
+     5,
+     0,
+     0,
+     0
+    ],
+    "stats": {
+     "fgm": 2,
+     "fga": 4,
+     "fg3m": 1,
+     "fg3a": 2,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 1,
+     "dreb": 3,
+     "tov": 0,
+     "pf": 1,
+     "ast": 1,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 2,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 5,
+     "lead_changes": 0
+    },
+    "leaders": [
+     {
+      "name": "Danny Wolf",
+      "pts": 5,
+      "reb": 0,
+      "ast": 0,
+      "min": "2:04"
+     },
+     {
+      "name": "Trey Murphy III",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "2:04"
+     },
+     {
+      "name": "Julius Randle",
+      "pts": 0,
+      "reb": 2,
+      "ast": 1,
+      "min": "2:04"
+     }
+    ]
+   },
+   "away": {
+    "team": "SAS",
+    "score": 0,
+    "periods": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "stats": {
+     "fgm": 0,
+     "fga": 2,
+     "fg3m": 0,
+     "fg3a": 1,
+     "ftm": 0,
+     "fta": 2,
+     "oreb": 0,
+     "dreb": 1,
+     "tov": 0,
+     "pf": 0,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 0,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 0,
+     "lead_changes": 0
+    },
+    "leaders": [
+     {
+      "name": "Devin Vassell",
+      "pts": 0,
+      "reb": 1,
+      "ast": 0,
+      "min": "2:04"
+     },
+     {
+      "name": "Julian Champagnie",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "2:04"
+     },
+     {
+      "name": "Victor Wembanyama",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "2:04"
+     }
+    ]
+   },
+   "history": [
+    {
+     "t": 2.1,
+     "m": 5
+    }
+   ]
+  },
+  {
+   "game_id": "0022600429",
+   "tip_utc": "2026-12-24T00:30:00Z",
+   "status": 2,
+   "status_text": "Q1 8:26",
+   "period": 1,
+   "clock": "8:26",
+   "home": {
+    "team": "NYK",
+    "score": 8,
+    "periods": [
+     8,
+     0,
+     0,
+     0
+    ],
+    "stats": {
+     "fgm": 3,
+     "fga": 5,
+     "fg3m": 2,
+     "fg3a": 3,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 4,
+     "tov": 2,
+     "pf": 0,
+     "ast": 2,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 0,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 3,
+     "lead_changes": 1
+    },
+    "leaders": [
+     {
+      "name": "Mikal Bridges",
+      "pts": 8,
+      "reb": 0,
+      "ast": 0,
+      "min": "3:33"
+     },
+     {
+      "name": "Josh Hart",
+      "pts": 0,
+      "reb": 2,
+      "ast": 2,
+      "min": "3:33"
+     },
+     {
+      "name": "OG Anunoby",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "3:33"
+     }
+    ]
+   },
+   "away": {
+    "team": "UTA",
+    "score": 8,
+    "periods": [
+     8,
+     0,
+     0,
+     0
+    ],
+    "stats": {
+     "fgm": 3,
+     "fga": 8,
+     "fg3m": 2,
+     "fg3a": 5,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 1,
+     "dreb": 2,
+     "tov": 0,
+     "pf": 0,
+     "ast": 3,
+     "stl": 2,
+     "blk": 0,
+     "pts_paint": 2,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 3,
+     "pts_bench": 0,
+     "biggest_lead": 3,
+     "lead_changes": 1
+    },
+    "leaders": [
+     {
+      "name": "Lauri Markkanen",
+      "pts": 6,
+      "reb": 1,
+      "ast": 0,
+      "min": "3:33"
+     },
+     {
+      "name": "Jaren Jackson Jr.",
+      "pts": 2,
+      "reb": 1,
+      "ast": 0,
+      "min": "3:33"
+     },
+     {
+      "name": "Ace Bailey",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "3:33"
+     }
+    ]
+   },
+   "history": [
+    {
+     "t": 3.6,
+     "m": 0
+    }
+   ]
+  },
+  {
+   "game_id": "0022600426",
+   "tip_utc": "2026-12-24T00:30:00Z",
+   "status": 2,
+   "status_text": "Q1 8:32",
+   "period": 1,
+   "clock": "8:32",
+   "home": {
+    "team": "BOS",
+    "score": 7,
+    "periods": [
+     7,
+     0,
+     0,
+     0
+    ],
+    "stats": {
+     "fgm": 3,
+     "fga": 7,
+     "fg3m": 1,
+     "fg3a": 2,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 2,
+     "dreb": 2,
+     "tov": 3,
+     "pf": 1,
+     "ast": 1,
+     "stl": 1,
+     "blk": 1,
+     "pts_paint": 4,
+     "pts_second_chance": 2,
+     "pts_fast_break": 0,
+     "pts_off_tov": 2,
+     "pts_bench": 0,
+     "biggest_lead": 2,
+     "lead_changes": 5
+    },
+    "leaders": [
+     {
+      "name": "Neemias Queta",
+      "pts": 3,
+      "reb": 1,
+      "ast": 0,
+      "min": "3:28"
+     },
+     {
+      "name": "Jayson Tatum",
+      "pts": 2,
+      "reb": 1,
+      "ast": 0,
+      "min": "3:28"
+     },
+     {
+      "name": "Derrick White",
+      "pts": 2,
+      "reb": 2,
+      "ast": 1,
+      "min": "3:28"
+     }
+    ]
+   },
+   "away": {
+    "team": "POR",
+    "score": 10,
+    "periods": [
+     10,
+     0,
+     0,
+     0
+    ],
+    "stats": {
+     "fgm": 4,
+     "fga": 8,
+     "fg3m": 1,
+     "fg3a": 4,
+     "ftm": 1,
+     "fta": 1,
+     "oreb": 1,
+     "dreb": 1,
+     "tov": 1,
+     "pf": 0,
+     "ast": 3,
+     "stl": 1,
+     "blk": 0,
+     "pts_paint": 6,
+     "pts_second_chance": 2,
+     "pts_fast_break": 0,
+     "pts_off_tov": 1,
+     "pts_bench": 0,
+     "biggest_lead": 3,
+     "lead_changes": 5
+    },
+    "leaders": [
+     {
+      "name": "Toumani Camara",
+      "pts": 5,
+      "reb": 0,
+      "ast": 0,
+      "min": "3:28"
+     },
+     {
+      "name": "Scoot Henderson",
+      "pts": 3,
+      "reb": 1,
+      "ast": 1,
+      "min": "3:28"
+     },
+     {
+      "name": "Deni Avdija",
+      "pts": 2,
+      "reb": 1,
+      "ast": 0,
+      "min": "3:28"
+     }
+    ]
+   },
+   "history": [
+    {
+     "t": 3.5,
+     "m": -3
     }
    ]
   },
@@ -138,39 +638,39 @@
    "game_id": "0022600424",
    "tip_utc": "2026-12-24T00:00:00Z",
    "status": 2,
-   "status_text": "Q1 :00.0",
-   "period": 1,
-   "clock": "0:00",
+   "status_text": "Q2 9:32",
+   "period": 2,
+   "clock": "9:32",
    "home": {
     "team": "ORL",
-    "score": 30,
+    "score": 35,
     "periods": [
-     30,
-     0,
+     33,
+     2,
      0,
      0
     ],
     "stats": {
-     "fgm": 11,
-     "fga": 21,
-     "fg3m": 6,
-     "fg3a": 12,
+     "fgm": 13,
+     "fga": 26,
+     "fg3m": 7,
+     "fg3a": 15,
      "ftm": 2,
      "fta": 4,
-     "oreb": 3,
-     "dreb": 7,
+     "oreb": 4,
+     "dreb": 8,
      "tov": 3,
-     "pf": 2,
-     "ast": 7,
+     "pf": 3,
+     "ast": 8,
      "stl": 3,
-     "blk": 1,
-     "pts_paint": 10,
+     "blk": 2,
+     "pts_paint": 12,
      "pts_second_chance": 5,
      "pts_fast_break": 8,
      "pts_off_tov": 2,
      "pts_bench": 6,
      "biggest_lead": 3,
-     "lead_changes": 2
+     "lead_changes": 1
     },
     "leaders": [
      {
@@ -178,76 +678,76 @@
       "pts": 10,
       "reb": 1,
       "ast": 0,
-      "min": "10:40"
+      "min": "7:10"
+     },
+     {
+      "name": "Nikola Vučević",
+      "pts": 8,
+      "reb": 4,
+      "ast": 1,
+      "min": "10:08"
      },
      {
       "name": "Tristan da Silva",
       "pts": 5,
       "reb": 2,
       "ast": 0,
-      "min": "10:00"
-     },
-     {
-      "name": "Anthony Black",
-      "pts": 4,
-      "reb": 2,
-      "ast": 0,
-      "min": "7:40"
+      "min": "12:28"
      }
     ]
    },
    "away": {
     "team": "CHA",
-    "score": 31,
+    "score": 40,
     "periods": [
-     31,
-     0,
+     37,
+     3,
      0,
      0
     ],
     "stats": {
-     "fgm": 12,
-     "fga": 26,
-     "fg3m": 5,
-     "fg3a": 14,
-     "ftm": 2,
-     "fta": 2,
-     "oreb": 6,
-     "dreb": 8,
+     "fgm": 14,
+     "fga": 30,
+     "fg3m": 7,
+     "fg3a": 16,
+     "ftm": 5,
+     "fta": 5,
+     "oreb": 7,
+     "dreb": 10,
      "tov": 3,
      "pf": 3,
-     "ast": 10,
+     "ast": 11,
      "stl": 2,
      "blk": 1,
      "pts_paint": 12,
      "pts_second_chance": 8,
      "pts_fast_break": 2,
      "pts_off_tov": 4,
-     "pts_bench": 15,
-     "biggest_lead": 7,
-     "lead_changes": 2
+     "pts_bench": 21,
+     "biggest_lead": 10,
+     "lead_changes": 1
     },
     "leaders": [
      {
+      "name": "Coby White",
+      "pts": 7,
+      "reb": 2,
+      "ast": 3,
+      "min": "6:39"
+     },
+     {
+      "name": "Tidjane Salaün",
+      "pts": 6,
+      "reb": 1,
+      "ast": 0,
+      "min": "4:03"
+     },
+     {
       "name": "Grant Williams",
       "pts": 6,
-      "reb": 0,
+      "reb": 1,
       "ast": 0,
-      "min": "3:20"
-     },
-     {
-      "name": "Brandon Miller",
-      "pts": 5,
-      "reb": 2,
-      "ast": 1,
-      "min": "10:40"
-     },
-     {
-      "name": "Ryan Kalkbrenner",
-      "pts": 4,
-      "reb": 4,
-      "ast": 0,
-      "min": "6:26"
+      "min": "6:03"
      }
     ]
    },
@@ -263,6 +763,134 @@
     {
      "t": 12.0,
      "m": -1
+    },
+    {
+     "t": 14.5,
+     "m": -5
+    }
+   ]
+  },
+  {
+   "game_id": "0022600428",
+   "tip_utc": "2026-12-24T00:30:00Z",
+   "status": 2,
+   "status_text": "Q1 10:28",
+   "period": 1,
+   "clock": "10:28",
+   "home": {
+    "team": "MIA",
+    "score": 2,
+    "periods": [
+     2,
+     0,
+     0,
+     0
+    ],
+    "stats": {
+     "fgm": 1,
+     "fga": 2,
+     "fg3m": 0,
+     "fg3a": 0,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 2,
+     "tov": 0,
+     "pf": 0,
+     "ast": 1,
+     "stl": 0,
+     "blk": 1,
+     "pts_paint": 2,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 0,
+     "lead_changes": 0
+    },
+    "leaders": [
+     {
+      "name": "Pelle Larsson",
+      "pts": 2,
+      "reb": 0,
+      "ast": 0,
+      "min": "1:29"
+     },
+     {
+      "name": "Giannis Antetokounmpo",
+      "pts": 0,
+      "reb": 1,
+      "ast": 0,
+      "min": "1:29"
+     },
+     {
+      "name": "Bam Adebayo",
+      "pts": 0,
+      "reb": 1,
+      "ast": 0,
+      "min": "1:29"
+     }
+    ]
+   },
+   "away": {
+    "team": "CHI",
+    "score": 3,
+    "periods": [
+     3,
+     0,
+     0,
+     0
+    ],
+    "stats": {
+     "fgm": 1,
+     "fga": 3,
+     "fg3m": 1,
+     "fg3a": 1,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 1,
+     "tov": 0,
+     "pf": 0,
+     "ast": 1,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 0,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 3,
+     "lead_changes": 0
+    },
+    "leaders": [
+     {
+      "name": "Isaac Okoro",
+      "pts": 3,
+      "reb": 0,
+      "ast": 0,
+      "min": "1:29"
+     },
+     {
+      "name": "Matas Buzelis",
+      "pts": 0,
+      "reb": 1,
+      "ast": 0,
+      "min": "1:29"
+     },
+     {
+      "name": "Nic Claxton",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "1:29"
+     }
+    ]
+   },
+   "history": [
+    {
+     "t": 1.5,
+     "m": -1
     }
    ]
   },
@@ -270,54 +898,54 @@
    "game_id": "0022600423",
    "tip_utc": "2026-12-24T00:00:00Z",
    "status": 2,
-   "status_text": "END Q1",
-   "period": 1,
-   "clock": "0:00",
+   "status_text": "Q2 7:28",
+   "period": 2,
+   "clock": "7:28",
    "home": {
     "team": "ATL",
-    "score": 39,
+    "score": 55,
     "periods": [
      39,
-     0,
+     16,
      0,
      0
     ],
     "stats": {
-     "fgm": 14,
-     "fga": 20,
-     "fg3m": 5,
-     "fg3a": 5,
-     "ftm": 6,
-     "fta": 6,
-     "oreb": 0,
-     "dreb": 6,
+     "fgm": 20,
+     "fga": 29,
+     "fg3m": 7,
+     "fg3a": 9,
+     "ftm": 8,
+     "fta": 8,
+     "oreb": 2,
+     "dreb": 11,
      "tov": 2,
-     "pf": 2,
-     "ast": 9,
+     "pf": 3,
+     "ast": 12,
      "stl": 3,
-     "blk": 0,
-     "pts_paint": 14,
-     "pts_second_chance": 0,
-     "pts_fast_break": 6,
+     "blk": 1,
+     "pts_paint": 22,
+     "pts_second_chance": 4,
+     "pts_fast_break": 11,
      "pts_off_tov": 4,
-     "pts_bench": 12,
-     "biggest_lead": 11,
+     "pts_bench": 24,
+     "biggest_lead": 12,
      "lead_changes": 0
     },
     "leaders": [
      {
+      "name": "Corey Kispert",
+      "pts": 13,
+      "reb": 1,
+      "ast": 0,
+      "min": "11:42"
+     },
+     {
       "name": "Nickeil Alexander-Walker",
       "pts": 11,
       "reb": 0,
-      "ast": 1,
-      "min": "7:42"
-     },
-     {
-      "name": "Corey Kispert",
-      "pts": 8,
-      "reb": 0,
-      "ast": 0,
-      "min": "7:16"
+      "ast": 2,
+      "min": "8:37"
      },
      {
       "name": "Luguentz Dort",
@@ -330,56 +958,56 @@
    },
    "away": {
     "team": "DET",
-    "score": 36,
+    "score": 45,
     "periods": [
      36,
-     0,
+     9,
      0,
      0
     ],
     "stats": {
-     "fgm": 14,
-     "fga": 21,
-     "fg3m": 6,
-     "fg3a": 10,
+     "fgm": 18,
+     "fga": 31,
+     "fg3m": 7,
+     "fg3a": 15,
      "ftm": 2,
      "fta": 3,
      "oreb": 1,
-     "dreb": 6,
+     "dreb": 7,
      "tov": 3,
-     "pf": 4,
-     "ast": 11,
+     "pf": 5,
+     "ast": 13,
      "stl": 2,
-     "blk": 1,
-     "pts_paint": 14,
+     "blk": 2,
+     "pts_paint": 20,
      "pts_second_chance": 3,
      "pts_fast_break": 3,
      "pts_off_tov": 3,
-     "pts_bench": 15,
+     "pts_bench": 19,
      "biggest_lead": 0,
      "lead_changes": 0
     },
     "leaders": [
      {
+      "name": "John Collins",
+      "pts": 8,
+      "reb": 0,
+      "ast": 1,
+      "min": "11:40"
+     },
+     {
       "name": "Kevin Huerter",
       "pts": 8,
       "reb": 1,
-      "ast": 4,
-      "min": "7:48"
+      "ast": 5,
+      "min": "12:14"
      },
      {
       "name": "Isaiah Joe",
       "pts": 7,
       "reb": 0,
       "ast": 2,
-      "min": "7:42"
-     },
-     {
-      "name": "Ronald Holland II",
-      "pts": 7,
-      "reb": 0,
-      "ast": 0,
-      "min": "4:18"
+      "min": "8:37"
      }
     ]
    },
@@ -395,383 +1023,12 @@
     {
      "t": 12.0,
      "m": 3
+    },
+    {
+     "t": 16.5,
+     "m": 10
     }
    ]
-  },
-  {
-   "game_id": "0022600426",
-   "tip_utc": "2026-12-24T00:30:00Z",
-   "status": 1,
-   "status_text": "pregame",
-   "period": 0,
-   "clock": "0:00",
-   "home": {
-    "team": "BOS",
-    "score": 0,
-    "periods": [
-     0,
-     0,
-     0,
-     0
-    ],
-    "stats": {
-     "fgm": 0,
-     "fga": 0,
-     "fg3m": 0,
-     "fg3a": 0,
-     "ftm": 0,
-     "fta": 0,
-     "oreb": 0,
-     "dreb": 0,
-     "tov": 0,
-     "pf": 0,
-     "ast": 0,
-     "stl": 0,
-     "blk": 0,
-     "pts_paint": 0,
-     "pts_second_chance": 0,
-     "pts_fast_break": 0,
-     "pts_off_tov": 0,
-     "pts_bench": 0,
-     "biggest_lead": 0,
-     "lead_changes": 0
-    },
-    "leaders": []
-   },
-   "away": {
-    "team": "POR",
-    "score": 0,
-    "periods": [
-     0,
-     0,
-     0,
-     0
-    ],
-    "stats": {
-     "fgm": 0,
-     "fga": 0,
-     "fg3m": 0,
-     "fg3a": 0,
-     "ftm": 0,
-     "fta": 0,
-     "oreb": 0,
-     "dreb": 0,
-     "tov": 0,
-     "pf": 0,
-     "ast": 0,
-     "stl": 0,
-     "blk": 0,
-     "pts_paint": 0,
-     "pts_second_chance": 0,
-     "pts_fast_break": 0,
-     "pts_off_tov": 0,
-     "pts_bench": 0,
-     "biggest_lead": 0,
-     "lead_changes": 0
-    },
-    "leaders": []
-   },
-   "history": []
-  },
-  {
-   "game_id": "0022600427",
-   "tip_utc": "2026-12-24T00:30:00Z",
-   "status": 1,
-   "status_text": "pregame",
-   "period": 0,
-   "clock": "0:00",
-   "home": {
-    "team": "BKN",
-    "score": 0,
-    "periods": [
-     0,
-     0,
-     0,
-     0
-    ],
-    "stats": {
-     "fgm": 0,
-     "fga": 0,
-     "fg3m": 0,
-     "fg3a": 0,
-     "ftm": 0,
-     "fta": 0,
-     "oreb": 0,
-     "dreb": 0,
-     "tov": 0,
-     "pf": 0,
-     "ast": 0,
-     "stl": 0,
-     "blk": 0,
-     "pts_paint": 0,
-     "pts_second_chance": 0,
-     "pts_fast_break": 0,
-     "pts_off_tov": 0,
-     "pts_bench": 0,
-     "biggest_lead": 0,
-     "lead_changes": 0
-    },
-    "leaders": []
-   },
-   "away": {
-    "team": "SAS",
-    "score": 0,
-    "periods": [
-     0,
-     0,
-     0,
-     0
-    ],
-    "stats": {
-     "fgm": 0,
-     "fga": 0,
-     "fg3m": 0,
-     "fg3a": 0,
-     "ftm": 0,
-     "fta": 0,
-     "oreb": 0,
-     "dreb": 0,
-     "tov": 0,
-     "pf": 0,
-     "ast": 0,
-     "stl": 0,
-     "blk": 0,
-     "pts_paint": 0,
-     "pts_second_chance": 0,
-     "pts_fast_break": 0,
-     "pts_off_tov": 0,
-     "pts_bench": 0,
-     "biggest_lead": 0,
-     "lead_changes": 0
-    },
-    "leaders": []
-   },
-   "history": []
-  },
-  {
-   "game_id": "0022600428",
-   "tip_utc": "2026-12-24T00:30:00Z",
-   "status": 1,
-   "status_text": "pregame",
-   "period": 0,
-   "clock": "0:00",
-   "home": {
-    "team": "MIA",
-    "score": 0,
-    "periods": [
-     0,
-     0,
-     0,
-     0
-    ],
-    "stats": {
-     "fgm": 0,
-     "fga": 0,
-     "fg3m": 0,
-     "fg3a": 0,
-     "ftm": 0,
-     "fta": 0,
-     "oreb": 0,
-     "dreb": 0,
-     "tov": 0,
-     "pf": 0,
-     "ast": 0,
-     "stl": 0,
-     "blk": 0,
-     "pts_paint": 0,
-     "pts_second_chance": 0,
-     "pts_fast_break": 0,
-     "pts_off_tov": 0,
-     "pts_bench": 0,
-     "biggest_lead": 0,
-     "lead_changes": 0
-    },
-    "leaders": []
-   },
-   "away": {
-    "team": "CHI",
-    "score": 0,
-    "periods": [
-     0,
-     0,
-     0,
-     0
-    ],
-    "stats": {
-     "fgm": 0,
-     "fga": 0,
-     "fg3m": 0,
-     "fg3a": 0,
-     "ftm": 0,
-     "fta": 0,
-     "oreb": 0,
-     "dreb": 0,
-     "tov": 0,
-     "pf": 0,
-     "ast": 0,
-     "stl": 0,
-     "blk": 0,
-     "pts_paint": 0,
-     "pts_second_chance": 0,
-     "pts_fast_break": 0,
-     "pts_off_tov": 0,
-     "pts_bench": 0,
-     "biggest_lead": 0,
-     "lead_changes": 0
-    },
-    "leaders": []
-   },
-   "history": []
-  },
-  {
-   "game_id": "0022600429",
-   "tip_utc": "2026-12-24T00:30:00Z",
-   "status": 1,
-   "status_text": "pregame",
-   "period": 0,
-   "clock": "0:00",
-   "home": {
-    "team": "NYK",
-    "score": 0,
-    "periods": [
-     0,
-     0,
-     0,
-     0
-    ],
-    "stats": {
-     "fgm": 0,
-     "fga": 0,
-     "fg3m": 0,
-     "fg3a": 0,
-     "ftm": 0,
-     "fta": 0,
-     "oreb": 0,
-     "dreb": 0,
-     "tov": 0,
-     "pf": 0,
-     "ast": 0,
-     "stl": 0,
-     "blk": 0,
-     "pts_paint": 0,
-     "pts_second_chance": 0,
-     "pts_fast_break": 0,
-     "pts_off_tov": 0,
-     "pts_bench": 0,
-     "biggest_lead": 0,
-     "lead_changes": 0
-    },
-    "leaders": []
-   },
-   "away": {
-    "team": "UTA",
-    "score": 0,
-    "periods": [
-     0,
-     0,
-     0,
-     0
-    ],
-    "stats": {
-     "fgm": 0,
-     "fga": 0,
-     "fg3m": 0,
-     "fg3a": 0,
-     "ftm": 0,
-     "fta": 0,
-     "oreb": 0,
-     "dreb": 0,
-     "tov": 0,
-     "pf": 0,
-     "ast": 0,
-     "stl": 0,
-     "blk": 0,
-     "pts_paint": 0,
-     "pts_second_chance": 0,
-     "pts_fast_break": 0,
-     "pts_off_tov": 0,
-     "pts_bench": 0,
-     "biggest_lead": 0,
-     "lead_changes": 0
-    },
-    "leaders": []
-   },
-   "history": []
-  },
-  {
-   "game_id": "0022600430",
-   "tip_utc": "2026-12-24T00:30:00Z",
-   "status": 1,
-   "status_text": "pregame",
-   "period": 0,
-   "clock": "0:00",
-   "home": {
-    "team": "PHI",
-    "score": 0,
-    "periods": [
-     0,
-     0,
-     0,
-     0
-    ],
-    "stats": {
-     "fgm": 0,
-     "fga": 0,
-     "fg3m": 0,
-     "fg3a": 0,
-     "ftm": 0,
-     "fta": 0,
-     "oreb": 0,
-     "dreb": 0,
-     "tov": 0,
-     "pf": 0,
-     "ast": 0,
-     "stl": 0,
-     "blk": 0,
-     "pts_paint": 0,
-     "pts_second_chance": 0,
-     "pts_fast_break": 0,
-     "pts_off_tov": 0,
-     "pts_bench": 0,
-     "biggest_lead": 0,
-     "lead_changes": 0
-    },
-    "leaders": []
-   },
-   "away": {
-    "team": "HOU",
-    "score": 0,
-    "periods": [
-     0,
-     0,
-     0,
-     0
-    ],
-    "stats": {
-     "fgm": 0,
-     "fga": 0,
-     "fg3m": 0,
-     "fg3a": 0,
-     "ftm": 0,
-     "fta": 0,
-     "oreb": 0,
-     "dreb": 0,
-     "tov": 0,
-     "pf": 0,
-     "ast": 0,
-     "stl": 0,
-     "blk": 0,
-     "pts_paint": 0,
-     "pts_second_chance": 0,
-     "pts_fast_break": 0,
-     "pts_off_tov": 0,
-     "pts_bench": 0,
-     "biggest_lead": 0,
-     "lead_changes": 0
-    },
-    "leaders": []
-   },
-   "history": []
   },
   {
    "game_id": "0022600431",
