@@ -1,22 +1,315 @@
 {
- "updated": "2026-12-23T17:00:41+00:00",
+ "updated": "2026-12-24T00:15:27+00:00",
  "board_date": "2026-12-23",
  "games": [
   {
-   "game_id": "0022600423",
+   "game_id": "0022600425",
    "tip_utc": "2026-12-24T00:00:00Z",
-   "status": 1,
-   "status_text": "7:00 pm ET",
-   "period": 0,
-   "clock": "",
+   "status": 2,
+   "status_text": "Q1 10:30",
+   "period": 1,
+   "clock": "10:30",
    "home": {
-    "team": "ATL",
+    "team": "WAS",
     "score": 0,
     "periods": [
      0,
      0,
      0,
      0
+    ],
+    "stats": {
+     "fgm": 0,
+     "fga": 3,
+     "fg3m": 0,
+     "fg3a": 1,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 0,
+     "tov": 0,
+     "pf": 0,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 0,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 0,
+     "lead_changes": 0
+    },
+    "leaders": [
+     {
+      "name": "Kyshawn George",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "1:30"
+     },
+     {
+      "name": "Bilal Coulibaly",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "1:30"
+     },
+     {
+      "name": "Alex Sarr",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "1:30"
+     }
+    ]
+   },
+   "away": {
+    "team": "CLE",
+    "score": 7,
+    "periods": [
+     7,
+     0,
+     0,
+     0
+    ],
+    "stats": {
+     "fgm": 3,
+     "fga": 3,
+     "fg3m": 1,
+     "fg3a": 1,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 2,
+     "tov": 0,
+     "pf": 0,
+     "ast": 3,
+     "stl": 0,
+     "blk": 1,
+     "pts_paint": 4,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 7,
+     "lead_changes": 0
+    },
+    "leaders": [
+     {
+      "name": "Jarrett Allen",
+      "pts": 4,
+      "reb": 1,
+      "ast": 0,
+      "min": "1:30"
+     },
+     {
+      "name": "Donovan Mitchell",
+      "pts": 3,
+      "reb": 0,
+      "ast": 1,
+      "min": "1:30"
+     },
+     {
+      "name": "Sam Merrill",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "1:30"
+     }
+    ]
+   },
+   "history": [
+    {
+     "t": 1.5,
+     "m": -7
+    }
+   ]
+  },
+  {
+   "game_id": "0022600424",
+   "tip_utc": "2026-12-24T00:00:00Z",
+   "status": 2,
+   "status_text": "Q1 9:40",
+   "period": 1,
+   "clock": "9:40",
+   "home": {
+    "team": "ORL",
+    "score": 3,
+    "periods": [
+     3,
+     0,
+     0,
+     0
+    ],
+    "stats": {
+     "fgm": 1,
+     "fga": 3,
+     "fg3m": 1,
+     "fg3a": 3,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 1,
+     "tov": 2,
+     "pf": 1,
+     "ast": 0,
+     "stl": 1,
+     "blk": 0,
+     "pts_paint": 0,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 0,
+     "lead_changes": 0
+    },
+    "leaders": [
+     {
+      "name": "Jalen Suggs",
+      "pts": 3,
+      "reb": 0,
+      "ast": 0,
+      "min": "2:15"
+     },
+     {
+      "name": "Tristan da Silva",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "2:15"
+     },
+     {
+      "name": "Wendell Carter Jr.",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "2:15"
+     }
+    ]
+   },
+   "away": {
+    "team": "CHA",
+    "score": 8,
+    "periods": [
+     8,
+     0,
+     0,
+     0
+    ],
+    "stats": {
+     "fgm": 3,
+     "fga": 5,
+     "fg3m": 0,
+     "fg3a": 1,
+     "ftm": 2,
+     "fta": 2,
+     "oreb": 1,
+     "dreb": 2,
+     "tov": 1,
+     "pf": 0,
+     "ast": 2,
+     "stl": 1,
+     "blk": 0,
+     "pts_paint": 6,
+     "pts_second_chance": 0,
+     "pts_fast_break": 4,
+     "pts_off_tov": 2,
+     "pts_bench": 0,
+     "biggest_lead": 6,
+     "lead_changes": 0
+    },
+    "leaders": [
+     {
+      "name": "Coby White",
+      "pts": 4,
+      "reb": 1,
+      "ast": 2,
+      "min": "2:15"
+     },
+     {
+      "name": "Ryan Kalkbrenner",
+      "pts": 2,
+      "reb": 1,
+      "ast": 0,
+      "min": "2:15"
+     },
+     {
+      "name": "Brandon Miller",
+      "pts": 2,
+      "reb": 1,
+      "ast": 0,
+      "min": "2:15"
+     }
+    ]
+   },
+   "history": [
+    {
+     "t": 2.3,
+     "m": -5
+    }
+   ]
+  },
+  {
+   "game_id": "0022600423",
+   "tip_utc": "2026-12-24T00:00:00Z",
+   "status": 2,
+   "status_text": "Q1 10:24",
+   "period": 1,
+   "clock": "10:24",
+   "home": {
+    "team": "ATL",
+    "score": 9,
+    "periods": [
+     9,
+     0,
+     0,
+     0
+    ],
+    "stats": {
+     "fgm": 4,
+     "fga": 4,
+     "fg3m": 1,
+     "fg3a": 1,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 2,
+     "tov": 0,
+     "pf": 0,
+     "ast": 2,
+     "stl": 1,
+     "blk": 0,
+     "pts_paint": 6,
+     "pts_second_chance": 0,
+     "pts_fast_break": 4,
+     "pts_off_tov": 2,
+     "pts_bench": 0,
+     "biggest_lead": 9,
+     "lead_changes": 0
+    },
+    "leaders": [
+     {
+      "name": "Kingston Flemings",
+      "pts": 4,
+      "reb": 0,
+      "ast": 0,
+      "min": "1:36"
+     },
+     {
+      "name": "Onyeka Okongwu",
+      "pts": 3,
+      "reb": 1,
+      "ast": 0,
+      "min": "1:36"
+     },
+     {
+      "name": "Nickeil Alexander-Walker",
+      "pts": 2,
+      "reb": 0,
+      "ast": 0,
+      "min": "1:36"
+     }
     ]
    },
    "away": {
@@ -27,67 +320,59 @@
      0,
      0,
      0
+    ],
+    "stats": {
+     "fgm": 0,
+     "fga": 2,
+     "fg3m": 0,
+     "fg3a": 1,
+     "ftm": 0,
+     "fta": 0,
+     "oreb": 0,
+     "dreb": 0,
+     "tov": 1,
+     "pf": 0,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "pts_paint": 0,
+     "pts_second_chance": 0,
+     "pts_fast_break": 0,
+     "pts_off_tov": 0,
+     "pts_bench": 0,
+     "biggest_lead": 0,
+     "lead_changes": 0
+    },
+    "leaders": [
+     {
+      "name": "Duncan Robinson",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "1:36"
+     },
+     {
+      "name": "Ausar Thompson",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "1:36"
+     },
+     {
+      "name": "John Collins",
+      "pts": 0,
+      "reb": 0,
+      "ast": 0,
+      "min": "1:36"
+     }
     ]
    },
-   "history": []
-  },
-  {
-   "game_id": "0022600424",
-   "tip_utc": "2026-12-24T00:00:00Z",
-   "status": 1,
-   "status_text": "7:00 pm ET",
-   "period": 0,
-   "clock": "",
-   "home": {
-    "team": "ORL",
-    "score": 0,
-    "periods": [
-     0,
-     0,
-     0,
-     0
-    ]
-   },
-   "away": {
-    "team": "CHA",
-    "score": 0,
-    "periods": [
-     0,
-     0,
-     0,
-     0
-    ]
-   },
-   "history": []
-  },
-  {
-   "game_id": "0022600425",
-   "tip_utc": "2026-12-24T00:00:00Z",
-   "status": 1,
-   "status_text": "7:00 pm ET",
-   "period": 0,
-   "clock": "",
-   "home": {
-    "team": "WAS",
-    "score": 0,
-    "periods": [
-     0,
-     0,
-     0,
-     0
-    ]
-   },
-   "away": {
-    "team": "CLE",
-    "score": 0,
-    "periods": [
-     0,
-     0,
-     0,
-     0
-    ]
-   },
-   "history": []
+   "history": [
+    {
+     "t": 1.6,
+     "m": 9
+    }
+   ]
   },
   {
    "game_id": "0022600426",
