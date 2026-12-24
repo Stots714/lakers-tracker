@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-24T06:00:32+00:00",
+ "updated": "2026-12-24T06:10:26+00:00",
  "board_date": "2026-12-23",
  "games": [
   {
    "game_id": "0022600437",
    "tip_utc": "2026-12-24T03:30:00Z",
-   "status": 2,
-   "status_text": "Q4 1:24",
+   "status": 3,
+   "status_text": "Final",
    "period": 4,
-   "clock": "1:24",
+   "clock": "0:00",
    "home": {
     "team": "LAC",
-    "score": 110,
+    "score": 114,
     "periods": [
      30,
      28,
      31,
-     21
+     25
     ],
     "stats": {
      "fgm": 39,
-     "fga": 86,
+     "fga": 87,
      "fg3m": 18,
      "fg3a": 43,
-     "ftm": 14,
-     "fta": 16,
+     "ftm": 18,
+     "fta": 21,
      "oreb": 10,
-     "dreb": 32,
-     "tov": 14,
-     "pf": 20,
+     "dreb": 34,
+     "tov": 15,
+     "pf": 21,
      "ast": 32,
      "stl": 9,
      "blk": 4,
@@ -43,51 +43,51 @@
     "leaders": [
      {
       "name": "Aaron Gordon",
-      "pts": 18,
-      "reb": 3,
+      "pts": 19,
+      "reb": 4,
       "ast": 5,
-      "min": "30:48"
+      "min": "32:12"
      },
      {
       "name": "Max Strus",
       "pts": 18,
       "reb": 12,
       "ast": 4,
-      "min": "36:02"
+      "min": "37:26"
      },
      {
       "name": "Brook Lopez",
       "pts": 18,
       "reb": 7,
       "ast": 3,
-      "min": "22:13"
+      "min": "22:19"
      }
     ]
    },
    "away": {
     "team": "GSW",
-    "score": 104,
+    "score": 109,
     "periods": [
      22,
      24,
      26,
-     32
+     37
     ],
     "stats": {
-     "fgm": 34,
-     "fga": 87,
-     "fg3m": 13,
-     "fg3a": 47,
+     "fgm": 36,
+     "fga": 94,
+     "fg3m": 14,
+     "fg3a": 52,
      "ftm": 23,
      "fta": 24,
-     "oreb": 14,
-     "dreb": 30,
+     "oreb": 16,
+     "dreb": 31,
      "tov": 13,
-     "pf": 18,
-     "ast": 26,
+     "pf": 20,
+     "ast": 27,
      "stl": 6,
      "blk": 5,
-     "pts_paint": 40,
+     "pts_paint": 42,
      "pts_second_chance": 23,
      "pts_fast_break": 2,
      "pts_off_tov": 12,
@@ -98,17 +98,17 @@
     "leaders": [
      {
       "name": "Stephen Curry",
-      "pts": 27,
+      "pts": 32,
       "reb": 10,
       "ast": 3,
-      "min": "29:43"
+      "min": "31:07"
      },
      {
       "name": "Brandin Podziemski",
       "pts": 24,
-      "reb": 4,
+      "reb": 5,
       "ast": 1,
-      "min": "35:24"
+      "min": "36:48"
      },
      {
       "name": "Brandon Williams",
@@ -179,6 +179,10 @@
     {
      "t": 46.6,
      "m": 6
+    },
+    {
+     "t": 48.0,
+     "m": 5
     }
    ]
   },
