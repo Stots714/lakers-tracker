@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-24T05:25:23+00:00",
+ "updated": "2026-12-24T05:35:34+00:00",
  "board_date": "2026-12-23",
  "games": [
   {
    "game_id": "0022600436",
    "tip_utc": "2026-12-24T03:00:00Z",
    "status": 2,
-   "status_text": "Q4 3:08",
+   "status_text": "Q4 :19.7",
    "period": 4,
-   "clock": "3:08",
+   "clock": "0:20",
    "home": {
     "team": "SAC",
-    "score": 103,
+    "score": 111,
     "periods": [
      21,
      38,
      30,
-     14
+     22
     ],
     "stats": {
-     "fgm": 39,
-     "fga": 78,
+     "fgm": 42,
+     "fga": 83,
      "fg3m": 12,
-     "fg3a": 30,
-     "ftm": 13,
-     "fta": 13,
+     "fg3a": 31,
+     "ftm": 15,
+     "fta": 16,
      "oreb": 7,
-     "dreb": 19,
+     "dreb": 20,
      "tov": 17,
-     "pf": 28,
-     "ast": 24,
+     "pf": 29,
+     "ast": 25,
      "stl": 9,
-     "blk": 2,
-     "pts_paint": 48,
+     "blk": 3,
+     "pts_paint": 54,
      "pts_second_chance": 15,
-     "pts_fast_break": 18,
+     "pts_fast_break": 20,
      "pts_off_tov": 23,
      "pts_bench": 21,
      "biggest_lead": 3,
@@ -43,51 +43,51 @@
     "leaders": [
      {
       "name": "Darius Acuff Jr.",
-      "pts": 26,
+      "pts": 28,
       "reb": 3,
-      "ast": 10,
-      "min": "39:20"
+      "ast": 11,
+      "min": "42:08"
      },
      {
       "name": "Zach LaVine",
-      "pts": 21,
+      "pts": 25,
       "reb": 2,
       "ast": 3,
-      "min": "29:34"
+      "min": "32:22"
      },
      {
       "name": "Precious Achiuwa",
-      "pts": 16,
-      "reb": 7,
+      "pts": 18,
+      "reb": 8,
       "ast": 1,
-      "min": "38:53"
+      "min": "41:41"
      }
     ]
    },
    "away": {
     "team": "DAL",
-    "score": 106,
+    "score": 115,
     "periods": [
      31,
      31,
      28,
-     16
+     25
     ],
     "stats": {
-     "fgm": 37,
-     "fga": 73,
-     "fg3m": 8,
-     "fg3a": 27,
-     "ftm": 24,
-     "fta": 34,
+     "fgm": 40,
+     "fga": 77,
+     "fg3m": 9,
+     "fg3a": 28,
+     "ftm": 26,
+     "fta": 36,
      "oreb": 14,
-     "dreb": 25,
-     "tov": 18,
-     "pf": 18,
-     "ast": 25,
+     "dreb": 27,
+     "tov": 19,
+     "pf": 19,
+     "ast": 27,
      "stl": 5,
      "blk": 4,
-     "pts_paint": 50,
+     "pts_paint": 54,
      "pts_second_chance": 17,
      "pts_fast_break": 12,
      "pts_off_tov": 24,
@@ -98,24 +98,24 @@
     "leaders": [
      {
       "name": "Cooper Flagg",
-      "pts": 37,
+      "pts": 39,
       "reb": 7,
-      "ast": 13,
-      "min": "34:54"
+      "ast": 15,
+      "min": "37:43"
      },
      {
       "name": "Caleb Martin",
-      "pts": 17,
-      "reb": 5,
+      "pts": 24,
+      "reb": 6,
       "ast": 0,
-      "min": "24:39"
+      "min": "27:27"
      },
      {
       "name": "Zaccharie Risacher",
       "pts": 14,
       "reb": 7,
       "ast": 0,
-      "min": "31:30"
+      "min": "34:18"
      }
     ]
    },
@@ -175,44 +175,48 @@
     {
      "t": 44.9,
      "m": -3
+    },
+    {
+     "t": 47.7,
+     "m": -4
     }
    ]
   },
   {
    "game_id": "0022600435",
    "tip_utc": "2026-12-24T03:00:00Z",
-   "status": 2,
-   "status_text": "Q4 3:57",
+   "status": 3,
+   "status_text": "Final",
    "period": 4,
-   "clock": "3:57",
+   "clock": "0:00",
    "home": {
     "team": "LAL",
-    "score": 99,
+    "score": 110,
     "periods": [
      37,
      21,
      24,
-     17
+     28
     ],
     "stats": {
-     "fgm": 33,
-     "fga": 76,
-     "fg3m": 14,
-     "fg3a": 29,
-     "ftm": 19,
-     "fta": 24,
-     "oreb": 9,
-     "dreb": 28,
+     "fgm": 36,
+     "fga": 89,
+     "fg3m": 17,
+     "fg3a": 39,
+     "ftm": 21,
+     "fta": 26,
+     "oreb": 12,
+     "dreb": 32,
      "tov": 16,
-     "pf": 20,
+     "pf": 23,
      "ast": 21,
      "stl": 6,
      "blk": 4,
      "pts_paint": 34,
-     "pts_second_chance": 10,
+     "pts_second_chance": 13,
      "pts_fast_break": 18,
      "pts_off_tov": 12,
-     "pts_bench": 48,
+     "pts_bench": 59,
      "biggest_lead": 10,
      "lead_changes": 3
     },
@@ -242,33 +246,33 @@
    },
    "away": {
     "team": "DEN",
-    "score": 128,
+    "score": 132,
     "periods": [
      41,
      30,
      36,
-     21
+     25
     ],
     "stats": {
-     "fgm": 47,
-     "fga": 84,
+     "fgm": 48,
+     "fga": 93,
      "fg3m": 22,
-     "fg3a": 42,
-     "ftm": 12,
-     "fta": 14,
-     "oreb": 6,
-     "dreb": 33,
+     "fg3a": 47,
+     "ftm": 14,
+     "fta": 18,
+     "oreb": 8,
+     "dreb": 39,
      "tov": 11,
-     "pf": 24,
-     "ast": 34,
+     "pf": 25,
+     "ast": 35,
      "stl": 10,
-     "blk": 3,
-     "pts_paint": 38,
+     "blk": 4,
+     "pts_paint": 40,
      "pts_second_chance": 14,
-     "pts_fast_break": 22,
+     "pts_fast_break": 24,
      "pts_off_tov": 25,
-     "pts_bench": 43,
-     "biggest_lead": 30,
+     "pts_bench": 47,
+     "biggest_lead": 32,
      "lead_changes": 3
     },
     "leaders": [
@@ -282,9 +286,9 @@
      {
       "name": "Julian Strawther",
       "pts": 15,
-      "reb": 3,
+      "reb": 6,
       "ast": 2,
-      "min": "20:05"
+      "min": "21:29"
      },
      {
       "name": "Nikola Jokić",
@@ -347,6 +351,10 @@
     {
      "t": 44.0,
      "m": -29
+    },
+    {
+     "t": 48.0,
+     "m": -22
     }
    ]
   },
@@ -354,54 +362,54 @@
    "game_id": "0022600437",
    "tip_utc": "2026-12-24T03:30:00Z",
    "status": 2,
-   "status_text": "END Q3",
-   "period": 3,
-   "clock": "0:00",
+   "status_text": "Q4 8:20",
+   "period": 4,
+   "clock": "8:20",
    "home": {
     "team": "LAC",
-    "score": 89,
+    "score": 96,
     "periods": [
      30,
      28,
      31,
-     0
+     7
     ],
     "stats": {
-     "fgm": 34,
-     "fga": 69,
-     "fg3m": 14,
-     "fg3a": 30,
-     "ftm": 7,
-     "fta": 9,
-     "oreb": 8,
-     "dreb": 27,
+     "fgm": 36,
+     "fga": 77,
+     "fg3m": 15,
+     "fg3a": 36,
+     "ftm": 9,
+     "fta": 11,
+     "oreb": 10,
+     "dreb": 28,
      "tov": 12,
-     "pf": 14,
-     "ast": 27,
+     "pf": 15,
+     "ast": 29,
      "stl": 8,
      "blk": 3,
-     "pts_paint": 30,
-     "pts_second_chance": 12,
+     "pts_paint": 32,
+     "pts_second_chance": 15,
      "pts_fast_break": 19,
      "pts_off_tov": 14,
-     "pts_bench": 50,
+     "pts_bench": 57,
      "biggest_lead": 23,
      "lead_changes": 5
     },
     "leaders": [
      {
-      "name": "Brook Lopez",
+      "name": "Max Strus",
       "pts": 18,
-      "reb": 5,
-      "ast": 2,
-      "min": "15:09"
+      "reb": 11,
+      "ast": 3,
+      "min": "29:06"
      },
      {
-      "name": "Max Strus",
-      "pts": 16,
-      "reb": 10,
+      "name": "Brook Lopez",
+      "pts": 18,
+      "reb": 6,
       "ast": 2,
-      "min": "25:26"
+      "min": "18:49"
      },
      {
       "name": "Aaron Gordon",
@@ -414,36 +422,43 @@
    },
    "away": {
     "team": "GSW",
-    "score": 72,
+    "score": 86,
     "periods": [
      22,
      24,
      26,
-     0
+     14
     ],
     "stats": {
-     "fgm": 23,
-     "fga": 66,
-     "fg3m": 10,
-     "fg3a": 38,
-     "ftm": 16,
-     "fta": 17,
+     "fgm": 28,
+     "fga": 72,
+     "fg3m": 12,
+     "fg3a": 41,
+     "ftm": 18,
+     "fta": 19,
      "oreb": 11,
-     "dreb": 22,
+     "dreb": 24,
      "tov": 12,
-     "pf": 13,
-     "ast": 18,
+     "pf": 14,
+     "ast": 22,
      "stl": 6,
      "blk": 3,
-     "pts_paint": 24,
+     "pts_paint": 30,
      "pts_second_chance": 15,
      "pts_fast_break": 2,
      "pts_off_tov": 12,
-     "pts_bench": 32,
+     "pts_bench": 34,
      "biggest_lead": 5,
      "lead_changes": 5
     },
     "leaders": [
+     {
+      "name": "Stephen Curry",
+      "pts": 25,
+      "reb": 10,
+      "ast": 3,
+      "min": "26:56"
+     },
      {
       "name": "Brandon Williams",
       "pts": 17,
@@ -452,18 +467,11 @@
       "min": "12:53"
      },
      {
-      "name": "Stephen Curry",
-      "pts": 15,
-      "reb": 9,
-      "ast": 3,
-      "min": "23:16"
-     },
-     {
       "name": "Brandin Podziemski",
-      "pts": 14,
-      "reb": 2,
+      "pts": 16,
+      "reb": 3,
       "ast": 0,
-      "min": "24:48"
+      "min": "28:28"
      }
     ]
    },
@@ -511,6 +519,10 @@
     {
      "t": 36.0,
      "m": 17
+    },
+    {
+     "t": 39.7,
+     "m": 10
     }
    ]
   },
