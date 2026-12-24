@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-24T05:35:34+00:00",
+ "updated": "2026-12-24T05:40:26+00:00",
  "board_date": "2026-12-23",
  "games": [
   {
    "game_id": "0022600436",
    "tip_utc": "2026-12-24T03:00:00Z",
-   "status": 2,
-   "status_text": "Q4 :19.7",
+   "status": 3,
+   "status_text": "Final",
    "period": 4,
-   "clock": "0:20",
+   "clock": "0:00",
    "home": {
     "team": "SAC",
     "score": 111,
@@ -20,22 +20,22 @@
     ],
     "stats": {
      "fgm": 42,
-     "fga": 83,
+     "fga": 84,
      "fg3m": 12,
-     "fg3a": 31,
+     "fg3a": 32,
      "ftm": 15,
      "fta": 16,
      "oreb": 7,
-     "dreb": 20,
+     "dreb": 19,
      "tov": 17,
-     "pf": 29,
+     "pf": 30,
      "ast": 25,
-     "stl": 9,
-     "blk": 3,
+     "stl": 10,
+     "blk": 2,
      "pts_paint": 54,
      "pts_second_chance": 15,
      "pts_fast_break": 20,
-     "pts_off_tov": 23,
+     "pts_off_tov": 25,
      "pts_bench": 21,
      "biggest_lead": 3,
      "lead_changes": 14
@@ -46,19 +46,19 @@
       "pts": 28,
       "reb": 3,
       "ast": 11,
-      "min": "42:08"
+      "min": "42:28"
      },
      {
       "name": "Zach LaVine",
       "pts": 25,
       "reb": 2,
       "ast": 3,
-      "min": "32:22"
+      "min": "32:42"
      },
      {
       "name": "Precious Achiuwa",
       "pts": 18,
-      "reb": 8,
+      "reb": 7,
       "ast": 1,
       "min": "41:41"
      }
@@ -66,23 +66,23 @@
    },
    "away": {
     "team": "DAL",
-    "score": 115,
+    "score": 117,
     "periods": [
      31,
      31,
      28,
-     25
+     27
     ],
     "stats": {
      "fgm": 40,
-     "fga": 77,
+     "fga": 76,
      "fg3m": 9,
      "fg3a": 28,
-     "ftm": 26,
-     "fta": 36,
+     "ftm": 28,
+     "fta": 38,
      "oreb": 14,
-     "dreb": 27,
-     "tov": 19,
+     "dreb": 28,
+     "tov": 20,
      "pf": 19,
      "ast": 27,
      "stl": 5,
@@ -101,21 +101,21 @@
       "pts": 39,
       "reb": 7,
       "ast": 15,
-      "min": "37:43"
+      "min": "38:02"
      },
      {
       "name": "Caleb Martin",
-      "pts": 24,
+      "pts": 26,
       "reb": 6,
       "ast": 0,
-      "min": "27:27"
+      "min": "27:47"
      },
      {
       "name": "Zaccharie Risacher",
       "pts": 14,
       "reb": 7,
       "ast": 0,
-      "min": "34:18"
+      "min": "34:38"
      }
     ]
    },
@@ -179,6 +179,10 @@
     {
      "t": 47.7,
      "m": -4
+    },
+    {
+     "t": 48.0,
+     "m": -6
     }
    ]
   },
@@ -362,27 +366,27 @@
    "game_id": "0022600437",
    "tip_utc": "2026-12-24T03:30:00Z",
    "status": 2,
-   "status_text": "Q4 8:20",
+   "status_text": "Q4 7:13",
    "period": 4,
-   "clock": "8:20",
+   "clock": "7:13",
    "home": {
     "team": "LAC",
-    "score": 96,
+    "score": 98,
     "periods": [
      30,
      28,
      31,
-     7
+     9
     ],
     "stats": {
      "fgm": 36,
-     "fga": 77,
+     "fga": 78,
      "fg3m": 15,
-     "fg3a": 36,
-     "ftm": 9,
-     "fta": 11,
+     "fg3a": 37,
+     "ftm": 11,
+     "fta": 13,
      "oreb": 10,
-     "dreb": 28,
+     "dreb": 29,
      "tov": 12,
      "pf": 15,
      "ast": 29,
@@ -402,21 +406,21 @@
       "pts": 18,
       "reb": 11,
       "ast": 3,
-      "min": "29:06"
+      "min": "30:13"
      },
      {
       "name": "Brook Lopez",
       "pts": 18,
-      "reb": 6,
+      "reb": 7,
       "ast": 2,
-      "min": "18:49"
+      "min": "19:56"
      },
      {
       "name": "Aaron Gordon",
-      "pts": 10,
+      "pts": 12,
       "reb": 2,
       "ast": 5,
-      "min": "23:52"
+      "min": "24:59"
      }
     ]
    },
@@ -431,18 +435,18 @@
     ],
     "stats": {
      "fgm": 28,
-     "fga": 72,
+     "fga": 74,
      "fg3m": 12,
-     "fg3a": 41,
+     "fg3a": 42,
      "ftm": 18,
      "fta": 19,
      "oreb": 11,
-     "dreb": 24,
+     "dreb": 25,
      "tov": 12,
-     "pf": 14,
+     "pf": 15,
      "ast": 22,
      "stl": 6,
-     "blk": 3,
+     "blk": 4,
      "pts_paint": 30,
      "pts_second_chance": 15,
      "pts_fast_break": 2,
@@ -457,21 +461,21 @@
       "pts": 25,
       "reb": 10,
       "ast": 3,
-      "min": "26:56"
+      "min": "27:40"
      },
      {
       "name": "Brandon Williams",
       "pts": 17,
       "reb": 1,
       "ast": 1,
-      "min": "12:53"
+      "min": "13:16"
      },
      {
       "name": "Brandin Podziemski",
       "pts": 16,
       "reb": 3,
       "ast": 0,
-      "min": "28:28"
+      "min": "29:35"
      }
     ]
    },
@@ -523,6 +527,10 @@
     {
      "t": 39.7,
      "m": 10
+    },
+    {
+     "t": 40.8,
+     "m": 12
     }
    ]
   },
