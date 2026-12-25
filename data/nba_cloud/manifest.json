@@ -1,23 +1,34 @@
 {
- "updated": "2026-11-26T11:45:23+00:00",
+ "updated": "2026-12-25T11:06:16+00:00",
  "source": "cdn.nba.com (GitHub job tools/cloud/nba_data.py)",
- "games": 1206,
- "finals": 270,
- "read_this_run": 48,
+ "league": {
+  "nba_results": "league_results.csv",
+  "nba_box": "league_box.csv",
+  "nba_player_games": "league_player_games.csv",
+  "nba_quarters": "league_quarters.csv",
+  "nba_inactive": "league_inactive.csv",
+  "nba_extras": "league_extras.csv",
+  "nba_injuries": "injuries.csv"
+ },
+ "season": "2026-27",
+ "teams": [],
+ "games": 1230,
+ "finals": 452,
+ "read_this_run": 182,
  "held_back": [],
  "steps": {
   "schedule": {
    "ok": true,
-   "games": 1206
+   "games": 1230
   },
   "box scores": {
    "ok": true,
-   "read": 48,
+   "read": 182,
    "held_back": 0
   },
   "injury report": {
    "ok": true,
-   "report": "Nov 26, 6:30 AM ET",
+   "report": "Dec 25, 6:00 AM ET",
    "changed": true
   }
  }
